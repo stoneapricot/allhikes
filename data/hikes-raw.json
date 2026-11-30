@@ -1,105 +1,5 @@
 [
  {
-  "slug": "khayking-na-tsakhkevank-013b7892",
-  "name": {
-   "en": "Hiking to Tsaghkevank",
-   "hy": "Քայլարշավ դեպի Ծաղկեվանք",
-   "ru": "Хайкинг на Цахкеванк"
-  },
-  "start": "2026-11-29",
-  "end": null,
-  "org": "Imagine Tour",
-  "ig": "tour_imagine",
-  "place": "Tsaghkevank",
-  "lat": 40.3977438,
-  "lng": 44.442450199999996,
-  "price": null,
-  "book": "https://www.instagram.com/p/DfBznLNIZBU/",
-  "km": null,
-  "gain": null,
-  "summit": null,
-  "diffText": null,
-  "back": null,
-  "meet": null,
-  "desc": "A hike to the ancient \"Flower Monastery\" with views of Mount Aragats and the Ararat Valley.",
-  "esora": "https://esora.app/en/events/khayking-na-tsakhkevank-013b7892"
- },
- {
-  "slug": "hiking-to-azat-reservoir-0277281f",
-  "name": {
-   "en": "Hike to Azat Reservoir",
-   "hy": "Քայլարշավ դեպի Ազատի ջրամբար",
-   "ru": "Поход к Азатскому водохранилищу"
-  },
-  "start": "2026-11-29",
-  "end": null,
-  "org": "ONE WAY Tour",
-  "ig": "onewaytour",
-  "place": "Azat Reservoir",
-  "lat": 40.068054,
-  "lng": 44.6096611,
-  "price": 7000,
-  "book": "https://www.instagram.com/p/De3zkWhCMt-/",
-  "km": 10.0,
-  "gain": null,
-  "summit": null,
-  "diffText": null,
-  "back": null,
-  "meet": null,
-  "desc": "A light 10 km hike featuring mountain landscapes, rolling hills, the gorge of the Azat River, and a visit to the Symphony of Stones, with open views of the reservoir.",
-  "esora": "https://esora.app/en/events/hiking-to-azat-reservoir-0277281f"
- },
- {
-  "slug": "mtnadzori-kirch-068a91c4",
-  "name": {
-   "en": "Mtnadzor Canyon",
-   "hy": "Մթնաձորի կիրճ",
-   "ru": "Ущелье Мтнадзор"
-  },
-  "start": "2026-11-29",
-  "end": null,
-  "org": null,
-  "ig": "",
-  "place": "Pink Canyon",
-  "lat": 40.067313,
-  "lng": 44.63609160000001,
-  "price": null,
-  "book": "https://www.instagram.com/p/DgKz_DIMlxw/",
-  "km": null,
-  "gain": null,
-  "summit": null,
-  "diffText": null,
-  "back": null,
-  "meet": null,
-  "desc": "",
-  "esora": "https://esora.app/en/events/mtnadzori-kirch-068a91c4"
- },
- {
-  "slug": "halloween-rope-jumping-6ced2661",
-  "name": {
-   "en": "Rope Jumping: Dragon's Fly 120m",
-   "hy": "Ռոուփ ջամփինգ Dragon’s Fly-ում",
-   "ru": "Роупджампинг в Dragon’s Fly"
-  },
-  "start": "2026-11-29",
-  "end": null,
-  "org": "Scream of Soul",
-  "ig": "scream_of_soul_team",
-  "place": "Yerevan",
-  "lat": null,
-  "lng": null,
-  "price": 40000,
-  "book": "https://www.instagram.com/p/DcB3CJYtIx6/",
-  "km": 125.0,
-  "gain": null,
-  "summit": null,
-  "diffText": null,
-  "back": null,
-  "meet": null,
-  "desc": "Free-fall rope jumping from a height of 120 meters.",
-  "esora": "https://esora.app/en/events/halloween-rope-jumping-6ced2661"
- },
- {
   "slug": "khayking-v-ushchele-angelov-73c0decd",
   "name": {
    "en": "Hiking in Angels' Canyon",
@@ -125,6 +25,81 @@
   "esora": "https://esora.app/en/events/khayking-v-ushchele-angelov-73c0decd"
  },
  {
+  "slug": "evening-run-e01a5aea",
+  "name": {
+   "en": "Evening Run with TriClub Yerevan",
+   "hy": "Երեկոյան վազք TriClub Yerevan-ի հետ",
+   "ru": "Вечерняя пробежка с TriClub Yerevan"
+  },
+  "start": "2026-12-01T18:30:00+04:00",
+  "end": null,
+  "org": "TriClub Yerevan",
+  "ig": "triclubyerevan",
+  "place": "Vardavar Lake",
+  "lat": 40.1536352,
+  "lng": 44.5274223,
+  "price": 0,
+  "book": "https://www.instagram.com/p/DgW8pYuN-OW/",
+  "km": null,
+  "gain": null,
+  "summit": null,
+  "diffText": null,
+  "back": null,
+  "meet": null,
+  "desc": "Free group run open to all fitness levels. Just show up.",
+  "esora": "https://esora.app/en/events/evening-run-e01a5aea"
+ },
+ {
+  "slug": "morning-run-c7f769bd",
+  "name": {
+   "en": "Morning Run",
+   "hy": "Առավոտյան վազք",
+   "ru": "Утренняя пробежка"
+  },
+  "start": "2026-12-02T07:00:00+04:00",
+  "end": null,
+  "org": "TriClub Yerevan",
+  "ig": "triclubyerevan",
+  "place": "Yerevan Botanical Garden",
+  "lat": 40.2110317,
+  "lng": 44.5572357,
+  "price": 0,
+  "book": "https://www.instagram.com/p/DgW8pYuN-OW/",
+  "km": null,
+  "gain": null,
+  "summit": null,
+  "diffText": null,
+  "back": null,
+  "meet": null,
+  "desc": "",
+  "esora": "https://esora.app/en/events/morning-run-c7f769bd"
+ },
+ {
+  "slug": "hiking-mount-ayrikar-f4c3c1d4",
+  "name": {
+   "en": "Hiking Mount Ayrikar",
+   "hy": "Վերելք Այրիքար լեռ",
+   "ru": "Восхождение на гору Айрикар"
+  },
+  "start": "2026-12-05T07:00:00+04:00",
+  "end": null,
+  "org": "Aktiv Up",
+  "ig": "aktivup_hiking_club",
+  "place": "Yerevan",
+  "lat": null,
+  "lng": null,
+  "price": 9500,
+  "book": "https://www.instagram.com/p/DgVbj21ABqK/",
+  "km": 17.0,
+  "gain": 1100.0,
+  "summit": null,
+  "diffText": "moderate",
+  "back": "22:00",
+  "meet": "near SAS supermarket at Yeritasardakan.",
+  "desc": "A hike in the Bovakar mountains to Mount Ayrikar in the Tavush region, offering views of Dilijan and the Miapor and Areguni mountain ranges. On the way, there will be a stop at the Tsovagyugh food court.",
+  "esora": "https://esora.app/en/events/hiking-mount-ayrikar-f4c3c1d4"
+ },
+ {
   "slug": "winter-ascent-to-mt-ishots-and-tsakut-57c1efd8",
   "name": {
    "en": "Winter Ascent to Mt. Ishots and Tsakut",
@@ -148,6 +123,31 @@
   "meet": "5 Byron Street (opposite Poplavok park). The group will wait up to 10 minutes.",
   "desc": "A winter hike in the Margavet mountains offering views of the Pambak mountain range and fir tree slopes.",
   "esora": "https://esora.app/en/events/winter-ascent-to-mt-ishots-and-tsakut-57c1efd8"
+ },
+ {
+  "slug": "hiking-mount-artanish-078b4b28",
+  "name": {
+   "en": "Hiking Mount Artanish",
+   "hy": "Վերելք Արտանիշ",
+   "ru": "Восхождение на Артаниш"
+  },
+  "start": "2026-12-05T08:30:00+04:00",
+  "end": null,
+  "org": "HORIZONS",
+  "ig": "horizons_hiking_club",
+  "place": null,
+  "lat": null,
+  "lng": null,
+  "price": 9500,
+  "book": "https://www.instagram.com/p/DTsOmIIDCBc/",
+  "km": 9.0,
+  "gain": 550.0,
+  "summit": 2461.0,
+  "diffText": null,
+  "back": "22:00",
+  "meet": "7 Vazgen Sargsyan St. Return by 22:00.",
+  "desc": "Ascent of Mount Artanish (2,461 m) with views overlooking Lake Sevan.",
+  "esora": "https://esora.app/en/events/hiking-mount-artanish-078b4b28"
  },
  {
   "slug": "verkhom-po-olenim-tropam-42c4571a",
@@ -300,6 +300,31 @@
   "esora": "https://esora.app/en/events/gnishiki-kirchov-75f011c9"
  },
  {
+  "slug": "long-run-bf49bb3f",
+  "name": {
+   "en": "Sunday Long Run",
+   "hy": "Կիրակնօրյա երկար վազք",
+   "ru": "Воскресная длинная пробежка"
+  },
+  "start": "2026-12-06T08:00:00+04:00",
+  "end": null,
+  "org": "TriClub Yerevan",
+  "ig": "triclubyerevan",
+  "place": "Florence Restaurant",
+  "lat": 40.194427399999995,
+  "lng": 44.481723699999996,
+  "price": 0,
+  "book": "https://www.instagram.com/p/DgW8pYuN-OW/",
+  "km": null,
+  "gain": null,
+  "summit": null,
+  "diffText": null,
+  "back": null,
+  "meet": null,
+  "desc": "Open to all fitness levels. No registration required, just show up.",
+  "esora": "https://esora.app/en/events/long-run-bf49bb3f"
+ },
+ {
   "slug": "armaghan-ler-dzmerayin-verelk-1a1e64cb",
   "name": {
    "en": "Mount Armaghan: Winter Ascent",
@@ -373,6 +398,56 @@
   "meet": null,
   "desc": "Registration: message the organizer on Instagram.",
   "esora": "https://esora.app/en/events/hiking-tapi-urts-77ef314f"
+ },
+ {
+  "slug": "ascent-to-mount-ara-1c806762",
+  "name": {
+   "en": "Ascent to Mount Ara",
+   "hy": "Վերելք Արայի լեռ",
+   "ru": "Восхождение на гору Ара"
+  },
+  "start": "2026-12-12",
+  "end": null,
+  "org": "Trailo",
+  "ig": "trailo_tours",
+  "place": "Mount Ara",
+  "lat": 40.402777799999996,
+  "lng": 44.4683333,
+  "price": null,
+  "book": "https://www.instagram.com/p/DgXCtr8gk0o/",
+  "km": null,
+  "gain": null,
+  "summit": null,
+  "diffText": null,
+  "back": null,
+  "meet": null,
+  "desc": "For detailed information, message the organizer on Instagram or leave a \"+\" in the comments.",
+  "esora": "https://esora.app/en/events/ascent-to-mount-ara-1c806762"
+ },
+ {
+  "slug": "hiking-to-shkhmurad-monastery-itsakar-and-hakhum-f426eda8",
+  "name": {
+   "en": "Hiking to Shkhmurad Monastery, Itsakar, and Hakhum Bridge",
+   "hy": "Շխմուրադի վանք, Իծաքար, Հախումի կամուրջ․ քայլարշավ",
+   "ru": "Поход к монастырю Шхмурад, Ицакару и мосту Хахум"
+  },
+  "start": "2026-12-12T08:00:00+04:00",
+  "end": null,
+  "org": "Hamshen Tour",
+  "ig": "hamshen_tour",
+  "place": "Hamshen Tour",
+  "lat": 40.179468899999996,
+  "lng": 44.521760199999996,
+  "price": 10000,
+  "book": "https://hamshen.am/hy/tours/shkhmurad?utm_source=esora.app&utm_medium=referral&utm_campaign=Hiking+to+Shkhmurad+Monastery%2C+Itsakar%2C+and+Hakhum+Bridge",
+  "km": 11.0,
+  "gain": null,
+  "summit": null,
+  "diffText": null,
+  "back": "21:30",
+  "meet": null,
+  "desc": "A hiking tour through the Berd region of Tavush to discover Shkhmurad Monastery along a new route.",
+  "esora": "https://esora.app/en/events/hiking-to-shkhmurad-monastery-itsakar-and-hakhum-f426eda8"
  },
  {
   "slug": "khmbayin-tur-depi-ara-ler-hyusisits-harav-travers-e6d476c3",
@@ -473,6 +548,31 @@
   "meet": "35 Isahakyan Street.",
   "desc": "Ascent to the summit of Mets Parakhadem in the Urts mountain range. The hike starts near the village of Tigranashen and continues along mountain trails and roads toward the peak, offering views of Mount Ararat in clear weather.",
   "esora": "https://esora.app/en/events/mets-parakhadem-9b4f9ed9"
+ },
+ {
+  "slug": "golden-rocks-canyon-hiking-35db07ea",
+  "name": {
+   "en": "Hiking to Golden Rocks Gorge",
+   "hy": "Ոսկե ժայռերի կիրճ․ քայլարշավ",
+   "ru": "Поход в ущелье Золотых скал"
+  },
+  "start": "2026-12-13T08:30:00+04:00",
+  "end": null,
+  "org": "Hamshen Tour",
+  "ig": "hamshen_tour",
+  "place": "Hamshen Tour",
+  "lat": 40.179468899999996,
+  "lng": 44.521760199999996,
+  "price": 7500,
+  "book": "https://hamshen.am/hy/tours/voske?utm_source=esora.app&utm_medium=referral&utm_campaign=Hiking+to+Golden+Rocks+Gorge",
+  "km": 10.0,
+  "gain": 450.0,
+  "summit": null,
+  "diffText": null,
+  "back": "18:00",
+  "meet": null,
+  "desc": "A hike in the Ararat Province exploring Golden Rocks Gorge, characterized by vertical cliffs glowing gold in the sun, narrow stone passages, a dry riverbed reminiscent of an \"Armenian Arizona,\" and animal-shaped rock formations. The route concludes with a panoramic view of Mount Ararat.",
+  "esora": "https://esora.app/en/events/golden-rocks-canyon-hiking-35db07ea"
  },
  {
   "slug": "day-tour-to-the-herouni-telescope-ff22f46e",
@@ -1623,6 +1723,31 @@
   "meet": null,
   "desc": "Day 1",
   "esora": "https://esora.app/en/events/guided-mount-elbrus-ascent-9c71938c"
+ },
+ {
+  "slug": "ascent-of-mount-ararat-ab6baa1e",
+  "name": {
+   "en": "Ascent of Mount Ararat",
+   "hy": "Արարատի վերելք",
+   "ru": "Восхождение на Арарат"
+  },
+  "start": "2027-08-12",
+  "end": "2027-08-17",
+  "org": "Lavash Tour",
+  "ig": "lavashtour",
+  "place": "Mount Ararat",
+  "lat": 39.7024393,
+  "lng": 44.2990761,
+  "price": null,
+  "book": "https://www.instagram.com/p/DgXL012DO7_/",
+  "km": null,
+  "gain": null,
+  "summit": 5165.0,
+  "diffText": null,
+  "back": null,
+  "meet": null,
+  "desc": "A 6-day expedition ascending Mount Ararat (5,165 m) and visiting historical sites across Ani, Bayazet, Van, and Kars.",
+  "esora": "https://esora.app/en/events/ascent-of-mount-ararat-ab6baa1e"
  },
  {
   "slug": "verelk-elbrus-5642m-f800f020",
