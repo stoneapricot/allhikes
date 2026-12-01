@@ -1,55 +1,5 @@
 [
  {
-  "slug": "khayking-v-ushchele-angelov-73c0decd",
-  "name": {
-   "en": "Hiking in Angels' Canyon",
-   "hy": "Քայլարշավ Հրեշտակների կիրճում",
-   "ru": "Хайкинг в ущелье Ангелов"
-  },
-  "start": "2026-12-01",
-  "end": null,
-  "org": "Imagine Tour",
-  "ig": "tour_imagine",
-  "place": "Angels' Canyon",
-  "lat": 39.9498788,
-  "lng": 44.74117630000001,
-  "price": null,
-  "book": "https://www.instagram.com/p/DgPlc7Sot7I/",
-  "km": null,
-  "gain": null,
-  "summit": null,
-  "diffText": null,
-  "back": null,
-  "meet": null,
-  "desc": "A trip to the corner of Armenia home to Khor Virap.",
-  "esora": "https://esora.app/en/events/khayking-v-ushchele-angelov-73c0decd"
- },
- {
-  "slug": "evening-run-e01a5aea",
-  "name": {
-   "en": "Evening Run with TriClub Yerevan",
-   "hy": "Երեկոյան վազք TriClub Yerevan-ի հետ",
-   "ru": "Вечерняя пробежка с TriClub Yerevan"
-  },
-  "start": "2026-12-01T18:30:00+04:00",
-  "end": null,
-  "org": "TriClub Yerevan",
-  "ig": "triclubyerevan",
-  "place": "Vardavar Lake",
-  "lat": 40.1536352,
-  "lng": 44.5274223,
-  "price": 0,
-  "book": "https://www.instagram.com/p/DgW8pYuN-OW/",
-  "km": null,
-  "gain": null,
-  "summit": null,
-  "diffText": null,
-  "back": null,
-  "meet": null,
-  "desc": "Free group run open to all fitness levels. Just show up.",
-  "esora": "https://esora.app/en/events/evening-run-e01a5aea"
- },
- {
   "slug": "morning-run-c7f769bd",
   "name": {
    "en": "Morning Run",
@@ -75,6 +25,56 @@
   "esora": "https://esora.app/en/events/morning-run-c7f769bd"
  },
  {
+  "slug": "evening-run-e01a5aea",
+  "name": {
+   "en": "Evening Run with TriClub Yerevan",
+   "hy": "Երեկոյան վազք TriClub Yerevan-ի հետ",
+   "ru": "Вечерняя пробежка с TriClub Yerevan"
+  },
+  "start": "2026-12-02T18:00:00+04:00",
+  "end": null,
+  "org": "TriClub Yerevan",
+  "ig": "triclubyerevan",
+  "place": "Karen Demirchyan Sports and Concerts Complex",
+  "lat": 40.188302,
+  "lng": 44.483193,
+  "price": 0,
+  "book": "https://www.instagram.com/p/DgW8pYuN-OW/",
+  "km": null,
+  "gain": null,
+  "summit": null,
+  "diffText": null,
+  "back": null,
+  "meet": null,
+  "desc": "Free group run open to all fitness levels. Just show up.",
+  "esora": "https://esora.app/en/events/evening-run-e01a5aea"
+ },
+ {
+  "slug": "kruzhochki-run-f36a3a14",
+  "name": {
+   "en": "Kruzhochki Run",
+   "hy": "Kruzhochki Run",
+   "ru": "Kruzhochki Run"
+  },
+  "start": "2026-12-03T20:00:00+04:00",
+  "end": null,
+  "org": "Yerevan Run",
+  "ig": "yerevanrun",
+  "place": "Karen Demirchyan Sports and Concerts Complex",
+  "lat": 40.188302,
+  "lng": 44.483193,
+  "price": 0,
+  "book": "https://www.instagram.com/p/DgXzJHPiDtc/",
+  "km": 5.0,
+  "gain": null,
+  "summit": null,
+  "diffText": null,
+  "back": null,
+  "meet": null,
+  "desc": "A 5–7 km group run.",
+  "esora": "https://esora.app/en/events/kruzhochki-run-f36a3a14"
+ },
+ {
   "slug": "hiking-mount-ayrikar-f4c3c1d4",
   "name": {
    "en": "Hiking Mount Ayrikar",
@@ -98,6 +98,56 @@
   "meet": "near SAS supermarket at Yeritasardakan.",
   "desc": "A hike in the Bovakar mountains to Mount Ayrikar in the Tavush region, offering views of Dilijan and the Miapor and Areguni mountain ranges. On the way, there will be a stop at the Tsovagyugh food court.",
   "esora": "https://esora.app/en/events/hiking-mount-ayrikar-f4c3c1d4"
+ },
+ {
+  "slug": "ascent-of-mount-lalvar-656c339c",
+  "name": {
+   "en": "Ascent of Mount Lalvar",
+   "hy": "Վերելք Լալվար լեռ",
+   "ru": "Восхождение на гору Лалвар"
+  },
+  "start": "2026-12-05T07:30:00+04:00",
+  "end": null,
+  "org": "Lavash Tour",
+  "ig": "lavashtour",
+  "place": "Aram Manukyan Bust",
+  "lat": 40.1784375,
+  "lng": 44.5154844,
+  "price": 10000,
+  "book": "https://www.instagram.com/p/DgXrkHhjNrV/",
+  "km": 15.0,
+  "gain": 2552.0,
+  "summit": 2552.0,
+  "diffText": "medium",
+  "back": null,
+  "meet": null,
+  "desc": "A hike to the highest peak of the Somkheti (Virahayots) mountain range, Mount Lalvar (2552 m) in Lori Province, offering views of the Debed gorge and surrounding landscapes.",
+  "esora": "https://esora.app/en/events/ascent-of-mount-lalvar-656c339c"
+ },
+ {
+  "slug": "hiking-mount-sarnut-c4755f42",
+  "name": {
+   "en": "Hiking Mount Sarnut",
+   "hy": "Վերելք Սառնուտ լեռ",
+   "ru": "Восхождение на гору Сарнут"
+  },
+  "start": "2026-12-05T07:30:00+04:00",
+  "end": null,
+  "org": "Trichq Hiking Club",
+  "ig": "trichq_hiking_club_",
+  "place": "Sarnut",
+  "lat": 40.6322222,
+  "lng": 45.0641667,
+  "price": 9000,
+  "book": "https://www.instagram.com/p/DgXn5cYCPL0/",
+  "km": 10.0,
+  "gain": 700.0,
+  "summit": null,
+  "diffText": "moderate",
+  "back": null,
+  "meet": null,
+  "desc": "Ascent of Mount Sarnut in the Areguni mountain range (Gegharkunik Province) with 4x4 off-road vehicle transport.",
+  "esora": "https://esora.app/en/events/hiking-mount-sarnut-c4755f42"
  },
  {
   "slug": "winter-ascent-to-mt-ishots-and-tsakut-57c1efd8",
@@ -300,6 +350,106 @@
   "esora": "https://esora.app/en/events/gnishiki-kirchov-75f011c9"
  },
  {
+  "slug": "kapuyt-circular-hiking-trail-720c75f0",
+  "name": {
+   "en": "Kapuyt Circular Hike",
+   "hy": "Կապույտի շրջանաձև երթուղի",
+   "ru": "Кольцевой маршрут в Капуйт"
+  },
+  "start": "2026-12-06T07:00:00+04:00",
+  "end": null,
+  "org": "North Peak Mountain Club",
+  "ig": "northpeakmc",
+  "place": "Blue Mosque",
+  "lat": 40.1782416,
+  "lng": 44.5055163,
+  "price": null,
+  "book": "https://www.instagram.com/p/DgZrUjqDQFH/",
+  "km": 16.0,
+  "gain": null,
+  "summit": null,
+  "diffText": null,
+  "back": null,
+  "meet": "near SAS supermarket at 35 Isahakyan St., Yerevan (arrive 10 minutes early).",
+  "desc": "An easy hike in Vayots Dzor province, suitable also for beginners. Starting from the village of Kapuyt, the circular trail covers about 16 km with an 800 m elevation gain, featuring rock-cut khachkars, the natural rock arch of Kapuyt, and panoramic landscapes.",
+  "esora": "https://esora.app/en/events/kapuyt-circular-hiking-trail-720c75f0"
+ },
+ {
+  "slug": "hiking-mount-armaghan-1daf5bc7",
+  "name": {
+   "en": "Hiking Mount Armaghan",
+   "hy": "Վերելք Արմաղան լեռ",
+   "ru": "Восхождение на гору Армаган"
+  },
+  "start": "2026-12-06T07:30:00+04:00",
+  "end": null,
+  "org": "Lavash Tour",
+  "ig": "lavashtour",
+  "place": "Aram Manukyan Bust",
+  "lat": 40.1784375,
+  "lng": 44.5154844,
+  "price": 9500,
+  "book": "https://www.instagram.com/p/DgZm41KDLO7/",
+  "km": 10.0,
+  "gain": 2829.0,
+  "summit": 2829.0,
+  "diffText": null,
+  "back": null,
+  "meet": "near the statue of Aram Manukyan by Republic Square metro station. Please arrive 10 minutes early.",
+  "desc": "A hike to Mount Armaghan (2,829 m) in Gegharkunik Province, offering views of Lake Sevan, the Geghama, and Vardenis mountain ranges. At the summit sits a crater lake with a diameter of 400 meters and a depth of 50 meters, along with a church built on the site of an old chapel.",
+  "esora": "https://esora.app/en/events/hiking-mount-armaghan-1daf5bc7"
+ },
+ {
+  "slug": "voskesar-hike-from-lori-to-tavush-c0a48d95",
+  "name": {
+   "en": "Voskesar: Hike from Lori to Tavush",
+   "hy": "Վերելք Ոսկեսար․ Լոռիից Տավուշ",
+   "ru": "Восхождение на Воскесар: поход из Лори в Тавуш"
+  },
+  "start": "2026-12-06T07:30:00+04:00",
+  "end": null,
+  "org": "Armenian Geographic",
+  "ig": "armenian_geographic",
+  "place": "Martiros Saryan Park",
+  "lat": 40.1873122,
+  "lng": 44.514339899999996,
+  "price": 9500,
+  "book": "https://www.facebook.com/events/1513093054070456/",
+  "km": 15.0,
+  "gain": 750.0,
+  "summit": 2173.0,
+  "diffText": null,
+  "back": null,
+  "meet": "Martiros Sarian Park at 07:30 (arrive at least 10 minutes earlier; buses depart on time)",
+  "desc": "A hike from Lori to Tavush, following the route from Fioletovo to Dilijan.",
+  "esora": "https://esora.app/en/events/voskesar-hike-from-lori-to-tavush-c0a48d95"
+ },
+ {
+  "slug": "mount-kapanu-hike-e8cc91dd",
+  "name": {
+   "en": "Hiking Mount Kapanu",
+   "hy": "Վերելք Կապանու լեռ",
+   "ru": "Восхождение на гору Капану"
+  },
+  "start": "2026-12-06T07:30:00+04:00",
+  "end": null,
+  "org": "Trichq Hiking Club",
+  "ig": "trichq_hiking_club_",
+  "place": "Kapanu",
+  "lat": 40.6347222,
+  "lng": 44.4088889,
+  "price": 8500,
+  "book": "https://www.instagram.com/p/DgXhudvCEGL/",
+  "km": 12.0,
+  "gain": 770.0,
+  "summit": null,
+  "diffText": "moderate",
+  "back": null,
+  "meet": null,
+  "desc": "Hike to Mount Kapanu in the Tsaghkunyats mountain range, Aragatsotn Province, with off-road vehicle transport.",
+  "esora": "https://esora.app/en/events/mount-kapanu-hike-e8cc91dd"
+ },
+ {
   "slug": "long-run-bf49bb3f",
   "name": {
    "en": "Sunday Long Run",
@@ -375,6 +525,56 @@
   "esora": "https://esora.app/en/events/hiking-mount-yeghnakhaghats-from-karinj-d310bffc"
  },
  {
+  "slug": "hiking-to-the-pink-canyon-92460eb8",
+  "name": {
+   "en": "Pink Gorge Hike",
+   "hy": "Քայլարշավ Վարդագույն կիրճում",
+   "ru": "Поход в Розовый каньон"
+  },
+  "start": "2026-12-06T09:00:00+04:00",
+  "end": null,
+  "org": "Trichq Hiking Club",
+  "ig": "trichq_hiking_club_",
+  "place": "Pink Canyon",
+  "lat": 40.067313,
+  "lng": 44.63609160000001,
+  "price": 7000,
+  "book": "https://www.instagram.com/p/DgXZ-c-iDSL/",
+  "km": 13.0,
+  "gain": null,
+  "summit": null,
+  "diffText": null,
+  "back": null,
+  "meet": null,
+  "desc": "A 13 km hike suitable for beginners.",
+  "esora": "https://esora.app/en/events/hiking-to-the-pink-canyon-92460eb8"
+ },
+ {
+  "slug": "botanichesky-longrun-363542d6",
+  "name": {
+   "en": "Botanichesky Longrun",
+   "hy": "Բուսաբանական լոնգռան",
+   "ru": "Ботанический лонгран"
+  },
+  "start": "2026-12-06T10:00:00+04:00",
+  "end": null,
+  "org": "Yerevan Run",
+  "ig": "yerevanrun",
+  "place": "Yerevan Botanical Garden",
+  "lat": 40.2110317,
+  "lng": 44.5572357,
+  "price": 0,
+  "book": "https://www.instagram.com/p/DgXzJHPiDtc/",
+  "km": null,
+  "gain": null,
+  "summit": null,
+  "diffText": null,
+  "back": null,
+  "meet": null,
+  "desc": "A club long run organized by Yerevan Run at the Yerevan Botanical Garden.",
+  "esora": "https://esora.app/en/events/botanichesky-longrun-363542d6"
+ },
+ {
   "slug": "hiking-tapi-urts-77ef314f",
   "name": {
    "en": "Hiking Tapi – Urts",
@@ -423,6 +623,31 @@
   "meet": null,
   "desc": "For detailed information, message the organizer on Instagram or leave a \"+\" in the comments.",
   "esora": "https://esora.app/en/events/ascent-to-mount-ara-1c806762"
+ },
+ {
+  "slug": "winter-ascent-of-mount-khustup-4c005b7e",
+  "name": {
+   "en": "Winter Ascent of Mount Khustup",
+   "hy": "Ձմեռային վերելք Խուստուփ լեռ",
+   "ru": "Зимнее восхождение на гору Хуступ"
+  },
+  "start": "2026-12-12T07:00:00+04:00",
+  "end": "2026-12-13",
+  "org": "Lavash Tour",
+  "ig": "lavashtour",
+  "place": "Aram Manukyan Bust",
+  "lat": 40.1784375,
+  "lng": 44.5154844,
+  "price": 40000,
+  "book": "https://www.instagram.com/p/DgaExzTDA4l/",
+  "km": 18.0,
+  "gain": 3201.0,
+  "summit": 3201.0,
+  "diffText": "hard",
+  "back": null,
+  "meet": "near the statue of Aram Manukyan next to Republic Square metro station at 06:50 (departure at 07:00).",
+  "desc": "A two-day winter hike to the peak of Mount Khustup (3201 m) with an overnight stay in a guesthouse in Shishkert village. Hiking experience is required.",
+  "esora": "https://esora.app/en/events/winter-ascent-of-mount-khustup-4c005b7e"
  },
  {
   "slug": "hiking-to-shkhmurad-monastery-itsakar-and-hakhum-f426eda8",
@@ -573,6 +798,31 @@
   "meet": null,
   "desc": "A hike in the Ararat Province exploring Golden Rocks Gorge, characterized by vertical cliffs glowing gold in the sun, narrow stone passages, a dry riverbed reminiscent of an \"Armenian Arizona,\" and animal-shaped rock formations. The route concludes with a panoramic view of Mount Ararat.",
   "esora": "https://esora.app/en/events/golden-rocks-canyon-hiking-35db07ea"
+ },
+ {
+  "slug": "khayking-v-ushchele-angelov-73c0decd",
+  "name": {
+   "en": "Hiking in Angels' Canyon",
+   "hy": "Քայլարշավ Հրեշտակների կիրճում",
+   "ru": "Хайкинг в ущелье Ангелов"
+  },
+  "start": "2026-12-19",
+  "end": null,
+  "org": "Imagine Tour",
+  "ig": "tour_imagine",
+  "place": "Angels' Canyon",
+  "lat": 39.9498788,
+  "lng": 44.74117630000001,
+  "price": null,
+  "book": "https://www.instagram.com/p/DgPlc7Sot7I/",
+  "km": null,
+  "gain": null,
+  "summit": null,
+  "diffText": null,
+  "back": null,
+  "meet": null,
+  "desc": "A trip to the corner of Armenia home to Khor Virap.",
+  "esora": "https://esora.app/en/events/khayking-v-ushchele-angelov-73c0decd"
  },
  {
   "slug": "day-tour-to-the-herouni-telescope-ff22f46e",
