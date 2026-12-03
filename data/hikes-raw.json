@@ -1,55 +1,5 @@
 [
  {
-  "slug": "morning-run-c7f769bd",
-  "name": {
-   "en": "Morning Run",
-   "hy": "Առավոտյան վազք",
-   "ru": "Утренняя пробежка"
-  },
-  "start": "2026-12-02T07:00:00+04:00",
-  "end": null,
-  "org": "TriClub Yerevan",
-  "ig": "triclubyerevan",
-  "place": "Yerevan Botanical Garden",
-  "lat": 40.2110317,
-  "lng": 44.5572357,
-  "price": 0,
-  "book": "https://www.instagram.com/p/DgW8pYuN-OW/",
-  "km": null,
-  "gain": null,
-  "summit": null,
-  "diffText": null,
-  "back": null,
-  "meet": null,
-  "desc": "",
-  "esora": "https://esora.app/en/events/morning-run-c7f769bd"
- },
- {
-  "slug": "evening-run-e01a5aea",
-  "name": {
-   "en": "Evening Run with TriClub Yerevan",
-   "hy": "Երեկոյան վազք TriClub Yerevan-ի հետ",
-   "ru": "Вечерняя пробежка с TriClub Yerevan"
-  },
-  "start": "2026-12-02T18:00:00+04:00",
-  "end": null,
-  "org": "TriClub Yerevan",
-  "ig": "triclubyerevan",
-  "place": "Karen Demirchyan Sports and Concerts Complex",
-  "lat": 40.188302,
-  "lng": 44.483193,
-  "price": 0,
-  "book": "https://www.instagram.com/p/DgW8pYuN-OW/",
-  "km": null,
-  "gain": null,
-  "summit": null,
-  "diffText": null,
-  "back": null,
-  "meet": null,
-  "desc": "Free group run open to all fitness levels. Just show up.",
-  "esora": "https://esora.app/en/events/evening-run-e01a5aea"
- },
- {
   "slug": "kruzhochki-run-f36a3a14",
   "name": {
    "en": "Kruzhochki Run",
@@ -198,6 +148,31 @@
   "meet": "7 Vazgen Sargsyan St. Return by 22:00.",
   "desc": "Ascent of Mount Artanish (2,461 m) with views overlooking Lake Sevan.",
   "esora": "https://esora.app/en/events/hiking-mount-artanish-078b4b28"
+ },
+ {
+  "slug": "hike-to-andzavadjur-and-zozo-gorges-5f815c8f",
+  "name": {
+   "en": "Hike to Andzavadjur and Zozo Gorges",
+   "hy": "Արշավ Անձավաջրի եւ Զոզոյի կիրճեր",
+   "ru": "Поход в ущелья Андзаваджур и Зозо"
+  },
+  "start": "2026-12-05T09:00:00+04:00",
+  "end": null,
+  "org": "ARI Hiking Club",
+  "ig": "ari_hiking_club",
+  "place": "Yerevan",
+  "lat": null,
+  "lng": null,
+  "price": 9500,
+  "book": "https://www.instagram.com/p/DgcU_A3FrZu/",
+  "km": 9.0,
+  "gain": null,
+  "summit": null,
+  "diffText": null,
+  "back": "17:00",
+  "meet": "Sakharov Square.",
+  "desc": "Hike length: 9 km.",
+  "esora": "https://esora.app/en/events/hike-to-andzavadjur-and-zozo-gorges-5f815c8f"
  },
  {
   "slug": "verkhom-po-olenim-tropam-42c4571a",
@@ -425,6 +400,31 @@
   "esora": "https://esora.app/en/events/voskesar-hike-from-lori-to-tavush-c0a48d95"
  },
  {
+  "slug": "hiking-mount-kamar-f7ebef7d",
+  "name": {
+   "en": "Hiking Mount Kamar",
+   "hy": "Վերելք Կամար լեռ",
+   "ru": "Восхождение на гору Камар"
+  },
+  "start": "2026-12-06T07:30:00+04:00",
+  "end": null,
+  "org": "ArmLand Adventure & Travel",
+  "ig": "armland_adventure",
+  "place": "Yerevan",
+  "lat": null,
+  "lng": null,
+  "price": 8000,
+  "book": "https://armland.am/hy/hike-kamar-mount/?utm_source=esora.app&utm_medium=referral&utm_campaign=Hiking+Mount+Kamar",
+  "km": null,
+  "gain": null,
+  "summit": 2738.0,
+  "diffText": null,
+  "back": null,
+  "meet": "Republic Square, start of Vazgen Sargsyan Street near Marriott Hotel.",
+  "desc": "A hike to Mount Kamar (2,738 m), one of the peaks of the Pambak mountain range in Aragatsotn Province. Participants are insured through Nairi Insurance.",
+  "esora": "https://esora.app/en/events/hiking-mount-kamar-f7ebef7d"
+ },
+ {
   "slug": "mount-kapanu-hike-e8cc91dd",
   "name": {
    "en": "Hiking Mount Kapanu",
@@ -448,6 +448,31 @@
   "meet": null,
   "desc": "Hike to Mount Kapanu in the Tsaghkunyats mountain range, Aragatsotn Province, with off-road vehicle transport.",
   "esora": "https://esora.app/en/events/mount-kapanu-hike-e8cc91dd"
+ },
+ {
+  "slug": "azgayin-arahet-taratumb-hors-tapalots-ler-f6c12eb9",
+  "name": {
+   "en": "National Trail: Taratumb to Hors and Mt. Tapalots",
+   "hy": "Ազգային արահետ՝ Թառաթումբից Հորս, Տապալոց լեռ",
+   "ru": "Национальная тропа: Таратумб — Орс и гора Тапалоц"
+  },
+  "start": "2026-12-06T08:00:00+04:00",
+  "end": null,
+  "org": "ARI Hiking Club",
+  "ig": "ari_hiking_club",
+  "place": "Yerevan",
+  "lat": null,
+  "lng": null,
+  "price": 12500,
+  "book": "https://www.instagram.com/p/Df19yGWFJJS/",
+  "km": 13.0,
+  "gain": 640.0,
+  "summit": 2160.0,
+  "diffText": null,
+  "back": "20:30",
+  "meet": "Sakharov Square (Nalbandyan-Pushkin corner, near the former fire station). Please arrive 10 minutes before departure; the group does not wai",
+  "desc": "A hike along a section of the National Trail in Vayots Dzor. The route begins in the village of Taratumb, ascends Mount Tapalots (2,160 m) with views of the snow-covered peaks of the Texar and Karkatar ranges, and concludes with a visit to the Orbelian princely palace in Hors.",
+  "esora": "https://esora.app/en/events/azgayin-arahet-taratumb-hors-tapalots-ler-f6c12eb9"
  },
  {
   "slug": "long-run-bf49bb3f",
@@ -750,6 +775,31 @@
   "esora": "https://esora.app/en/events/dragons-fly-120m-rope-jumping-2f72ff8b"
  },
  {
+  "slug": "mount-teksar-spitakavor-and-shativank-da8efa55",
+  "name": {
+   "en": "Mount Teksar: Spitakavor and Shativank",
+   "hy": "Թեքսարի լեռներ. Սպիտակավոր և Շատիվանք",
+   "ru": "Горы Тексар: Спитакавор и Шативанк"
+  },
+  "start": "2026-12-13T07:30:00+04:00",
+  "end": null,
+  "org": "ArmLand Adventure & Travel",
+  "ig": "armland_adventure",
+  "place": "Vayots Dzor Province",
+  "lat": 39.764199600000005,
+  "lng": 45.3337528,
+  "price": 9000,
+  "book": "https://www.facebook.com/events/40426855620294259/",
+  "km": 18.0,
+  "gain": 600.0,
+  "summit": null,
+  "diffText": null,
+  "back": null,
+  "meet": "Republic Square, beginning of Vazgen Sargsyan Street near Marriott Hotel.",
+  "desc": "A hike in Vayots Dzor exploring the mountain trails of Teksar and historical monasteries.",
+  "esora": "https://esora.app/en/events/mount-teksar-spitakavor-and-shativank-da8efa55"
+ },
+ {
   "slug": "mets-parakhadem-9b4f9ed9",
   "name": {
    "en": "Ascent of Mets Parakhadem",
@@ -848,6 +898,31 @@
   "meet": null,
   "desc": "The world's first giant radio-optical telescope, the atmosphere of a research institute among mountain landscapes, and a picnic in great company.",
   "esora": "https://esora.app/en/events/day-tour-to-the-herouni-telescope-ff22f46e"
+ },
+ {
+  "slug": "mount-ilkasar-and-angels-canyon-02442196",
+  "name": {
+   "en": "Mount Ilkasar and Angels' Canyon",
+   "hy": "Իլկասար լեռ և Հրեշտակների ձոր",
+   "ru": "Гора Илкасар и Ущелье ангелов"
+  },
+  "start": "2026-12-20T07:30:00+04:00",
+  "end": null,
+  "org": "ArmLand Adventure & Travel",
+  "ig": "armland_adventure",
+  "place": "Yerevan",
+  "lat": null,
+  "lng": null,
+  "price": 8500,
+  "book": "https://www.facebook.com/events/1932278964795935/",
+  "km": 18.0,
+  "gain": null,
+  "summit": null,
+  "diffText": null,
+  "back": null,
+  "meet": "Republic Square, beginning of Vazgen Sargsyan Street near Marriott Hotel.",
+  "desc": "A hiking trip in Ararat Province covering about 18 km. The day begins with an ascent of Mount Ilkasar (1,462 m, also known as Odzasar), where ruins of an ancient fortress stand on the summit with panoramic views of Mount Ararat, the Ararat plain, and the surrounding mountains. After the descent, the",
+  "esora": "https://esora.app/en/events/mount-ilkasar-and-angels-canyon-02442196"
  },
  {
   "slug": "tapi-gevorg-marzpetunu-berd-cffd6732",
@@ -1096,7 +1171,7 @@
   "diffText": null,
   "back": null,
   "meet": null,
-  "desc": "A 6-day ascent along the Marangu route to Africa's highest point, Mount Kilimanjaro (5,895 m), with overnight stays in mountain huts.",
+  "desc": "A hike to the highest point in Africa, Mount Kilimanjaro (5895 m).",
   "esora": "https://esora.app/en/events/kilimanjaro-expedition-04b0f819"
  },
  {
@@ -1127,26 +1202,26 @@
  {
   "slug": "likiakan-arahet-kentronakan-7-or-lycian-way-7-days-c398c690",
   "name": {
-   "en": "Lycian Way: Central Section Trek",
+   "en": "Lycian Way: Central Section 7 Days",
    "hy": "Լիկիական արահետ․ կենտրոնական հատված",
    "ru": "Ликийская тропа: центральная часть"
   },
-  "start": "2027-03-22T07:15:00+04:00",
+  "start": "2027-03-22T05:15:00+04:00",
   "end": null,
   "org": "Hamshen Tour",
   "ig": "hamshen_tour",
   "place": "Hamshen Tour",
   "lat": 40.179468899999996,
   "lng": 44.521760199999996,
-  "price": 850,
-  "book": "https://hamshen.am/hy/tours/costandnupolis-stambul?utm_source=esora.app&utm_medium=referral&utm_campaign=Lycian+Way%3A+Central+Section+Trek",
+  "price": 780,
+  "book": "https://hamshen.am/hy/tours/costandnupolis-stambul?utm_source=esora.app&utm_medium=referral&utm_campaign=Lycian+Way%3A+Central+Section+7+Days",
   "km": 100.0,
   "gain": null,
   "summit": null,
   "diffText": null,
   "back": null,
   "meet": null,
-  "desc": "A 7-day trekking tour across the central Lycian Way, covering over 100 km across five hiking days from Kalkan to Demre. The route requires good physical fitness and endurance for long-distance hikes.",
+  "desc": "A seven-day trekking journey along the central section of the Lycian Way, covering over 100 km from Kalkan to Demre across five hiking days. Designed for participants with good physical fitness and experience in long hikes.",
   "esora": "https://esora.app/en/events/likiakan-arahet-kentronakan-7-or-lycian-way-7-days-c398c690"
  },
  {
@@ -1496,7 +1571,7 @@
   "diffText": null,
   "back": null,
   "meet": null,
-  "desc": "A journey to Svaneti, the highest region in Georgia, where defensive towers have stood among the Caucasus Mountains for centuries.",
+  "desc": "A journey to Svaneti, one of the highest and most impressive mountainous regions of Georgia, known for its medieval villages, ancient defensive towers guarding the Caucasus Mountains, and mountain views.",
   "esora": "https://esora.app/en/events/svaneti-de29cc0f"
  },
  {
@@ -1621,7 +1696,7 @@
   "diffText": null,
   "back": null,
   "meet": null,
-  "desc": "An expedition including ascents of Sis and Masis. The climb is difficult and open only to participants with hiking experience.",
+  "desc": "An expedition climbing both peaks of the Armenian Highlands: Sis and Masis.",
   "esora": "https://esora.app/en/events/verelk-sis-ev-masis-b968bfc4"
  },
  {
@@ -2052,7 +2127,7 @@
  {
   "slug": "climbing-mount-elbrus-8cfc403c",
   "name": {
-   "en": "Ascent of Mount Elbrus",
+   "en": "Climbing Mount Elbrus",
    "hy": "Վերելք Էլբրուս",
    "ru": "Восхождение на Эльбрус"
   },
@@ -2071,7 +2146,7 @@
   "diffText": null,
   "back": null,
   "meet": null,
-  "desc": "Ascent of Mount Elbrus, the highest point and highest volcano in Europe, organized as part of the \"7 Volcanoes of the World\" project.",
+  "desc": "Climbing Mount Elbrus, the highest point and volcano in Europe, as part of the 7 Volcanoes of the World project. The ascent follows the classic southern route.",
   "esora": "https://esora.app/en/events/climbing-mount-elbrus-8cfc403c"
  },
  {
@@ -2182,7 +2257,7 @@
    "ru": "Восхождение на гору Джило"
   },
   "start": "2027-09-04T06:00:00+04:00",
-  "end": null,
+  "end": "2027-09-08",
   "org": "Armenian Geographic",
   "ig": "armenian_geographic",
   "place": "Yerevan",
@@ -2192,11 +2267,11 @@
   "book": "https://www.facebook.com/events/1848143326176781/",
   "km": null,
   "gain": null,
-  "summit": 4135.0,
+  "summit": null,
   "diffText": null,
   "back": null,
   "meet": null,
-  "desc": "Ascent to Mount Jilo (4,135 m), the third-highest peak of the Armenian Highlands and the highest point of the Korduk Mountains.",
+  "desc": "Ascent to Mount Jilo (Cilo / Jogha), the highest peak of the Kordvats (Hakkari) Mountains and the third highest peak of the Armenian Highlands at 4,135 meters.",
   "esora": "https://esora.app/en/events/verelk-jilo-2027-9302ab32"
  },
  {
@@ -2277,12 +2352,12 @@
  {
   "slug": "verelk-kajkar-2027-fe762333",
   "name": {
-   "en": "Ascent of Mount Kaçkar 2027",
+   "en": "Ascent of Mount Kaçkar",
    "hy": "Վերելք Քաջքար 2027",
    "ru": "Восхождение на гору Качкар 2027"
   },
   "start": "2027-09-18T06:00:00+04:00",
-  "end": null,
+  "end": "2027-09-21",
   "org": "Armenian Geographic",
   "ig": "armenian_geographic",
   "place": "Khachkar Park",
@@ -2296,7 +2371,7 @@
   "diffText": null,
   "back": null,
   "meet": null,
-  "desc": "An ascent to Mount Kaçkar (3,937 m), the highest peak of the Eastern Pontic Mountains.",
+  "desc": "Ascent to the highest peak of the Pontic Mountains — Mount Kaçkar (3,937 m).",
   "esora": "https://esora.app/en/events/verelk-kajkar-2027-fe762333"
  },
  {
