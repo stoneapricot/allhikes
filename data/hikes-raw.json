@@ -1,30 +1,5 @@
 [
  {
-  "slug": "kruzhochki-run-f36a3a14",
-  "name": {
-   "en": "Kruzhochki Run",
-   "hy": "Kruzhochki Run",
-   "ru": "Kruzhochki Run"
-  },
-  "start": "2026-12-03T20:00:00+04:00",
-  "end": null,
-  "org": "Yerevan Run",
-  "ig": "yerevanrun",
-  "place": "Karen Demirchyan Sports and Concerts Complex",
-  "lat": 40.188302,
-  "lng": 44.483193,
-  "price": 0,
-  "book": "https://www.instagram.com/p/DgXzJHPiDtc/",
-  "km": 5.0,
-  "gain": null,
-  "summit": null,
-  "diffText": null,
-  "back": null,
-  "meet": null,
-  "desc": "A 5–7 km group run.",
-  "esora": "https://esora.app/en/events/kruzhochki-run-f36a3a14"
- },
- {
   "slug": "hiking-mount-ayrikar-f4c3c1d4",
   "name": {
    "en": "Hiking Mount Ayrikar",
@@ -123,6 +98,31 @@
   "meet": "5 Byron Street (opposite Poplavok park). The group will wait up to 10 minutes.",
   "desc": "A winter hike in the Margavet mountains offering views of the Pambak mountain range and fir tree slopes.",
   "esora": "https://esora.app/en/events/winter-ascent-to-mt-ishots-and-tsakut-57c1efd8"
+ },
+ {
+  "slug": "climbing-mt-yeranos-and-azat-lake-a04d4bfe",
+  "name": {
+   "en": "Climbing Mt. Yeranos and Azat Lake",
+   "hy": "Երանոս լեռան վերելք և Ազատի լիճ",
+   "ru": "Восхождение на гору Еранос и озеро Азат"
+  },
+  "start": "2026-12-05T08:00:00+04:00",
+  "end": null,
+  "org": "We Hike Armenia",
+  "ig": "wehike.am",
+  "place": "Azat Reservoir Viewpoint",
+  "lat": 40.0776307,
+  "lng": 44.6055048,
+  "price": 20000,
+  "book": "https://www.instagram.com/p/Dge8tAxjSv-/",
+  "km": 14.0,
+  "gain": null,
+  "summit": null,
+  "diffText": "medium",
+  "back": null,
+  "meet": null,
+  "desc": "Distance and altitude gain: 14 km | 1000 m",
+  "esora": "https://esora.app/en/events/climbing-mt-yeranos-and-azat-lake-a04d4bfe"
  },
  {
   "slug": "hiking-mount-artanish-078b4b28",
@@ -250,6 +250,31 @@
   "esora": "https://esora.app/en/events/hiking-goshavank-to-lake-parz-df760b17"
  },
  {
+  "slug": "arjasar-and-plech-592b0675",
+  "name": {
+   "en": "Arjasar and Plech",
+   "hy": "Արջասար և պլեճ",
+   "ru": "Арджасар и плеч"
+  },
+  "start": "2026-12-06",
+  "end": null,
+  "org": "110 Places Hiking Club",
+  "ig": "110_places",
+  "place": "Yerevan",
+  "lat": null,
+  "lng": null,
+  "price": 11000,
+  "book": "https://www.instagram.com/p/Dgem_CWgIDz/",
+  "km": 8.0,
+  "gain": 400.0,
+  "summit": null,
+  "diffText": "easy to moderate",
+  "back": null,
+  "meet": null,
+  "desc": "A winter mountain trail with calm pacing, scenic views, and plech.",
+  "esora": "https://esora.app/en/events/arjasar-and-plech-592b0675"
+ },
+ {
   "slug": "winter-ascent-to-mount-khustup-8cb47eae",
   "name": {
    "en": "Winter Ascent to Mount Khustup",
@@ -275,6 +300,31 @@
   "esora": "https://esora.app/en/events/winter-ascent-to-mount-khustup-8cb47eae"
  },
  {
+  "slug": "ascent-of-5-peaks-in-the-bovakar-mountains-d9b871fb",
+  "name": {
+   "en": "Ascent of 5 Peaks in the Bovakar Mountains",
+   "hy": "Վերելք 5 գագաթ Բովաքարի լեռներում",
+   "ru": "Восхождение на 5 вершин в горах Бовакар"
+  },
+  "start": "2026-12-06T06:00:00+04:00",
+  "end": null,
+  "org": "Kharuyk Hiking Club",
+  "ig": "kharuyk_hiking_club",
+  "place": "Yeritasardakan",
+  "lat": 40.187047,
+  "lng": 44.521098099999996,
+  "price": 9500,
+  "book": "https://www.instagram.com/p/Dge0IdzCEq_/",
+  "km": 22.0,
+  "gain": 1500.0,
+  "summit": 2284.0,
+  "diffText": "below moderate",
+  "back": null,
+  "meet": "Yeritasardakan metro park, by the Hands statue. Please arrive 10 minutes early.",
+  "desc": "Hike over five summits in the Bovakar mountain range: Tsakut (2,284 m), Ishots (2,315 m), Surkatar (2,437 m), Neghsar (2,617 m), and Kaptasar (2,627 m).",
+  "esora": "https://esora.app/en/events/ascent-of-5-peaks-in-the-bovakar-mountains-d9b871fb"
+ },
+ {
   "slug": "mtnadzor-kaylarshav-hiking-in-mtnadzor-c6984076",
   "name": {
    "en": "Hiking in Mtnadzor",
@@ -298,6 +348,31 @@
   "meet": "8 Tumanyan St.",
   "desc": "A hike through the untouched forests and wild nature of Tavush.",
   "esora": "https://esora.app/en/events/mtnadzor-kaylarshav-hiking-in-mtnadzor-c6984076"
+ },
+ {
+  "slug": "hiking-in-mtnadzor-gorge-09b1a262",
+  "name": {
+   "en": "Hiking in Mtnadzor Gorge",
+   "hy": "Քայլարշավ Մթնաձորի կիրճում",
+   "ru": "Поход в ущелье Мтнадзор"
+  },
+  "start": "2026-12-06T07:00:00+04:00",
+  "end": null,
+  "org": "We Hike Armenia",
+  "ig": "wehike.am",
+  "place": "Yerevan",
+  "lat": null,
+  "lng": null,
+  "price": 25000,
+  "book": "https://www.instagram.com/p/Deb-3B7myTC/",
+  "km": 15.0,
+  "gain": 300.0,
+  "summit": null,
+  "diffText": "light+",
+  "back": null,
+  "meet": null,
+  "desc": "Distance: 15 km",
+  "esora": "https://esora.app/en/events/hiking-in-mtnadzor-gorge-09b1a262"
  },
  {
   "slug": "gnishiki-kirchov-75f011c9",
@@ -625,6 +700,31 @@
   "esora": "https://esora.app/en/events/hiking-tapi-urts-77ef314f"
  },
  {
+  "slug": "mets-parakhadem-563be866",
+  "name": {
+   "en": "Mets Parakhadem",
+   "hy": "Մեծ Փարախադեմ",
+   "ru": "Мец Парахадем"
+  },
+  "start": "2026-12-12",
+  "end": null,
+  "org": "110 Places Hiking Club",
+  "ig": "110_places",
+  "place": "Mount Mets Parakhadem",
+  "lat": 39.824806699999996,
+  "lng": 44.8620721,
+  "price": 11000,
+  "book": "https://www.instagram.com/p/DWjiD47CDtf/",
+  "km": 14.0,
+  "gain": 900.0,
+  "summit": null,
+  "diffText": "moderate to challenging",
+  "back": null,
+  "meet": null,
+  "desc": "A demanding mountain hike with a long ascent and expansive views, including Mount Ararat.",
+  "esora": "https://esora.app/en/events/mets-parakhadem-563be866"
+ },
+ {
   "slug": "ascent-to-mount-ara-1c806762",
   "name": {
    "en": "Ascent to Mount Ara",
@@ -648,6 +748,31 @@
   "meet": null,
   "desc": "For detailed information, message the organizer on Instagram or leave a \"+\" in the comments.",
   "esora": "https://esora.app/en/events/ascent-to-mount-ara-1c806762"
+ },
+ {
+  "slug": "atan-anidzor-and-plech-hike-f83383e3",
+  "name": {
+   "en": "Atan – Anidzor and Plech Hike",
+   "hy": "Աթան – Անիձոր և պլեճ",
+   "ru": "Поход Атан – Анидзор и плеч"
+  },
+  "start": "2026-12-12",
+  "end": null,
+  "org": "110 Places Hiking Club",
+  "ig": "110_places",
+  "place": "Yerevan",
+  "lat": null,
+  "lng": null,
+  "price": 11000,
+  "book": "https://www.instagram.com/p/Dgem_CWgIDz/",
+  "km": 11.0,
+  "gain": 300.0,
+  "summit": null,
+  "diffText": "moderate",
+  "back": null,
+  "meet": null,
+  "desc": "An exploratory hike through the winter trails of Lori.",
+  "esora": "https://esora.app/en/events/atan-anidzor-and-plech-hike-f83383e3"
  },
  {
   "slug": "winter-ascent-of-mount-khustup-4c005b7e",
@@ -750,6 +875,31 @@
   "esora": "https://esora.app/en/events/hiking-to-the-pink-canyon-26df9834"
  },
  {
+  "slug": "sedvi-fortress-plech-81026467",
+  "name": {
+   "en": "Hike to Sedvi Fortress and Khash",
+   "hy": "Սեդվի ամրոց + խաշ",
+   "ru": "Поход к крепости Седви и хаш"
+  },
+  "start": "2026-12-13",
+  "end": null,
+  "org": "110 Places Hiking Club",
+  "ig": "110_places",
+  "place": "Yerevan",
+  "lat": null,
+  "lng": null,
+  "price": 13000,
+  "book": "https://www.instagram.com/p/DZR8IzZgOg8/",
+  "km": 9.0,
+  "gain": 400.0,
+  "summit": null,
+  "diffText": "moderate",
+  "back": null,
+  "meet": null,
+  "desc": "A hike combining nature, history, and mountain views on the way to Sedvi Fortress, followed by khash after the walk. An alternative meal option is available for those who do not eat khash.",
+  "esora": "https://esora.app/en/events/sedvi-fortress-plech-81026467"
+ },
+ {
   "slug": "dragons-fly-120m-rope-jumping-2f72ff8b",
   "name": {
    "en": "Rope Jumping 120m",
@@ -773,6 +923,31 @@
   "meet": null,
   "desc": "The final rope jumps of the year from a height of 120 meters with a holiday atmosphere.",
   "esora": "https://esora.app/en/events/dragons-fly-120m-rope-jumping-2f72ff8b"
+ },
+ {
+  "slug": "ampasar-winter-hike-b4cde8d9",
+  "name": {
+   "en": "Ampasar Winter Hike",
+   "hy": "Ամպասարի ձմեռային վերելք",
+   "ru": "Зимнее восхождение на Ампасар"
+  },
+  "start": "2026-12-13",
+  "end": null,
+  "org": "110 Places Hiking Club",
+  "ig": "110_places",
+  "place": "Yerevan",
+  "lat": null,
+  "lng": null,
+  "price": 12000,
+  "book": "https://www.instagram.com/p/Dgem_CWgIDz/",
+  "km": 20.0,
+  "gain": 1200.0,
+  "summit": null,
+  "diffText": "moderately difficult",
+  "back": null,
+  "meet": null,
+  "desc": "A long and challenging winter ascent with expansive mountain views.",
+  "esora": "https://esora.app/en/events/ampasar-winter-hike-b4cde8d9"
  },
  {
   "slug": "mount-teksar-spitakavor-and-shativank-da8efa55",
@@ -825,6 +1000,31 @@
   "esora": "https://esora.app/en/events/mets-parakhadem-9b4f9ed9"
  },
  {
+  "slug": "hiking-to-mount-sonasar-via-dream-peak-b676b317",
+  "name": {
+   "en": "Hiking to Mount Sonasar via Dream Peak",
+   "hy": "Երազանքի արահետով դեպի Սոնասար",
+   "ru": "По Тропе мечты на гору Сонасар"
+  },
+  "start": "2026-12-13T08:00:00+04:00",
+  "end": null,
+  "org": "Safaryan Hiking Tour",
+  "ig": "hike_with_safaryan",
+  "place": "Yerevan",
+  "lat": null,
+  "lng": null,
+  "price": 8500,
+  "book": "https://www.instagram.com/p/DgfwyH3iLFJ/",
+  "km": 9.1,
+  "gain": 350.0,
+  "summit": null,
+  "diffText": null,
+  "back": "19:00",
+  "meet": "area adjacent to Matenadaran",
+  "desc": "A winter hike in the Arjanots mountain range. Starting near the Sevan Botanical Garden, the route ascends Mount Sonasar (around 2,180 m) and finishes at Sevanavank, with views overlooking Lake Sevan and the peninsula.",
+  "esora": "https://esora.app/en/events/hiking-to-mount-sonasar-via-dream-peak-b676b317"
+ },
+ {
   "slug": "golden-rocks-canyon-hiking-35db07ea",
   "name": {
    "en": "Hiking to Golden Rocks Gorge",
@@ -848,6 +1048,31 @@
   "meet": null,
   "desc": "A hike in the Ararat Province exploring Golden Rocks Gorge, characterized by vertical cliffs glowing gold in the sun, narrow stone passages, a dry riverbed reminiscent of an \"Armenian Arizona,\" and animal-shaped rock formations. The route concludes with a panoramic view of Mount Ararat.",
   "esora": "https://esora.app/en/events/golden-rocks-canyon-hiking-35db07ea"
+ },
+ {
+  "slug": "khachardzan-gosh-plech-01c3cfc6",
+  "name": {
+   "en": "Khachardzan to Gosh Hike & Plech",
+   "hy": "Խաչարձան Գոշ քայլարշավ և պլեճ",
+   "ru": "Поход Хачардзан — Гош и плеч"
+  },
+  "start": "2026-12-15",
+  "end": null,
+  "org": "110 Places Hiking Club",
+  "ig": "110_places",
+  "place": "Yerevan",
+  "lat": null,
+  "lng": null,
+  "price": 10000,
+  "book": "https://www.instagram.com/p/DfXnHTAkRCi/",
+  "km": 7.0,
+  "gain": 600.0,
+  "summit": null,
+  "diffText": "moderate",
+  "back": null,
+  "meet": null,
+  "desc": "Forest trails, scenic views, and plech.",
+  "esora": "https://esora.app/en/events/khachardzan-gosh-plech-01c3cfc6"
  },
  {
   "slug": "khayking-v-ushchele-angelov-73c0decd",
@@ -875,6 +1100,81 @@
   "esora": "https://esora.app/en/events/khayking-v-ushchele-angelov-73c0decd"
  },
  {
+  "slug": "tsaghkashat-haghpat-and-plech-8616ff42",
+  "name": {
+   "en": "Tsaghkashat – Haghpat and Plech",
+   "hy": "Ծաղկաշատ–Հաղպատ և պլեճ",
+   "ru": "Цахкашат – Ахпат и плеч"
+  },
+  "start": "2026-12-19",
+  "end": null,
+  "org": "110 Places Hiking Club",
+  "ig": "110_places",
+  "place": "Yerevan",
+  "lat": null,
+  "lng": null,
+  "price": 11000,
+  "book": "https://www.instagram.com/p/DWjiD47CDtf/",
+  "km": 10.0,
+  "gain": 700.0,
+  "summit": null,
+  "diffText": "medium",
+  "back": null,
+  "meet": null,
+  "desc": "A hike from Haghpat to Tsaghkashat, concluding the day at camp around plech (baked potatoes).",
+  "esora": "https://esora.app/en/events/tsaghkashat-haghpat-and-plech-8616ff42"
+ },
+ {
+  "slug": "ara-ler-34fd3937",
+  "name": {
+   "en": "Mount Ara: Forest Ascent",
+   "hy": "Արա լեռ, անտառային",
+   "ru": "Гора Ара: лесной подъем"
+  },
+  "start": "2026-12-19",
+  "end": null,
+  "org": "110 Places Hiking Club",
+  "ig": "110_places",
+  "place": "Mount Ara",
+  "lat": 40.399158299999996,
+  "lng": 44.457013599999996,
+  "price": 10000,
+  "book": "https://www.instagram.com/p/Dgem_CWgIDz/",
+  "km": 13.0,
+  "gain": 800.0,
+  "summit": null,
+  "diffText": "moderate",
+  "back": null,
+  "meet": null,
+  "desc": "A forest ascent with winter mountain scenery.",
+  "esora": "https://esora.app/en/events/ara-ler-34fd3937"
+ },
+ {
+  "slug": "expedition-around-atan-village-d04c5cdb",
+  "name": {
+   "en": "Expedition around Atan Village",
+   "hy": "Էքսպեդիցիա Աթան գյուղի շրջակայքում",
+   "ru": "Экспедиция в окрестностях села Атан"
+  },
+  "start": "2026-12-19",
+  "end": "2026-12-20",
+  "org": "110 Places Hiking Club",
+  "ig": "110_places",
+  "place": "Yerevan",
+  "lat": null,
+  "lng": null,
+  "price": 29000,
+  "book": "https://www.instagram.com/p/Dgem_CWgIDz/",
+  "km": null,
+  "gain": null,
+  "summit": null,
+  "diffText": null,
+  "back": null,
+  "meet": null,
+  "desc": "A two-day expedition exploring the nature and trails around Atan village.",
+  "esora": "https://esora.app/en/events/expedition-around-atan-village-d04c5cdb"
+ },
+ {
   "slug": "day-tour-to-the-herouni-telescope-ff22f46e",
   "name": {
    "en": "Daytime Herouni Tour",
@@ -898,6 +1198,56 @@
   "meet": null,
   "desc": "The world's first giant radio-optical telescope, the atmosphere of a research institute among mountain landscapes, and a picnic in great company.",
   "esora": "https://esora.app/en/events/day-tour-to-the-herouni-telescope-ff22f46e"
+ },
+ {
+  "slug": "hiking-to-wolf-ears-b41a2217",
+  "name": {
+   "en": "Hiking to Wolf Ears",
+   "hy": "Գայլի ականջներ",
+   "ru": "Поход на Волчьи уши"
+  },
+  "start": "2026-12-20",
+  "end": null,
+  "org": "110 Places Hiking Club",
+  "ig": "110_places",
+  "place": "Yerevan",
+  "lat": null,
+  "lng": null,
+  "price": 11000,
+  "book": "https://www.instagram.com/p/Dgem_CWgIDz/",
+  "km": 11.0,
+  "gain": 900.0,
+  "summit": null,
+  "diffText": "moderate to hard",
+  "back": null,
+  "meet": null,
+  "desc": "A mountain hike to the winter landscapes of Wolf Ears.",
+  "esora": "https://esora.app/en/events/hiking-to-wolf-ears-b41a2217"
+ },
+ {
+  "slug": "hiking-to-mount-miapor-6158a91f",
+  "name": {
+   "en": "Hiking to Mount Miapor",
+   "hy": "Վերելք Միափոր լեռ",
+   "ru": "Восхождение на гору Миапор"
+  },
+  "start": "2026-12-20",
+  "end": null,
+  "org": "110 Places Hiking Club",
+  "ig": "110_places",
+  "place": "Yerevan",
+  "lat": null,
+  "lng": null,
+  "price": 12000,
+  "book": "https://www.instagram.com/p/Dgem_CWgIDz/",
+  "km": 17.0,
+  "gain": 1300.0,
+  "summit": null,
+  "diffText": "moderately difficult",
+  "back": null,
+  "meet": null,
+  "desc": "• Difficulty: moderately difficult",
+  "esora": "https://esora.app/en/events/hiking-to-mount-miapor-6158a91f"
  },
  {
   "slug": "mount-ilkasar-and-angels-canyon-02442196",
@@ -925,6 +1275,31 @@
   "esora": "https://esora.app/en/events/mount-ilkasar-and-angels-canyon-02442196"
  },
  {
+  "slug": "hiking-around-shreshtasar-68996f93",
+  "name": {
+   "en": "Hiking Around Shreshtasar",
+   "hy": "Ծնունդարշավ Շրեշտասարի շուրջ",
+   "ru": "Поход вокруг Шрештасара"
+  },
+  "start": "2026-12-20T08:00:00+04:00",
+  "end": null,
+  "org": "Armenian Geographic",
+  "ig": "armenian_geographic",
+  "place": "Martiros Saryan Park",
+  "lat": 40.1873122,
+  "lng": 44.514339899999996,
+  "price": 9000,
+  "book": "https://www.facebook.com/events/2613002972546051/",
+  "km": 13.0,
+  "gain": 400.0,
+  "summit": null,
+  "diffText": null,
+  "back": null,
+  "meet": null,
+  "desc": "ArmGeo is 14 years old, and we invite you to a birthday hike in Vayots Dzor around Mount Shreshtasar.",
+  "esora": "https://esora.app/en/events/hiking-around-shreshtasar-68996f93"
+ },
+ {
   "slug": "tapi-gevorg-marzpetunu-berd-cffd6732",
   "name": {
    "en": "Jeep Tour to Tapi Fortress and Angels Canyon",
@@ -948,6 +1323,56 @@
   "meet": "35 Isahakyan St.",
   "desc": "An off-road trip exploring two unique spots in the Ararat region.",
   "esora": "https://esora.app/en/events/tapi-gevorg-marzpetunu-berd-cffd6732"
+ },
+ {
+  "slug": "hike-to-bgavor-monastery-ed81b9b4",
+  "name": {
+   "en": "Bgavor Monastery and Plej",
+   "hy": "Բգավորի վանք և պլեճ",
+   "ru": "Монастырь Бгавор и пледж"
+  },
+  "start": "2026-12-26",
+  "end": null,
+  "org": "110 Places Hiking Club",
+  "ig": "110_places",
+  "place": "Yerevan",
+  "lat": null,
+  "lng": null,
+  "price": 11000,
+  "book": "https://www.instagram.com/p/DdtNl0_AD6d/",
+  "km": 7.0,
+  "gain": 300.0,
+  "summit": null,
+  "diffText": "medium",
+  "back": null,
+  "meet": null,
+  "desc": "A hike along the shortest route of the week to the stone Bgavor Monastery, followed by baked potatoes (plej) and time spent at the camp.",
+  "esora": "https://esora.app/en/events/hike-to-bgavor-monastery-ed81b9b4"
+ },
+ {
+  "slug": "angels-canyon-and-campfire-51e563bd",
+  "name": {
+   "en": "Angels' Canyon and Campfire",
+   "hy": "Հրեշտակների ձոր և խարույկ",
+   "ru": "Ущелье Ангелов и костер"
+  },
+  "start": "2026-12-26",
+  "end": null,
+  "org": "110 Places Hiking Club",
+  "ig": "110_places",
+  "place": "Angels' Canyon",
+  "lat": 39.9498788,
+  "lng": 44.74117630000001,
+  "price": 10000,
+  "book": "https://www.instagram.com/p/Dgem_CWgIDz/",
+  "km": 6.0,
+  "gain": 100.0,
+  "summit": null,
+  "diffText": "easy",
+  "back": null,
+  "meet": null,
+  "desc": "A short and easy winter hike through the canyon with a campfire.",
+  "esora": "https://esora.app/en/events/angels-canyon-and-campfire-51e563bd"
  },
  {
   "slug": "ski-tour-to-myler-5de2df16",
@@ -998,6 +1423,31 @@
   "meet": null,
   "desc": "A light hike suitable for beginners (super light category). The program includes viewing murals in the art village, visiting an ethno-museum, and ascending to the waterfall.",
   "esora": "https://esora.app/en/events/hike-to-meghradzor-waterfall-d5206923"
+ },
+ {
+  "slug": "hiking-to-mount-gutansar-a0c3754f",
+  "name": {
+   "en": "Hiking to Mount Gutansar",
+   "hy": "Արշավ դեպի Գութանասար",
+   "ru": "Поход на гору Гутанасар"
+  },
+  "start": "2026-12-29",
+  "end": null,
+  "org": "110 Places Hiking Club",
+  "ig": "110_places",
+  "place": "Gutanasar",
+  "lat": 40.3683433,
+  "lng": 44.6855884,
+  "price": 10000,
+  "book": "https://www.instagram.com/p/Dgem_CWgIDz/",
+  "km": 9.0,
+  "gain": 600.0,
+  "summit": null,
+  "diffText": "moderate",
+  "back": null,
+  "meet": null,
+  "desc": "A winter hike to the slopes and views of Mount Gutansar.",
+  "esora": "https://esora.app/en/events/hiking-to-mount-gutansar-a0c3754f"
  },
  {
   "slug": "voskhozhdenie-na-okhos-del-salado-d147d0d1",
@@ -1698,31 +2148,6 @@
   "meet": null,
   "desc": "An expedition climbing both peaks of the Armenian Highlands: Sis and Masis.",
   "esora": "https://esora.app/en/events/verelk-sis-ev-masis-b968bfc4"
- },
- {
-  "slug": "sis-ev-masis-4710aabb",
-  "name": {
-   "en": "Sis and Masis",
-   "hy": "Սիս և Մասիս",
-   "ru": "Сис и Масис"
-  },
-  "start": "2027-07-21",
-  "end": "2027-07-26",
-  "org": "Armenian Geographic",
-  "ig": "armenian_geographic",
-  "place": "Yerevan",
-  "lat": null,
-  "lng": null,
-  "price": null,
-  "book": "https://www.instagram.com/p/De_8zLSAjca/",
-  "km": null,
-  "gain": null,
-  "summit": null,
-  "diffText": null,
-  "back": null,
-  "meet": null,
-  "desc": "Details and registration: message the organizer or call 043 00 5165.",
-  "esora": "https://esora.app/en/events/sis-ev-masis-4710aabb"
  },
  {
   "slug": "verelk-ararat-2027-35783e2a",
