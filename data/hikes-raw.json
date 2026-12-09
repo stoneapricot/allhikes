@@ -1,30 +1,5 @@
 [
  {
-  "slug": "evening-run-cf60c5f6",
-  "name": {
-   "en": "Evening Run",
-   "hy": "Երեկոյան վազք",
-   "ru": "Вечерняя пробежка"
-  },
-  "start": "2026-12-08T18:30:00+04:00",
-  "end": null,
-  "org": "TriClub Yerevan",
-  "ig": "triclubyerevan",
-  "place": "Vardavar Lake",
-  "lat": 40.1536352,
-  "lng": 44.5274223,
-  "price": 0,
-  "book": "https://www.instagram.com/p/DgpsRT_OGEy/",
-  "km": null,
-  "gain": null,
-  "summit": null,
-  "diffText": null,
-  "back": null,
-  "meet": null,
-  "desc": "Free group workout open to participants of all running levels. Just show up in running shoes.",
-  "esora": "https://esora.app/en/events/evening-run-cf60c5f6"
- },
- {
   "slug": "kruzhochki-run-f36a3a14",
   "name": {
    "en": "Kruzhochki Run",
@@ -123,6 +98,31 @@
   "meet": null,
   "desc": "An exploratory hike through the winter trails of Lori.",
   "esora": "https://esora.app/en/events/atan-anidzor-and-plech-hike-f83383e3"
+ },
+ {
+  "slug": "hike-in-margavet-mountains-cc35ade8",
+  "name": {
+   "en": "Hike in Margavet Mountains",
+   "hy": "Քայլարշավ Մարգավետի լեռներում",
+   "ru": "Поход по горам Маргавет"
+  },
+  "start": "2026-12-12",
+  "end": null,
+  "org": "That Trail Hikes",
+  "ig": "that_trail_",
+  "place": "Yerevan",
+  "lat": null,
+  "lng": null,
+  "price": 16000,
+  "book": "https://www.instagram.com/p/Dgu2csvCHFW/",
+  "km": 10.0,
+  "gain": 700.0,
+  "summit": null,
+  "diffText": null,
+  "back": null,
+  "meet": null,
+  "desc": "A walk in the Margavet mountains on the border of Lori and Tavush provinces.",
+  "esora": "https://esora.app/en/events/hike-in-margavet-mountains-cc35ade8"
  },
  {
   "slug": "winter-ascent-of-mount-khustup-4c005b7e",
@@ -275,6 +275,31 @@
   "esora": "https://esora.app/en/events/hiking-to-vahagn-and-astghik-waterfalls-5a0d8e03"
  },
  {
+  "slug": "hike-to-mets-parakhadem-with-hike-up-armenia-84ca12b1",
+  "name": {
+   "en": "Hike to Mets Parakhadem with Hike Up Armenia",
+   "hy": "Արշավ դեպի Մեծ Փարախադեմ Hike Up Armenia-ի հետ",
+   "ru": "Поход на гору Мец Парахадем с Hike Up Armenia"
+  },
+  "start": "2026-12-12T09:30:00+04:00",
+  "end": null,
+  "org": null,
+  "ig": "",
+  "place": "Mount Mets Parakhadem",
+  "lat": 39.824806699999996,
+  "lng": 44.8620721,
+  "price": null,
+  "book": "https://www.instagram.com/p/DgsSBpNOAK8/",
+  "km": null,
+  "gain": null,
+  "summit": null,
+  "diffText": null,
+  "back": null,
+  "meet": null,
+  "desc": "Hiking trip to Mount Mets Parakhadem organized by Hike Up Armenia club.",
+  "esora": "https://esora.app/en/events/hike-to-mets-parakhadem-with-hike-up-armenia-84ca12b1"
+ },
+ {
   "slug": "hiking-tapi-urts-77ef314f",
   "name": {
    "en": "Hiking to Tapi and Urts Fortresses",
@@ -400,6 +425,31 @@
   "esora": "https://esora.app/en/events/ampasar-winter-hike-b4cde8d9"
  },
  {
+  "slug": "ascent-to-mount-urasar-2992-m-8a3465fe",
+  "name": {
+   "en": "Ascent to Mount Urasar (2,992 m)",
+   "hy": "Վերելք Ուրասար (2992 մ)",
+   "ru": "Восхождение на гору Урасар (2992 м)"
+  },
+  "start": "2026-12-13T06:00:00+04:00",
+  "end": null,
+  "org": "North Peak Mountain Club",
+  "ig": "northpeakmc",
+  "place": "Yerevan",
+  "lat": null,
+  "lng": null,
+  "price": 10000,
+  "book": "https://www.facebook.com/events/1838427847407936/",
+  "km": 20.0,
+  "gain": null,
+  "summit": 2992.0,
+  "diffText": "moderate",
+  "back": null,
+  "meet": "near SAS supermarket on 35 Isahakyan Street (arrive 10 minutes early).",
+  "desc": "Ascent to Mount Urasar (2,992 m), the highest peak of the Bazum Mountain Range on the border of Shirak and Lori provinces. The hike starts from Dzorachen village in Shirak Province. The ascent is part of the \"10+1\" quest.",
+  "esora": "https://esora.app/en/events/ascent-to-mount-urasar-2992-m-8a3465fe"
+ },
+ {
   "slug": "ascent-of-lejan-2526-m-and-5-peaks-6f2c3046",
   "name": {
    "en": "Ascent of Lejan (2526 m) and 5 Peaks",
@@ -425,31 +475,6 @@
   "esora": "https://esora.app/en/events/ascent-of-lejan-2526-m-and-5-peaks-6f2c3046"
  },
  {
-  "slug": "ascent-to-mount-urasar-2992-m-8a3465fe",
-  "name": {
-   "en": "Ascent to Mount Urasar (2992 m)",
-   "hy": "Վերելք Ուրասար (2992 մ)",
-   "ru": "Восхождение на гору Урасар (2992 м)"
-  },
-  "start": "2026-12-13T06:00:00+04:00",
-  "end": null,
-  "org": "North Peak Mountain Club",
-  "ig": "northpeakmc",
-  "place": "Yerevan",
-  "lat": null,
-  "lng": null,
-  "price": null,
-  "book": "https://www.facebook.com/events/1838427847407936/",
-  "km": 20.0,
-  "gain": 1100.0,
-  "summit": 2992.0,
-  "diffText": null,
-  "back": null,
-  "meet": "near SAS on 35 Isahakyan St at 06:00 (please arrive 10 minutes early).",
-  "desc": "An ascent to Mount Urasar (2992 m), the highest peak of the Bazum Mountain Range. The hike starts from the village of Dzorashen in the Shirak Province, covering approximately 20 km with an elevation gain of around 1100 m. This hike is part of the \"10+1\" quest.",
-  "esora": "https://esora.app/en/events/ascent-to-mount-urasar-2992-m-8a3465fe"
- },
- {
   "slug": "mount-teksar-spitakavor-and-shativank-da8efa55",
   "name": {
    "en": "Hiking in the Teksar Mountains",
@@ -468,10 +493,10 @@
   "km": 18.0,
   "gain": 600.0,
   "summit": null,
-  "diffText": null,
+  "diffText": "medium",
   "back": null,
-  "meet": "Republic Square, at the start of Vazgen Sargsyan Street near Marriott Hotel.",
-  "desc": "A hike in Vayots Dzor Province through the Teksar mountain range. Starting from Vernashen village, the trail ascends to the 14th-century Spitakavor Monastery, where the relics of Garegin Nzhdeh are laid to rest. The route continues across the ridge to the 10th-century Shativank monastery complex and",
+  "meet": "Republic Square, start of Vazgen Sargsyan Street near Marriott Hotel.",
+  "desc": "A hike through the Vayots Dzor region starting from Vernashen village, ascending mountain trails to the 14th-century Spitakavor Monastery (where the relics of Garegin Nzhdeh are buried), crossing the Teksar mountain range to the 10th-century Shativank monastery complex, and finishing in Shatin villa",
   "esora": "https://esora.app/en/events/mount-teksar-spitakavor-and-shativank-da8efa55"
  },
  {
@@ -525,29 +550,29 @@
   "esora": "https://esora.app/en/events/ascent-of-mount-syunasar-2-502-m-d0baef85"
  },
  {
-  "slug": "long-run-bf49bb3f",
+  "slug": "vardaguyn-kirch-7528dfd7",
   "name": {
-   "en": "Sunday Long Run with TriClub Yerevan",
-   "hy": "Կիրակնօրյա երկար վազք TriClub Yerevan-ի հետ",
-   "ru": "Воскресная длительная пробежка с TriClub Yerevan"
+   "en": "Pink Canyon Hike",
+   "hy": "Վարդագույն կիրճ",
+   "ru": "Поход в Розовый каньон"
   },
   "start": "2026-12-13T08:00:00+04:00",
   "end": null,
-  "org": "TriClub Yerevan",
-  "ig": "triclubyerevan",
-  "place": "Florence Restaurant",
-  "lat": 40.194427399999995,
-  "lng": 44.481723699999996,
-  "price": 0,
-  "book": "https://www.instagram.com/p/DgpsRT_OGEy/",
-  "km": null,
-  "gain": null,
+  "org": "Werelk Hiking Club",
+  "ig": "werelk_hiking_club",
+  "place": "Yerevan",
+  "lat": null,
+  "lng": null,
+  "price": 8500,
+  "book": "https://www.instagram.com/p/DfNLJNCjaZ8/",
+  "km": 16.0,
+  "gain": 800.0,
   "summit": null,
   "diffText": null,
   "back": null,
-  "meet": null,
-  "desc": "A long Sunday morning run open to participants of all fitness levels. No prior registration required.",
-  "esora": "https://esora.app/en/events/long-run-bf49bb3f"
+  "meet": "the intersection of Amiryan and Abovyan streets at Republic Square. Please arrive 10 minutes early.",
+  "desc": "A round-trip hike of approximately 16 km with an elevation gain of around 800 m. Food break is picnic-style.",
+  "esora": "https://esora.app/en/events/vardaguyn-kirch-7528dfd7"
  },
  {
   "slug": "mets-parakhadem-9b4f9ed9",
@@ -573,6 +598,31 @@
   "meet": "Isahakyan 35",
   "desc": "A hike to Mets Parakhadem peak in the Urts mountain range. The ascent starts near the village of Tigranashen along mountain trails and roads toward the summit, offering panoramic views of Mount Ararat in clear weather.",
   "esora": "https://esora.app/en/events/mets-parakhadem-9b4f9ed9"
+ },
+ {
+  "slug": "long-run-bf49bb3f",
+  "name": {
+   "en": "Sunday Long Run with TriClub Yerevan",
+   "hy": "Կիրակնօրյա երկար վազք TriClub Yerevan-ի հետ",
+   "ru": "Воскресная длительная пробежка с TriClub Yerevan"
+  },
+  "start": "2026-12-13T08:00:00+04:00",
+  "end": null,
+  "org": "TriClub Yerevan",
+  "ig": "triclubyerevan",
+  "place": "Florence Restaurant",
+  "lat": 40.194427399999995,
+  "lng": 44.481723699999996,
+  "price": 0,
+  "book": "https://www.instagram.com/p/DgpsRT_OGEy/",
+  "km": null,
+  "gain": null,
+  "summit": null,
+  "diffText": null,
+  "back": null,
+  "meet": null,
+  "desc": "A long Sunday morning run open to participants of all fitness levels. No prior registration required.",
+  "esora": "https://esora.app/en/events/long-run-bf49bb3f"
  },
  {
   "slug": "ascent-to-sphinx-0da62f07",
@@ -650,6 +700,56 @@
   "esora": "https://esora.app/en/events/hiking-to-mount-sonasar-via-dream-peak-b676b317"
  },
  {
+  "slug": "hike-to-mets-parakhadem-with-armway-fccd17c2",
+  "name": {
+   "en": "Hike to Mets Parakhadem with ArmWay",
+   "hy": "Արշավ դեպի Մեծ Փարախադեմ ArmWay-ի հետ",
+   "ru": "Поход на гору Мец Парахадем с ArmWay"
+  },
+  "start": "2026-12-13T08:00:00+04:00",
+  "end": null,
+  "org": null,
+  "ig": "",
+  "place": "Mount Mets Parakhadem",
+  "lat": 39.824806699999996,
+  "lng": 44.8620721,
+  "price": null,
+  "book": "https://www.instagram.com/p/DgsSBpNOAK8/",
+  "km": null,
+  "gain": null,
+  "summit": null,
+  "diffText": null,
+  "back": null,
+  "meet": null,
+  "desc": "",
+  "esora": "https://esora.app/en/events/hike-to-mets-parakhadem-with-armway-fccd17c2"
+ },
+ {
+  "slug": "mets-parakhadem-hike-with-mer-ughi-4a75acf4",
+  "name": {
+   "en": "Mets Parakhadem Hike with Mer Ughi",
+   "hy": "Արշավ դեպի Մեծ Փարախադեմ «Մեր ուղի» ակումբի հետ",
+   "ru": "Поход на Мец Парахадем с клубом «Мер уги»"
+  },
+  "start": "2026-12-13T08:00:00+04:00",
+  "end": null,
+  "org": null,
+  "ig": "",
+  "place": "Mount Mets Parakhadem",
+  "lat": 39.824806699999996,
+  "lng": 44.8620721,
+  "price": null,
+  "book": "https://www.instagram.com/p/DgsSBpNOAK8/",
+  "km": null,
+  "gain": null,
+  "summit": null,
+  "diffText": null,
+  "back": null,
+  "meet": null,
+  "desc": "Hiking trip to Mount Mets Parakhadem with the Mer Ughi hiking club.",
+  "esora": "https://esora.app/en/events/mets-parakhadem-hike-with-mer-ughi-4a75acf4"
+ },
+ {
   "slug": "golden-rocks-canyon-hiking-35db07ea",
   "name": {
    "en": "Hiking to Golden Rocks Gorge",
@@ -700,9 +800,84 @@
   "esora": "https://esora.app/en/events/dream-trail-mount-sonasar-hike-17fe13f0"
  },
  {
+  "slug": "hike-to-shativank-bezoar-goat-observation-point-9934c2df",
+  "name": {
+   "en": "Hike to Shativank & Bezoar Goat Observation Point",
+   "hy": "Քայլարշավ Շատիվանք և բեզոարյան այծերի դիտակետ",
+   "ru": "Поход к монастырю Шатинаванк и на смотровую площадку"
+  },
+  "start": "2026-12-13T08:30:00+04:00",
+  "end": null,
+  "org": "ARI Hiking Club",
+  "ig": "ari_hiking_club",
+  "place": "Yerevan",
+  "lat": null,
+  "lng": null,
+  "price": 12000,
+  "book": "https://www.instagram.com/p/DguSTF9Ahr5/",
+  "km": 13.0,
+  "gain": null,
+  "summit": null,
+  "diffText": null,
+  "back": "20:00",
+  "meet": "Sakharov Square.",
+  "desc": "Hike length: 13 km.",
+  "esora": "https://esora.app/en/events/hike-to-shativank-bezoar-goat-observation-point-9934c2df"
+ },
+ {
+  "slug": "mountain-friendship-trail-and-achk-mirror-cube-398be623",
+  "name": {
+   "en": "Mountain Friendship Trail and ACHK Mirror Cube",
+   "hy": "«Լեռնային բարեկամություն» արահետն ու «ԱՉՔ» խորանարդը",
+   "ru": "Маршрут «Горная дружба» и зеркальный куб «АЧК»"
+  },
+  "start": "2026-12-13T10:00:00+04:00",
+  "end": null,
+  "org": "ARI Hiking Club",
+  "ig": "ari_hiking_club",
+  "place": "Yerevan",
+  "lat": null,
+  "lng": null,
+  "price": 8000,
+  "book": "https://www.instagram.com/p/Dgr5P4LCrli/",
+  "km": 4.0,
+  "gain": null,
+  "summit": null,
+  "diffText": null,
+  "back": "17:00",
+  "meet": "Sakharov Square.",
+  "desc": "Hike length: 4 km, easy.",
+  "esora": "https://esora.app/en/events/mountain-friendship-trail-and-achk-mirror-cube-398be623"
+ },
+ {
+  "slug": "kids-hike-mountain-friendship-trail-5c4511ac",
+  "name": {
+   "en": "Kids Hike: Mountain Friendship Trail",
+   "hy": "Խոխա արշավ. «Լեռնային բարեկամություն» արահետ",
+   "ru": "Детский поход: тропа «Горная дружба»"
+  },
+  "start": "2026-12-13T10:00:00+04:00",
+  "end": null,
+  "org": "ARI khokha hiking club",
+  "ig": "ari.khokha",
+  "place": "Yerevan",
+  "lat": null,
+  "lng": null,
+  "price": 8000,
+  "book": "https://www.instagram.com/p/Dgr5gn9qkme/",
+  "km": 4.0,
+  "gain": null,
+  "summit": null,
+  "diffText": null,
+  "back": "17:00",
+  "meet": "Sakharov Square",
+  "desc": "A 4 km easy children's hike in Dilijan along the Mountain Friendship Trail, visiting the \"ACHK\" mirror cube installation.",
+  "esora": "https://esora.app/en/events/kids-hike-mountain-friendship-trail-5c4511ac"
+ },
+ {
   "slug": "hike-to-mets-parakhadem-peak-496816c2",
   "name": {
-   "en": "Sunset Hike to Mets Parakhadem",
+   "en": "Sunset from Mets Parakhadem",
    "hy": "Մայրամուտը Փարախադեմից",
    "ru": "Закат на вершине Мец Парахадем"
   },
@@ -710,9 +885,9 @@
   "end": null,
   "org": "Aktiv Up",
   "ig": "aktivup_hiking_club",
-  "place": "SAS",
-  "lat": 40.1964195,
-  "lng": 44.4935178,
+  "place": "Mount Mets Parakhadem",
+  "lat": 39.824806699999996,
+  "lng": 44.8620721,
   "price": 8500,
   "book": "https://www.instagram.com/p/DgktZn7AG9q/",
   "km": 14.0,
@@ -720,8 +895,8 @@
   "summit": 1949.0,
   "diffText": null,
   "back": "21:30",
-  "meet": null,
-  "desc": "A hike to the summit of Mets Parakhadem (1,949 m) in Ararat Province to watch the sunset overlooking Mount Ararat. The route starts near Tigranashen village. The hike is of medium difficulty and suitable for beginners.",
+  "meet": "near the SAS supermarket at Yeritasardakan",
+  "desc": "A moderate hike to the summit of Mount Mets Parakhadem (1,949 m) in Ararat Province to watch the sunset over Mount Ararat. Suitable for beginners.",
   "esora": "https://esora.app/en/events/hike-to-mets-parakhadem-peak-496816c2"
  },
  {
@@ -1450,6 +1625,31 @@
   "esora": "https://esora.app/en/events/chimborazo-volcano-expedition-33ca3b17"
  },
  {
+  "slug": "ascent-to-yeranos-df2c53e0",
+  "name": {
+   "en": "Mount Yeranos Ascent",
+   "hy": "Վերելք Երանոս",
+   "ru": "Восхождение на гору Еранос"
+  },
+  "start": "2027-01-16T06:00:00+04:00",
+  "end": null,
+  "org": "Kharuyk Hiking Club",
+  "ig": "kharuyk_hiking_club",
+  "place": "Yeritasardakan",
+  "lat": 40.187047,
+  "lng": 44.521098099999996,
+  "price": 9000,
+  "book": "https://www.instagram.com/p/DUSLkatCLnN/",
+  "km": 22.0,
+  "gain": 1300.0,
+  "summit": 1824.0,
+  "diffText": null,
+  "back": null,
+  "meet": "park near the Yeritasardakan metro station, by the Hands monument.",
+  "desc": "A winter hike along a scenic route to Mount Yeranos (1824 m) overlooking the Azat Reservoir, the Azat Gorge, colourful slopes, and the Pink Canyon.",
+  "esora": "https://esora.app/en/events/ascent-to-yeranos-df2c53e0"
+ },
+ {
   "slug": "azhdahak-3597-m-hike-c23f074b",
   "name": {
    "en": "Winter Ascent of Mount Azhdahak",
@@ -1500,6 +1700,31 @@
   "esora": "https://esora.app/en/events/winter-ascent-of-mount-ararat-e7bb10db"
  },
  {
+  "slug": "verelk-mets-yev-pokr-artavaz-4856440f",
+  "name": {
+   "en": "Winter Ascent of Big and Small Artavaz",
+   "hy": "Ձմեռային վերելք Մեծ և Փոքր Արտավազ",
+   "ru": "Зимнее восхождение на Большой и Малый Артаваз"
+  },
+  "start": "2027-01-24T07:00:00+04:00",
+  "end": null,
+  "org": "Kharuyk Hiking Club",
+  "ig": "kharuyk_hiking_club",
+  "place": "Yeritasardakan",
+  "lat": 40.187047,
+  "lng": 44.521098099999996,
+  "price": 10000,
+  "book": "https://www.instagram.com/p/De_zJhsiP03/",
+  "km": 15.0,
+  "gain": 1200.0,
+  "summit": 2865.0,
+  "diffText": "challenging, intended for part",
+  "back": null,
+  "meet": "Yeritasardakan metro park, near the \"Hands\" statue.",
+  "desc": "A winter ascent of two peaks of the Pambak mountain range: Small Artavaz (2865 m) and Big Artavaz (2929 m). The hike starts near the village of Artavaz, ascending via snow-covered slopes and a rocky crest. The summit offers views of the Marmarik reservoir, the Pambak and Tsaghkunyats mountain ranges",
+  "esora": "https://esora.app/en/events/verelk-mets-yev-pokr-artavaz-4856440f"
+ },
+ {
   "slug": "ski-trip-782884cb",
   "name": {
    "en": "Ski Trip to Gudauri",
@@ -1523,6 +1748,31 @@
   "meet": null,
   "desc": "A ski and snowboard trip to Gudauri.",
   "esora": "https://esora.app/en/events/ski-trip-782884cb"
+ },
+ {
+  "slug": "winter-ascent-yeghnakhaghats-and-mrdzakar-0b8ead3a",
+  "name": {
+   "en": "Winter Ascent: Yeghnakhaghats and Mrdzakar",
+   "hy": "Ձմեռային վերելք՝ Եղնախաղաց և Մրձաքար",
+   "ru": "Зимнее восхождение: Ехнахагац и Мрдзакар"
+  },
+  "start": "2027-01-30T07:00:00+04:00",
+  "end": null,
+  "org": "Kharuyk Hiking Club",
+  "ig": "kharuyk_hiking_club",
+  "place": "Yeritasardakan",
+  "lat": 40.187047,
+  "lng": 44.521098099999996,
+  "price": 10000,
+  "book": "https://www.instagram.com/p/DgsppkWCJA1/",
+  "km": 17.0,
+  "gain": 1100.0,
+  "summit": 2203.0,
+  "diffText": "medium (3 out of 5)",
+  "back": null,
+  "meet": "Yeritasardakan metro park (near the Hands statue).",
+  "desc": "A winter hike in the Sevordyats mountain range. The circular route starts from Karinji village in Lori, ascending snow-covered slopes first to the rocky peak of Yeghnakhaghats, continuing along the ridge to Mrdzakar (2203 m), and returning back to Karinji.",
+  "esora": "https://esora.app/en/events/winter-ascent-yeghnakhaghats-and-mrdzakar-0b8ead3a"
  },
  {
   "slug": "climbing-mount-kilimanjaro-5d619e60",
@@ -2050,6 +2300,31 @@
   "esora": "https://esora.app/en/events/inca-trails-machu-picchu-and-peru-79238da5"
  },
  {
+  "slug": "mont-blanc-ascent-trois-monts-route-8c27981c",
+  "name": {
+   "en": "Mont Blanc Ascent: Trois Monts Route",
+   "hy": "Մոնբլանի վերելք՝ Trois Monts երթուղով",
+   "ru": "Восхождение на Монблан по маршруту Trois Monts"
+  },
+  "start": "2027-07-03T10:00:00+04:00",
+  "end": null,
+  "org": "North Peak Mountain Club",
+  "ig": "northpeakmc",
+  "place": "Yerevan",
+  "lat": null,
+  "lng": null,
+  "price": null,
+  "book": "https://www.facebook.com/events/1826524619321662/",
+  "km": 4.0,
+  "gain": null,
+  "summit": 4808.0,
+  "diffText": null,
+  "back": null,
+  "meet": null,
+  "desc": "An expedition for experienced mountaineers to the highest peak in the Alps via the classic Trois Monts route, led by Samvel Manukyan. The program includes glacier technique training, an acclimatization climb of Petite Fourche (3,512 m, or alternative Tête Blanche, 3,421 m), and the main ascent of Mo",
+  "esora": "https://esora.app/en/events/mont-blanc-ascent-trois-monts-route-8c27981c"
+ },
+ {
   "slug": "verelk-kajkar-1c3b38ff",
   "name": {
    "en": "Ascent of Mount Kaçkar",
@@ -2175,9 +2450,34 @@
   "esora": "https://esora.app/en/events/verelk-ararat-2027-35783e2a"
  },
  {
+  "slug": "climbing-mount-ararat-40ddc3fa",
+  "name": {
+   "en": "Climbing Mount Ararat",
+   "hy": "Վերելք Արարատ լեռ (5137 մ)",
+   "ru": "Восхождение на гору Арарат (5137 м)"
+  },
+  "start": "2027-07-22T18:00:00+04:00",
+  "end": "2027-07-26",
+  "org": "ArmLand Adventure & Travel",
+  "ig": "armland_adventure",
+  "place": "Mount Ararat",
+  "lat": 39.7024393,
+  "lng": 44.2990761,
+  "price": null,
+  "book": "https://www.facebook.com/events/1085573663881941/",
+  "km": null,
+  "gain": null,
+  "summit": 5137.0,
+  "diffText": null,
+  "back": null,
+  "meet": null,
+  "desc": "High-altitude ascent to the peak of Mount Ararat (5137 m) with gradual acclimatization and overnights at camps at 3,200 m and 4,100 m. The final push to the summit begins at night, around 01:00–02:00, followed by descent back to the camps.",
+  "esora": "https://esora.app/en/events/climbing-mount-ararat-40ddc3fa"
+ },
+ {
   "slug": "verelk-ararat-ler-5-6-or-trekking-to-mount-ararat-055eba74",
   "name": {
-   "en": "Trekking to Mount Ararat (5,137 m)",
+   "en": "Trekking to Mount Ararat (5 Days)",
    "hy": "Վերելք Արարատ լեռ (5137 մ)",
    "ru": "Восхождение на гору Арарат (5137 м)"
   },
@@ -2189,14 +2489,14 @@
   "lat": 39.7024393,
   "lng": 44.2990761,
   "price": null,
-  "book": "https://armland.am/hy/verelq-ararat-2026/?utm_source=esora.app&utm_medium=referral&utm_campaign=Trekking+to+Mount+Ararat+%285%2C137+m%29",
+  "book": "https://armland.am/hy/verelq-ararat-2026/?utm_source=esora.app&utm_medium=referral&utm_campaign=Trekking+to+Mount+Ararat+%285+Days%29",
   "km": null,
   "gain": null,
   "summit": 5137.0,
   "diffText": null,
   "back": null,
   "meet": null,
-  "desc": "Ascent to the highest peak of the Armenian Highlands, Mount Ararat (5,137 m).",
+  "desc": "Ascent to the highest peak of the Armenian Highland, Mount Ararat (5,137 m).",
   "esora": "https://esora.app/en/events/verelk-ararat-ler-5-6-or-trekking-to-mount-ararat-055eba74"
  },
  {
@@ -2373,31 +2673,6 @@
   "meet": null,
   "desc": "A 5-day expedition to Mount Ararat with visits to Ani, Bayazet, and Kars.",
   "esora": "https://esora.app/en/events/ararat-ascent-5-days-kars-ani-bayazet-ac7751e9"
- },
- {
-  "slug": "climbing-mount-ararat-40ddc3fa",
-  "name": {
-   "en": "Climbing Mount Ararat",
-   "hy": "Վերելք Արարատ լեռ (5137 մ)",
-   "ru": "Восхождение на гору Арарат (5137 м)"
-  },
-  "start": "2027-08-05T19:00:00+04:00",
-  "end": "2027-08-11",
-  "org": "ArmLand Adventure & Travel",
-  "ig": "armland_adventure",
-  "place": "Mount Ararat",
-  "lat": 39.7024393,
-  "lng": 44.2990761,
-  "price": null,
-  "book": "https://armland.am/hy/verelq-ararat-2026/?utm_source=esora.app&utm_medium=referral&utm_campaign=Climbing+Mount+Ararat",
-  "km": null,
-  "gain": null,
-  "summit": 5137.0,
-  "diffText": null,
-  "back": null,
-  "meet": null,
-  "desc": "High-altitude ascent to Mount Ararat (5137 m) with gradual acclimatization, stays at camps at 3,200 m and 4,100 m, and a summit push starting at night around 01:00–02:00. The August 5–11 expedition also includes visits to Kars, Van, Akhtamar Island, and the ruins of Ani. Appropriate physical fitness",
-  "esora": "https://esora.app/en/events/climbing-mount-ararat-40ddc3fa"
  },
  {
   "slug": "verelk-kazbek-2027-8531fd7b",
