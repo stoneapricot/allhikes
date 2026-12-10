@@ -1,30 +1,5 @@
 [
  {
-  "slug": "kruzhochki-run-f36a3a14",
-  "name": {
-   "en": "Kruzhochki Run",
-   "hy": "Kruzhochki Run",
-   "ru": "Kruzhochki Run"
-  },
-  "start": "2026-12-10T20:00:00+04:00",
-  "end": null,
-  "org": "Yerevan Run",
-  "ig": "yerevanrun",
-  "place": "Karen Demirchyan Sports and Concerts Complex",
-  "lat": 40.188302,
-  "lng": 44.483193,
-  "price": 0,
-  "book": "https://www.instagram.com/p/DgpzLykCCwL/",
-  "km": 5.0,
-  "gain": null,
-  "summit": null,
-  "diffText": null,
-  "back": null,
-  "meet": null,
-  "desc": "Distance: 5–7 km.",
-  "esora": "https://esora.app/en/events/kruzhochki-run-f36a3a14"
- },
- {
   "slug": "mets-parakhadem-563be866",
   "name": {
    "en": "Mets Parakhadem",
@@ -438,7 +413,7 @@
   "place": "Yerevan",
   "lat": null,
   "lng": null,
-  "price": 10000,
+  "price": null,
   "book": "https://www.facebook.com/events/1838427847407936/",
   "km": 20.0,
   "gain": null,
@@ -452,7 +427,7 @@
  {
   "slug": "ascent-of-lejan-2526-m-and-5-peaks-6f2c3046",
   "name": {
-   "en": "Ascent of Lejan (2526 m) and 5 Peaks",
+   "en": "Ascent of Lejan (2,526 m) and 5 Peaks",
    "hy": "Վերելք Լեջան (2526 մ) և 5 գագաթ",
    "ru": "Восхождение на Леджан (2526 м) и 5 вершин"
   },
@@ -468,10 +443,10 @@
   "km": 14.0,
   "gain": 1100.0,
   "summit": 2526.0,
-  "diffText": "above average (4 out of 5), re",
+  "diffText": "above average (4 out of 5)",
   "back": null,
-  "meet": "Yeritasardakan metro park (near the Hands statue).",
-  "desc": "A winter hike starting from Privolnoye village and ending near Dorbatavank, crossing six peaks along the ridge: Derdzakasar, Bagheghaberd, Saribeki Tumb, Sarnakn, Mets Zhayr, and Lejan (2526 m). The trail offers views of Mount Lalvar and the Bazum Range, and on a clear day, Mount Kazbek.",
+  "meet": "park by Yeritasardakan metro station, near the Hands statue.",
+  "desc": "A winter hike covering six summits in a single day: Derdzakasar, Bagheghaberd, Saribeki Tumb, Sarnakn, Mets Zhayr, and Lejan (2,526 m). The route starts in Privolnoye village and finishes near Dorbantavank, with views of Mount Lalvar, the Bazum Range, and, in clear weather, Mount Kazbek.",
   "esora": "https://esora.app/en/events/ascent-of-lejan-2526-m-and-5-peaks-6f2c3046"
  },
  {
@@ -675,31 +650,6 @@
   "esora": "https://esora.app/en/events/verelk-mets-parakhadem-5f284be4"
  },
  {
-  "slug": "hiking-to-mount-sonasar-via-dream-peak-b676b317",
-  "name": {
-   "en": "Hiking to Mount Sonasar via Dream Peak",
-   "hy": "Երազանքի արահետով դեպի Սոնասար",
-   "ru": "По Тропе мечты на гору Сонасар"
-  },
-  "start": "2026-12-13T08:00:00+04:00",
-  "end": null,
-  "org": "Safaryan Hiking Tour",
-  "ig": "hike_with_safaryan",
-  "place": "Yerevan",
-  "lat": null,
-  "lng": null,
-  "price": 8500,
-  "book": "https://www.instagram.com/p/DgfwyH3iLFJ/",
-  "km": 9.1,
-  "gain": 350.0,
-  "summit": null,
-  "diffText": null,
-  "back": "19:00",
-  "meet": "area adjacent to Matenadaran",
-  "desc": "A winter hike in the Arjanots mountain range. Starting near the Sevan Botanical Garden, the route ascends Mount Sonasar (around 2,180 m) and finishes at Sevanavank, with views overlooking Lake Sevan and the peninsula.",
-  "esora": "https://esora.app/en/events/hiking-to-mount-sonasar-via-dream-peak-b676b317"
- },
- {
   "slug": "hike-to-mets-parakhadem-with-armway-fccd17c2",
   "name": {
    "en": "Hike to Mets Parakhadem with ArmWay",
@@ -750,6 +700,31 @@
   "esora": "https://esora.app/en/events/mets-parakhadem-hike-with-mer-ughi-4a75acf4"
  },
  {
+  "slug": "climbing-mt-alsar-1854-m-92a5b1b4",
+  "name": {
+   "en": "Climbing Mt. Alsar (1854 m)",
+   "hy": "Վերելք Ալսար լեռ (1854 մ)",
+   "ru": "Восхождение на гору Алсар (1854 м)"
+  },
+  "start": "2026-12-13T08:00:00+04:00",
+  "end": null,
+  "org": "We Hike Armenia",
+  "ig": "wehike.am",
+  "place": "Yerevan",
+  "lat": null,
+  "lng": null,
+  "price": null,
+  "book": "https://www.instagram.com/p/Dgw6BaLjXE1/",
+  "km": 18.0,
+  "gain": 850.0,
+  "summit": null,
+  "diffText": "Light +",
+  "back": null,
+  "meet": null,
+  "desc": "A hike exploring the wonders of the Ararat Valley, including Mt. Alsar, a barberry gorge, and a mineral spring.",
+  "esora": "https://esora.app/en/events/climbing-mt-alsar-1854-m-92a5b1b4"
+ },
+ {
   "slug": "golden-rocks-canyon-hiking-35db07ea",
   "name": {
    "en": "Hiking to Golden Rocks Gorge",
@@ -777,7 +752,7 @@
  {
   "slug": "dream-trail-mount-sonasar-hike-17fe13f0",
   "name": {
-   "en": "Dream Trail: Mount Sonasar Hike",
+   "en": "Dream Trail: Mount Sonasar",
    "hy": "Երազանքի արահետ. Սոնասար",
    "ru": "Тропа мечты: восхождение на Сонасар"
   },
@@ -785,9 +760,9 @@
   "end": null,
   "org": "Aktiv Up",
   "ig": "aktivup_hiking_club",
-  "place": "SAS",
-  "lat": 40.186403999999996,
-  "lng": 44.522442,
+  "place": "Yerevan",
+  "lat": null,
+  "lng": null,
   "price": 8500,
   "book": "https://www.instagram.com/p/Dgkqy99APsQ/",
   "km": 8.0,
@@ -795,14 +770,14 @@
   "summit": 2180.0,
   "diffText": null,
   "back": "19:00",
-  "meet": "near SAS supermarket by Yeritasardakan",
-  "desc": "A hike in Gegharkunik Province along the Dream Trail, ascending Mount Sonasar (2,180 m) with views of Lake Sevan, Arjanots, Geghama, and Areguni mountains. Suitable for beginners.",
+  "meet": "near SAS Supermarket at Yeritasardakan metro station. Departure is at 8:30; return to Yerevan around 19:00.",
+  "desc": "A hike in Gegharkunik Province along the Dream Trail with an ascent of Mount Sonasar (2,180 m), offering views of Lake Sevan and the Arjanots, Geghama, and Areguni mountain ranges. Suitable for beginners.",
   "esora": "https://esora.app/en/events/dream-trail-mount-sonasar-hike-17fe13f0"
  },
  {
   "slug": "hike-to-shativank-bezoar-goat-observation-point-9934c2df",
   "name": {
-   "en": "Hike to Shativank & Bezoar Goat Observation Point",
+   "en": "Hike to Shativank & Bezoar Goat Point",
    "hy": "Քայլարշավ Շատիվանք և բեզոարյան այծերի դիտակետ",
    "ru": "Поход к монастырю Шатинаванк и на смотровую площадку"
   },
@@ -815,14 +790,39 @@
   "lng": null,
   "price": 12000,
   "book": "https://www.instagram.com/p/DguSTF9Ahr5/",
-  "km": 13.0,
+  "km": 9.0,
   "gain": null,
   "summit": null,
   "diffText": null,
   "back": "20:00",
-  "meet": "Sakharov Square.",
-  "desc": "Hike length: 13 km.",
+  "meet": "Sakharov Square, at the corner of Nalbandyan and Pushkin streets near the former fire station, 10 minutes before departure. Return is at 20:",
+  "desc": "A 9 km hike in Vayots Dzor through Yeghegis Gorge. The route starts in Shatin village and heads to the 10th-century Shatinavank basilica on the left bank of the Yeghegis River, with views of Mount Tekhsar. The hike concludes at the Shatin village observation point to spot wild bezoar goats with bino",
   "esora": "https://esora.app/en/events/hike-to-shativank-bezoar-goat-observation-point-9934c2df"
+ },
+ {
+  "slug": "hiking-in-the-khoradzor-gorge-81f7b84c",
+  "name": {
+   "en": "Hiking in the Khoradzor Gorge",
+   "hy": "Քայլարշավ Խորաձորի կիրճով",
+   "ru": "Поход по ущелью Хорадзор"
+  },
+  "start": "2026-12-13T08:30:00+04:00",
+  "end": null,
+  "org": "Chanaparhord Hiking",
+  "ig": "chanaparhord_hiking",
+  "place": "Yerevan",
+  "lat": null,
+  "lng": null,
+  "price": 9000,
+  "book": "https://www.instagram.com/p/DgwTMYviKAm/",
+  "km": 12.0,
+  "gain": 350.0,
+  "summit": null,
+  "diffText": null,
+  "back": null,
+  "meet": null,
+  "desc": "A light hike through the forest in the Getik Valley.",
+  "esora": "https://esora.app/en/events/hiking-in-the-khoradzor-gorge-81f7b84c"
  },
  {
   "slug": "mountain-friendship-trail-and-achk-mirror-cube-398be623",
@@ -885,9 +885,9 @@
   "end": null,
   "org": "Aktiv Up",
   "ig": "aktivup_hiking_club",
-  "place": "Mount Mets Parakhadem",
-  "lat": 39.824806699999996,
-  "lng": 44.8620721,
+  "place": "SAS",
+  "lat": 40.186403999999996,
+  "lng": 44.522442,
   "price": 8500,
   "book": "https://www.instagram.com/p/DgktZn7AG9q/",
   "km": 14.0,
@@ -1352,7 +1352,7 @@
  {
   "slug": "ascent-to-mount-artanish-4ca02b53",
   "name": {
-   "en": "Ascent to Mount Artanish",
+   "en": "Ascent of Mount Artanish",
    "hy": "Վերելք Արտանիշ լեռ",
    "ru": "Восхождение на гору Артаниш"
   },
@@ -1370,8 +1370,8 @@
   "summit": 2461.0,
   "diffText": null,
   "back": null,
-  "meet": "Yeritasardakan metro park (by the Hands monument).",
-  "desc": "A year-end winter hike to Mount Artanish (2461 m) on the eastern shore of Lake Sevan—the only summit offering a complete view of the entire lake, connecting Major and Minor Sevan, with panoramas of the Geghama, Sevan, and Areguni mountain ranges. After the hike, the group heads to Armenian Camp for ",
+  "meet": "park near Yeritasardakan metro station, by the Hands statue.",
+  "desc": "Winter ascent of Mount Artanish (2461 m) on the eastern shore of Lake Sevan. The peak overlooks all of Sevan, where Greater and Lesser Sevan meet, with views of the Geghama, Sevan, and Areguni mountain ranges. After the hike, the group visits Armenian Camp for roasted potatoes (plech) and mulled win",
   "esora": "https://esora.app/en/events/ascent-to-mount-artanish-4ca02b53"
  },
  {
@@ -1593,10 +1593,10 @@
   "km": 16.0,
   "gain": 1350.0,
   "summit": 2961.0,
-  "diffText": "hard",
+  "diffText": "difficult",
   "back": null,
-  "meet": "park by Yeritasardakan metro station (near the Hands monument).",
-  "desc": "A winter hike to Mount Qarkatar (2961 m) in Vayots Dzor. The trail starts near Yelpin village and finishes in Hors village, following snow-covered slopes and a ridge line through reddish rocks and stone towers. Views from the summit overlook Tsulasar, Mknasar, the Vayk and Vardenis mountain ranges, ",
+  "meet": "park near Yeritasardakan metro station, by the Hands statue.",
+  "desc": "A winter hike to Mount Qarkatar (2961 m), one of the highest and most scenic peaks of Vayots Dzor. The route begins near the village of Yelpin and ends in Hors, passing through snow-covered slopes, crest sections, reddish rocks, and stone towers. The summit offers views of Tsulasar, Mknasar, the Vay",
   "esora": "https://esora.app/en/events/verelk-karkatar-ler-b2009ee7"
  },
  {
@@ -1635,9 +1635,9 @@
   "end": null,
   "org": "Kharuyk Hiking Club",
   "ig": "kharuyk_hiking_club",
-  "place": "Yeritasardakan",
-  "lat": 40.187047,
-  "lng": 44.521098099999996,
+  "place": "Yeranos",
+  "lat": 40.079166699999995,
+  "lng": 44.6688889,
   "price": 9000,
   "book": "https://www.instagram.com/p/DUSLkatCLnN/",
   "km": 22.0,
@@ -1660,9 +1660,9 @@
   "end": null,
   "org": "Kharuyk Hiking Club",
   "ig": "kharuyk_hiking_club",
-  "place": "Yeritasardakan",
-  "lat": 40.187047,
-  "lng": 44.521098099999996,
+  "place": "Azhdahak",
+  "lat": 40.225761,
+  "lng": 44.947255999999996,
   "price": 15000,
   "book": "https://www.instagram.com/p/DTYPxOyiB37/",
   "km": 21.0,
@@ -1670,8 +1670,8 @@
   "summit": 3597.0,
   "diffText": "demanding, requires good physi",
   "back": null,
-  "meet": "Yeritasardakan metro park (near the Hands statue).",
-  "desc": "A winter ascent to Mount Azhdahak (3597 m), the highest peak of the Geghama Mountains. The route approaches from Gavar via off-road vehicles as close to the mountain as possible, continuing up snowy slopes to the summit.",
+  "meet": "Yerevan, Yeritasardakan metro station park, by the Hands statue.",
+  "desc": "A winter hike to Mount Azhdahak (3597 m), the highest peak of the Geghama mountain range. From Gavar, off-road vehicles approach the base as closely as possible, followed by an ascent up the snow-covered slopes.",
   "esora": "https://esora.app/en/events/azhdahak-3597-m-hike-c23f074b"
  },
  {
@@ -1702,7 +1702,7 @@
  {
   "slug": "verelk-mets-yev-pokr-artavaz-4856440f",
   "name": {
-   "en": "Winter Ascent of Big and Small Artavaz",
+   "en": "Climb of Big and Small Artavaz",
    "hy": "Ձմեռային վերելք Մեծ և Փոքր Արտավազ",
    "ru": "Зимнее восхождение на Большой и Малый Артаваз"
   },
@@ -1718,10 +1718,10 @@
   "km": 15.0,
   "gain": 1200.0,
   "summit": 2865.0,
-  "diffText": "challenging, intended for part",
+  "diffText": "challenging, requires good phy",
   "back": null,
-  "meet": "Yeritasardakan metro park, near the \"Hands\" statue.",
-  "desc": "A winter ascent of two peaks of the Pambak mountain range: Small Artavaz (2865 m) and Big Artavaz (2929 m). The hike starts near the village of Artavaz, ascending via snow-covered slopes and a rocky crest. The summit offers views of the Marmarik reservoir, the Pambak and Tsaghkunyats mountain ranges",
+  "meet": "Yeritasardakan metro park (near the Hands monument).",
+  "desc": "A winter ascent to two peaks of the Pambak range: Small Artavaz (2865 m) and Big Artavaz (2929 m). The route starts near Artavaz village, following snow-covered slopes and a rocky crest to both summits, with panoramic views of the Marmarik reservoir, the Pambak and Tsaghkunyats mountains, and Mount ",
   "esora": "https://esora.app/en/events/verelk-mets-yev-pokr-artavaz-4856440f"
  },
  {
@@ -2450,31 +2450,6 @@
   "esora": "https://esora.app/en/events/verelk-ararat-2027-35783e2a"
  },
  {
-  "slug": "climbing-mount-ararat-40ddc3fa",
-  "name": {
-   "en": "Climbing Mount Ararat",
-   "hy": "Վերելք Արարատ լեռ (5137 մ)",
-   "ru": "Восхождение на гору Арарат (5137 м)"
-  },
-  "start": "2027-07-22T18:00:00+04:00",
-  "end": "2027-07-26",
-  "org": "ArmLand Adventure & Travel",
-  "ig": "armland_adventure",
-  "place": "Mount Ararat",
-  "lat": 39.7024393,
-  "lng": 44.2990761,
-  "price": null,
-  "book": "https://www.facebook.com/events/1085573663881941/",
-  "km": null,
-  "gain": null,
-  "summit": 5137.0,
-  "diffText": null,
-  "back": null,
-  "meet": null,
-  "desc": "High-altitude ascent to the peak of Mount Ararat (5137 m) with gradual acclimatization and overnights at camps at 3,200 m and 4,100 m. The final push to the summit begins at night, around 01:00–02:00, followed by descent back to the camps.",
-  "esora": "https://esora.app/en/events/climbing-mount-ararat-40ddc3fa"
- },
- {
   "slug": "verelk-ararat-ler-5-6-or-trekking-to-mount-ararat-055eba74",
   "name": {
    "en": "Trekking to Mount Ararat (5 Days)",
@@ -2673,6 +2648,31 @@
   "meet": null,
   "desc": "A 5-day expedition to Mount Ararat with visits to Ani, Bayazet, and Kars.",
   "esora": "https://esora.app/en/events/ararat-ascent-5-days-kars-ani-bayazet-ac7751e9"
+ },
+ {
+  "slug": "climbing-mount-ararat-40ddc3fa",
+  "name": {
+   "en": "Climbing Mount Ararat",
+   "hy": "Վերելք Արարատ լեռ (5137 մ)",
+   "ru": "Восхождение на гору Арарат (5137 м)"
+  },
+  "start": "2027-08-05T19:00:00+04:00",
+  "end": "2027-08-11",
+  "org": "ArmLand Adventure & Travel",
+  "ig": "armland_adventure",
+  "place": "Mount Ararat",
+  "lat": 39.7024393,
+  "lng": 44.2990761,
+  "price": null,
+  "book": "https://armland.am/hy/verelq-ararat-2026/?utm_source=esora.app&utm_medium=referral&utm_campaign=Climbing+Mount+Ararat",
+  "km": null,
+  "gain": null,
+  "summit": 5137.0,
+  "diffText": null,
+  "back": null,
+  "meet": null,
+  "desc": "High-altitude ascent to the peak of Mount Ararat (5137 m) with gradual acclimatization and overnights at camps at 3,200 m and 4,100 m. The final push to the summit begins at night, around 01:00–02:00, followed by descent back to the camps.",
+  "esora": "https://esora.app/en/events/climbing-mount-ararat-40ddc3fa"
  },
  {
   "slug": "verelk-kazbek-2027-8531fd7b",
