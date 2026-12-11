@@ -100,31 +100,6 @@
   "esora": "https://esora.app/en/events/hike-in-margavet-mountains-cc35ade8"
  },
  {
-  "slug": "winter-ascent-of-mount-khustup-4c005b7e",
-  "name": {
-   "en": "Winter Ascent of Mount Khustup",
-   "hy": "Ձմեռային վերելք Խուստուփ լեռ",
-   "ru": "Зимнее восхождение на гору Хуступ"
-  },
-  "start": "2026-12-12T07:00:00+04:00",
-  "end": "2026-12-13",
-  "org": "Lavash Tour",
-  "ig": "lavashtour",
-  "place": "Aram Manukyan Bust",
-  "lat": 40.1784375,
-  "lng": 44.5154844,
-  "price": 40000,
-  "book": "https://www.instagram.com/p/DgaExzTDA4l/",
-  "km": 18.0,
-  "gain": 3201.0,
-  "summit": 3201.0,
-  "diffText": "hard",
-  "back": null,
-  "meet": "near the statue of Aram Manukyan next to Republic Square metro station at 06:50 (departure at 07:00).",
-  "desc": "A two-day winter hike to the peak of Mount Khustup (3201 m) with an overnight stay in a guesthouse in Shishkert village. Hiking experience is required.",
-  "esora": "https://esora.app/en/events/winter-ascent-of-mount-khustup-4c005b7e"
- },
- {
   "slug": "hiking-mount-shara-57cf8488",
   "name": {
    "en": "Hiking Mount Shara",
@@ -1227,7 +1202,7 @@
  {
   "slug": "tapi-gevorg-marzpetunu-berd-cffd6732",
   "name": {
-   "en": "Jeep Tour to Tapi Fortress and Angels Canyon",
+   "en": "Jeeping to Tapi Fortress and Angels Canyon",
    "hy": "Ջիպինգ տուր դեպի Տափի բերդ և Հրեշտակների ձոր",
    "ru": "Джип-тур в крепость Тапи и ущелье Ангелов"
   },
@@ -1235,18 +1210,18 @@
   "end": null,
   "org": "Our path",
   "ig": "ourpath.hiking",
-  "place": "Tapi Castle",
-  "lat": 39.9624758,
-  "lng": 44.8624106,
+  "place": "Yerevan",
+  "lat": null,
+  "lng": null,
   "price": null,
   "book": "https://www.instagram.com/p/DgFjgx4iGwu/",
   "km": 1.0,
   "gain": null,
   "summit": null,
   "diffText": null,
-  "back": null,
-  "meet": "35 Isahakyan St.",
-  "desc": "An off-road trip exploring two unique spots in the Ararat region.",
+  "back": "18:00",
+  "meet": "35 Isahakyan St",
+  "desc": "An off-road trip exploring two sites in Ararat Province.",
   "esora": "https://esora.app/en/events/tapi-gevorg-marzpetunu-berd-cffd6732"
  },
  {
@@ -2173,6 +2148,31 @@
   "meet": null,
   "desc": "• Hotel with breakfast",
   "esora": "https://esora.app/en/events/khmbayin-tur-depi-shveytsarakan-alper-ev-shamoni-ca5996c4"
+ },
+ {
+  "slug": "ascent-to-mt-damavand-2027-12e5b241",
+  "name": {
+   "en": "Ascent to Mt. Damavand 2027",
+   "hy": "Վերելք Դեմավենդ 2027",
+   "ru": "Восхождение на Демавенд 2027"
+  },
+  "start": "2027-06-06T06:00:00+04:00",
+  "end": null,
+  "org": "Armenian Geographic",
+  "ig": "armenian_geographic",
+  "place": "Yerevan",
+  "lat": null,
+  "lng": null,
+  "price": null,
+  "book": "https://www.facebook.com/events/1208585925254421/",
+  "km": null,
+  "gain": null,
+  "summit": 5610.0,
+  "diffText": null,
+  "back": null,
+  "meet": null,
+  "desc": "Ascent to Mount Damavand (5,610 m), the highest peak in Iran and the highest volcano in Asia.",
+  "esora": "https://esora.app/en/events/ascent-to-mt-damavand-2027-12e5b241"
  },
  {
   "slug": "iran-expedition-demavend-alam-kuh-7a681ecb",
