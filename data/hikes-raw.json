@@ -100,156 +100,6 @@
   "esora": "https://esora.app/en/events/hike-in-margavet-mountains-cc35ade8"
  },
  {
-  "slug": "hiking-mount-shara-57cf8488",
-  "name": {
-   "en": "Hiking Mount Shara",
-   "hy": "Վերելք Շարայի լեռ",
-   "ru": "Восхождение на гору Шара"
-  },
-  "start": "2026-12-12T07:30:00+04:00",
-  "end": null,
-  "org": "Trichq Hiking Club",
-  "ig": "trichq_hiking_club_",
-  "place": "Mount Shara",
-  "lat": 40.6911111,
-  "lng": 44.1077778,
-  "price": 9000,
-  "book": "https://www.instagram.com/p/Dgr8L-QFTd5/",
-  "km": 13.0,
-  "gain": 400.0,
-  "summit": null,
-  "diffText": "moderate",
-  "back": null,
-  "meet": null,
-  "desc": "A moderate hike to Mount Shara, visiting layered caves on the slope and the Saint Hovhannes Chapel at the summit.",
-  "esora": "https://esora.app/en/events/hiking-mount-shara-57cf8488"
- },
- {
-  "slug": "hiking-to-shkhmurad-monastery-itsakar-and-hakhum-f426eda8",
-  "name": {
-   "en": "Hiking to Shkhmurad Monastery, Itsakar, and Hakhum Bridge",
-   "hy": "Շխմուրադի վանք, Իծաքար, Հախումի կամուրջ․ քայլարշավ",
-   "ru": "Поход к монастырю Шхмурад, Ицакару и мосту Хахум"
-  },
-  "start": "2026-12-12T08:00:00+04:00",
-  "end": null,
-  "org": "Hamshen Tour",
-  "ig": "hamshen_tour",
-  "place": "Hamshen Tour",
-  "lat": 40.179468899999996,
-  "lng": 44.521760199999996,
-  "price": 10000,
-  "book": "https://hamshen.am/hy/tours/shkhmurad?utm_source=esora.app&utm_medium=referral&utm_campaign=Hiking+to+Shkhmurad+Monastery%2C+Itsakar%2C+and+Hakhum+Bridge",
-  "km": 11.0,
-  "gain": null,
-  "summit": null,
-  "diffText": null,
-  "back": "21:30",
-  "meet": null,
-  "desc": "A hiking tour through the Berd region of Tavush to discover Shkhmurad Monastery along a new route.",
-  "esora": "https://esora.app/en/events/hiking-to-shkhmurad-monastery-itsakar-and-hakhum-f426eda8"
- },
- {
-  "slug": "khmbayin-tur-depi-ara-ler-hyusisits-harav-travers-e6d476c3",
-  "name": {
-   "en": "Mount Ara North-to-South Traverse",
-   "hy": "Արա լեռ, հյուսիսից հարավ տրավերս",
-   "ru": "Траверс горы Ара с севера на юг"
-  },
-  "start": "2026-12-12T08:00:00+04:00",
-  "end": null,
-  "org": "Trailo",
-  "ig": "trailo_tours",
-  "place": "Citadel",
-  "lat": 40.1897267,
-  "lng": 44.5220795,
-  "price": 14000,
-  "book": "https://www.instagram.com/p/DgMhlsMgiq4/",
-  "km": 13.0,
-  "gain": 727.0,
-  "summit": 1850.0,
-  "diffText": null,
-  "back": null,
-  "meet": "Citadel Business Center, 105/1 Teryan St.",
-  "desc": "A hiking traverse of Mount Ara from north to south. The route starts on the forested northern slopes, climbs to the summit with views of Aragats and the Geghama Mountains, and descends along the southern slopes overlooking Mount Ararat.",
-  "esora": "https://esora.app/en/events/khmbayin-tur-depi-ara-ler-hyusisits-harav-travers-e6d476c3"
- },
- {
-  "slug": "winter-ascent-to-mt-ishablur-669ba233",
-  "name": {
-   "en": "Winter Ascent to Mt. Ishablur",
-   "hy": "Ձմեռային վերելք Իշաբլուր լեռ",
-   "ru": "Зимнее восхождение на гору Ишаблур"
-  },
-  "start": "2026-12-12T08:00:00+04:00",
-  "end": null,
-  "org": "Chill Trail",
-  "ig": "chilltrail_",
-  "place": null,
-  "lat": null,
-  "lng": null,
-  "price": 9900,
-  "book": "https://www.instagram.com/p/DgpRZh6Ajg0/",
-  "km": 14.0,
-  "gain": 600.0,
-  "summit": null,
-  "diffText": null,
-  "back": null,
-  "meet": "5 Byron St (opposite Poplavok park). The group waits for a maximum of 10 minutes.",
-  "desc": "A winter hike to Ishablur peak in the Gegham mountain range, offering views over Lake Sevan and the snow-covered peaks of Areguni.",
-  "esora": "https://esora.app/en/events/winter-ascent-to-mt-ishablur-669ba233"
- },
- {
-  "slug": "hiking-to-vahagn-and-astghik-waterfalls-5a0d8e03",
-  "name": {
-   "en": "Hike to Vahagn and Astghik Waterfalls",
-   "hy": "Քայլարշավ դեպի Վահագնի և Աստղիկի ջրվեժներ",
-   "ru": "Поход к водопадам Ваагн и Астхик"
-  },
-  "start": "2026-12-12T08:30:00+04:00",
-  "end": null,
-  "org": "Aktiv Up",
-  "ig": "aktivup_hiking_club",
-  "place": "SAS",
-  "lat": 40.1964195,
-  "lng": 44.4935178,
-  "price": 8500,
-  "book": "https://www.instagram.com/p/DXmEU_4CHsy/",
-  "km": 18.0,
-  "gain": null,
-  "summit": null,
-  "diffText": null,
-  "back": "20:00",
-  "meet": "near SAS supermarket at Yeritasardakan.",
-  "desc": "A moderate hike to Vahagn and Astghik waterfalls in the Khosrov Forest State Reserve, suitable for beginners. Total distance is 18 km.",
-  "esora": "https://esora.app/en/events/hiking-to-vahagn-and-astghik-waterfalls-5a0d8e03"
- },
- {
-  "slug": "hike-to-mets-parakhadem-with-hike-up-armenia-84ca12b1",
-  "name": {
-   "en": "Hike to Mets Parakhadem with Hike Up Armenia",
-   "hy": "Արշավ դեպի Մեծ Փարախադեմ Hike Up Armenia-ի հետ",
-   "ru": "Поход на гору Мец Парахадем с Hike Up Armenia"
-  },
-  "start": "2026-12-12T09:30:00+04:00",
-  "end": null,
-  "org": null,
-  "ig": "",
-  "place": "Mount Mets Parakhadem",
-  "lat": 39.824806699999996,
-  "lng": 44.8620721,
-  "price": null,
-  "book": "https://www.instagram.com/p/DgsSBpNOAK8/",
-  "km": null,
-  "gain": null,
-  "summit": null,
-  "diffText": null,
-  "back": null,
-  "meet": null,
-  "desc": "Hiking trip to Mount Mets Parakhadem organized by Hike Up Armenia club.",
-  "esora": "https://esora.app/en/events/hike-to-mets-parakhadem-with-hike-up-armenia-84ca12b1"
- },
- {
   "slug": "hiking-tapi-urts-77ef314f",
   "name": {
    "en": "Hiking to Tapi and Urts Fortresses",
@@ -445,8 +295,8 @@
   "summit": null,
   "diffText": "medium",
   "back": null,
-  "meet": "Republic Square, start of Vazgen Sargsyan Street near Marriott Hotel.",
-  "desc": "A hike through the Vayots Dzor region starting from Vernashen village, ascending mountain trails to the 14th-century Spitakavor Monastery (where the relics of Garegin Nzhdeh are buried), crossing the Teksar mountain range to the 10th-century Shativank monastery complex, and finishing in Shatin villa",
+  "meet": "Republic Square, beginning of Vazgen Sargsyan Street near Marriott Hotel.",
+  "desc": "A hike in Vayots Dzor starting from Vernashen village, ascending along mountain trails to the 14th-century Spitakavor Monastery (the resting place of Garegin Nzhdeh's relics), crossing the Teksar mountain range to the 10th-century Shativank monastic complex, and finishing in Shatin village.",
   "esora": "https://esora.app/en/events/mount-teksar-spitakavor-and-shativank-da8efa55"
  },
  {
@@ -1127,7 +977,7 @@
  {
   "slug": "mount-ilkasar-and-angels-canyon-02442196",
   "name": {
-   "en": "Mount Ilkasar and Angels' Canyon",
+   "en": "Mount Ilkasar and the Angels' Canyon",
    "hy": "Իլկասար լեռ և Հրեշտակների ձոր",
    "ru": "Гора Илкасар и Ущелье ангелов"
   },
@@ -1139,20 +989,20 @@
   "lat": null,
   "lng": null,
   "price": 8500,
-  "book": "https://www.facebook.com/events/1932278964795935/?utm_source=esora.app&utm_medium=referral&utm_campaign=Mount+Ilkasar+and+Angels%27+Canyon",
+  "book": "https://www.facebook.com/events/1932278964795935/?utm_source=esora.app&utm_medium=referral&utm_campaign=Mount+Ilkasar+and+the+Angels%27+Canyon",
   "km": 18.0,
   "gain": null,
   "summit": null,
   "diffText": null,
   "back": null,
-  "meet": "Republic Square, start of Vazgen Sargsyan Street near Armenia Marriott Hotel.",
-  "desc": "A hiking trip in Ararat Province covering about 18 km, starting with an ascent of Mount Ilkasar (1,462 m, also known as Odzasar), continuing to Angels' Canyon, and ending in Dashtaqar village.",
+  "meet": "Republic Square, beginning of Vazgen Sargsyan Street near Marriott Hotel.",
+  "desc": "A hike in the Ararat Province starting with an ascent of Mount Ilkasar (1,462 m, also known as Odzasar), where ruins of an ancient fortress remain at the summit, offering views of Mount Ararat, the Ararat plain, and surrounding mountains. From the peak, the trail descends and continues toward the An",
   "esora": "https://esora.app/en/events/mount-ilkasar-and-angels-canyon-02442196"
  },
  {
   "slug": "hiking-around-shreshtasar-68996f93",
   "name": {
-   "en": "Hiking Around Shreshtasar",
+   "en": "Hiking Around Mount Shreshtasar",
    "hy": "Ծնունդարշավ Շրեշտասարի շուրջ",
    "ru": "Поход вокруг Шрештасара"
   },
@@ -1170,8 +1020,8 @@
   "summit": null,
   "diffText": null,
   "back": null,
-  "meet": null,
-  "desc": "ArmGeo is 14 years old, and we invite you to a birthday hike in Vayots Dzor around Mount Shreshtasar.",
+  "meet": "Saryan Park, near the statue of Martiros Saryan.",
+  "desc": "ArmGeo is 14 years old, and we celebrate with a hike in Vayots Dzor around Mount Shreshtasar.",
   "esora": "https://esora.app/en/events/hiking-around-shreshtasar-68996f93"
  },
  {
@@ -1577,7 +1427,7 @@
  {
   "slug": "chimborazo-volcano-expedition-33ca3b17",
   "name": {
-   "en": "Chimborazo",
+   "en": "Ecuador and Chimborazo Expedition",
    "hy": "Չիմբորասո",
    "ru": "Чимборасо"
   },
@@ -1589,14 +1439,14 @@
   "lat": null,
   "lng": null,
   "price": null,
-  "book": "https://www.armgeo.am/outgoing-tours/?utm_source=esora.app&utm_medium=referral&utm_campaign=Chimborazo",
+  "book": "https://www.armgeo.am/outgoing-tours/?utm_source=esora.app&utm_medium=referral&utm_campaign=Ecuador+and+Chimborazo+Expedition",
   "km": null,
   "gain": null,
   "summit": 6263.0,
   "diffText": null,
   "back": null,
   "meet": null,
-  "desc": "An expedition to tropical Ecuador to climb Mount Chimborazo (6,263 m), the highest point in Ecuador and the farthest point on the Earth's surface from the Earth's center.",
+  "desc": "A journey to tropical Ecuador, the land of high volcanoes. The main goal of the expedition is climbing Mount Chimborazo (6,263 m), the highest point in Ecuador and the farthest point on the Earth's surface from the Earth's center due to the equatorial bulge.",
   "esora": "https://esora.app/en/events/chimborazo-volcano-expedition-33ca3b17"
  },
  {
@@ -1771,7 +1621,7 @@
   "diffText": null,
   "back": null,
   "meet": null,
-  "desc": "Climbing Mount Kilimanjaro (5,895 m), the highest peak in Africa, via the Marangu Route.",
+  "desc": "Ascent of Africa's highest peak, Mount Kilimanjaro (5,895 m), via the Marangu route.",
   "esora": "https://esora.app/en/events/climbing-mount-kilimanjaro-5d619e60"
  },
  {
@@ -1802,7 +1652,7 @@
  {
   "slug": "kilimanjaro-trek-machame-route-1f703586",
   "name": {
-   "en": "Kilimanjaro: Machame Route",
+   "en": "Kilimanjaro Expedition via Machame Route",
    "hy": "Կիլիմանջարո 5895 մ․ Machame Route",
    "ru": "Килиманджаро 5895 м: Machame Route"
   },
@@ -1821,7 +1671,7 @@
   "diffText": null,
   "back": null,
   "meet": null,
-  "desc": "An expedition to Africa's highest summit, Mount Kilimanjaro (5,895 m), via the scenic Machame Route. The group is led by Samvel Manukyan and limited to 12 participants.",
+  "desc": "An 8-day expedition to Uhuru Peak (5,895 m) via the scenic Machame route, led by Samvel Manukyan. Technical mountaineering experience is not required, but good physical endurance is necessary. Preparation and gear selection guidance are provided.",
   "esora": "https://esora.app/en/events/kilimanjaro-trek-machame-route-1f703586"
  },
  {
@@ -1946,7 +1796,7 @@
   "diffText": null,
   "back": null,
   "meet": null,
-  "desc": "Trek to Everest Base Camp in Nepal: an opportunity to be closer to the world's highest peak, experience the mountaineering environment, learn about the daily life of the Sherpa people, and take in panoramic mountain views.",
+  "desc": "Trek to Everest Base Camp in Nepal: an expedition taking you closer to the world's highest peak, into the mountaineering atmosphere, to explore the Sherpa lifestyle and experience panoramic views of the Himalayas.",
   "esora": "https://esora.app/en/events/everesti-bazayin-chambar-3d6891b3"
  },
  {
@@ -1967,11 +1817,11 @@
   "book": "https://armland.am/hy/arm-everest-base-camp-trek/?utm_source=esora.app&utm_medium=referral&utm_campaign=Everest+Base+Camp+Trek",
   "km": null,
   "gain": null,
-  "summit": 5364.0,
+  "summit": 5545.0,
   "diffText": null,
   "back": null,
   "meet": null,
-  "desc": "A 15-day trek in the Himalayas to Everest Base Camp (5,364 m) with an ascent of Kala Patthar (5,545 m), visits to traditional Sherpa villages, and Buddhist monasteries.",
+  "desc": "Trekking expedition in the Himalayas with an ascent of Kala Patthar (5,545 m) and a route to Everest Base Camp (5,364 m), visiting traditional Sherpa villages and Buddhist monasteries.",
   "esora": "https://esora.app/en/events/arshav-nepalum-everesti-bazayin-chanbar-529977cb"
  },
  {
@@ -2002,7 +1852,7 @@
  {
   "slug": "island-peak-ascent-everest-base-camp-trek-aabcf6b1",
   "name": {
-   "en": "Everest Base Camp & Island Peak",
+   "en": "Island Peak Ascent and Everest Base Camp",
    "hy": "Էվերեստի բազային ճամբար և Այլենդ Փիկ",
    "ru": "Базовый лагерь Эвереста и Айленд-пик"
   },
@@ -2015,13 +1865,13 @@
   "lng": null,
   "price": null,
   "book": "https://www.facebook.com/events/1392002869750948/",
-  "km": null,
+  "km": 7.0,
   "gain": null,
-  "summit": 5364.0,
+  "summit": 6189.0,
   "diffText": null,
   "back": null,
   "meet": null,
-  "desc": "An 18-day expedition in Nepal combining classic trekking with high-altitude mountaineering.",
+  "desc": "An 18-day Himalayan journey combining the trek to Everest Base Camp with the ascent of Island Peak (6,189 m).",
   "esora": "https://esora.app/en/events/island-peak-ascent-everest-base-camp-trek-aabcf6b1"
  },
  {
@@ -2052,7 +1902,7 @@
  {
   "slug": "elbrus-2027-mayisyan-verelk-6fe97319",
   "name": {
-   "en": "Elbrus 2027: May Ascent",
+   "en": "May Ascent of Mount Elbrus",
    "hy": "Էլբրուս 2027․ Մայիսյան վերելք",
    "ru": "Эльбрус 2027: майское восхождение"
   },
@@ -2065,13 +1915,13 @@
   "lng": null,
   "price": null,
   "book": "https://www.facebook.com/events/1418351979957898/",
-  "km": null,
+  "km": 6.0,
   "gain": null,
   "summit": 5642.0,
   "diffText": null,
   "back": null,
   "meet": null,
-  "desc": "An expedition to the western summit of Mount Elbrus (5642 m) via the southern route for hikers with mountain experience and good physical fitness. The ascent is done entirely on foot from the mountain hut (~4050 m) without snowcats on summit day.",
+  "desc": "An expedition along the southern route to the western peak of Mount Elbrus (5642 m), designed for participants with mountain experience and good physical fitness. The ascent from the mountain refuge (~4050 m) is done entirely on foot, without snowcats on summit day.",
   "esora": "https://esora.app/en/events/elbrus-2027-mayisyan-verelk-6fe97319"
  },
  {
@@ -2277,7 +2127,7 @@
  {
   "slug": "inca-trails-machu-picchu-and-peru-79238da5",
   "name": {
-   "en": "Hiking to Machu Picchu",
+   "en": "Hiking to Machu Picchu: Peru",
    "hy": "Արշավ դեպի Մաչու-Պիկչու",
    "ru": "Поход к Мачу-Пикчу"
   },
@@ -2296,7 +2146,7 @@
   "diffText": null,
   "back": null,
   "meet": null,
-  "desc": "A 10-day, 9-night journey along the Inca trails in Peru.",
+  "desc": "A 10-day, 9-night adventure trip following the Inca trails in Peru.",
   "esora": "https://esora.app/en/events/inca-trails-machu-picchu-and-peru-79238da5"
  },
  {
@@ -2521,7 +2371,7 @@
   "diffText": null,
   "back": null,
   "meet": null,
-  "desc": "Ascent of Mount Kazbek (5,047 m) from the Georgia side.",
+  "desc": "Ascent of Mount Kazbek (5,047 m), an extinct volcano in the Caucasus Mountains on the border of Georgia and Russia.",
   "esora": "https://esora.app/en/events/mount-kazbek-ascent-5047-m-4bd8afd8"
  },
  {
@@ -2571,7 +2421,7 @@
   "diffText": null,
   "back": null,
   "meet": null,
-  "desc": "Trekking tour to Mount Ararat.",
+  "desc": "Trekking expedition to Mount Ararat with Armenian Geographic.",
   "esora": "https://esora.app/en/events/mount-ararat-trekking-expedition-476be8da"
  },
  {
@@ -2671,13 +2521,13 @@
   "diffText": null,
   "back": null,
   "meet": null,
-  "desc": "High-altitude ascent to the peak of Mount Ararat (5137 m) with gradual acclimatization and overnights at camps at 3,200 m and 4,100 m. The final push to the summit begins at night, around 01:00–02:00, followed by descent back to the camps.",
+  "desc": "High-altitude ascent to the summit of Mount Ararat (5,137 m) for participants with appropriate physical fitness for mountaineering. The route includes acclimatization, overnights at camps at 3,200 m and 4,100 m, and a summit push starting at night around 01:00–02:00.",
   "esora": "https://esora.app/en/events/climbing-mount-ararat-40ddc3fa"
  },
  {
   "slug": "verelk-kazbek-2027-8531fd7b",
   "name": {
-   "en": "Kazbek Ascent 2027",
+   "en": "Ascent of Mount Kazbek",
    "hy": "Վերելք Կազբեկ 2027",
    "ru": "Восхождение на Казбек 2027"
   },
@@ -2690,13 +2540,13 @@
   "lng": null,
   "price": null,
   "book": "https://www.facebook.com/events/1146378264480900/",
-  "km": 8.0,
+  "km": null,
   "gain": null,
   "summit": 5033.0,
   "diffText": null,
   "back": null,
   "meet": null,
-  "desc": "Classic southern route to the summit of Mount Kazbek (5033 m) via Georgia, covering 6 days plus 1 reserve day. Heavy gear is transported to the high-altitude camp by horses.",
+  "desc": "A multi-day mountaineering expedition to Mount Kazbek (5,033 m) via the classic southern route from Georgia, departing from and returning to Yerevan.",
   "esora": "https://esora.app/en/events/verelk-kazbek-2027-8531fd7b"
  },
  {
@@ -2802,7 +2652,7 @@
  {
   "slug": "climbing-mount-elbrus-5642-m-7e1a8e04",
   "name": {
-   "en": "Climbing Mount Elbrus (5642 m)",
+   "en": "Climbing Mt. Elbrus (5,642 m)",
    "hy": "Վերելք Էլբրուս լեռ (5642 մ)",
    "ru": "Восхождение на Эльбрус (5642 м)"
   },
@@ -2821,7 +2671,7 @@
   "diffText": null,
   "back": null,
   "meet": null,
-  "desc": "A 6-day mountaineering ascent to Europe's highest peak, Mount Elbrus (5642 m) in Russia.",
+  "desc": "A 6-day mountaineering ascent to the highest peak in Europe, Mount Elbrus (5,642 m).",
   "esora": "https://esora.app/en/events/climbing-mount-elbrus-5642-m-7e1a8e04"
  },
  {
@@ -2877,7 +2727,7 @@
  {
   "slug": "verelk-elbrus-2027-db966725",
   "name": {
-   "en": "Mount Elbrus Expedition 2027",
+   "en": "Ascent of Mount Elbrus",
    "hy": "Վերելք Էլբրուս 2027",
    "ru": "Восхождение на Эльбрус 2027"
   },
@@ -2896,7 +2746,7 @@
   "diffText": null,
   "back": null,
   "meet": null,
-  "desc": "Ascent to the western peak of Mount Elbrus (5,642 m) along the southern route. The program is designed for hikers in good physical shape, including those climbing above 5,000 meters for the first time. The climb is completed entirely on foot from the mountain hut (~4,050 m) without snowcats on summi",
+  "desc": "Climbing the western peak of Mount Elbrus (5,642 m) via the southern route, fully on foot from the mountain refuge without snowcats on summit day.",
   "esora": "https://esora.app/en/events/verelk-elbrus-2027-db966725"
  },
  {
@@ -2996,7 +2846,7 @@
   "diffText": null,
   "back": null,
   "meet": null,
-  "desc": "A 5-day mountaineering ascent to Mount Kazbek (5033 m) in Georgia, combining glacier sections, high-altitude challenges, and Caucasus mountain views.",
+  "desc": "A 5-day mountaineering ascent to Mount Kazbek (5033 m) in Georgia, one of the most famous peaks of the Caucasus Mountain Range.",
   "esora": "https://esora.app/en/events/climbing-mount-kazbek-5033m-f6ec7ecb"
  },
  {
@@ -3027,7 +2877,7 @@
  {
   "slug": "verelk-kazbek-2027-september-8fe77adf",
   "name": {
-   "en": "Ascent to Mount Kazbek",
+   "en": "Ascent of Mount Kazbek",
    "hy": "Վերելք Կազբեկ",
    "ru": "Восхождение на Казбек"
   },
@@ -3040,13 +2890,13 @@
   "lng": null,
   "price": null,
   "book": "https://www.facebook.com/events/2162082667734886/",
-  "km": 8.0,
+  "km": null,
   "gain": null,
-  "summit": 5033.0,
+  "summit": 3650.0,
   "diffText": null,
   "back": null,
   "meet": null,
-  "desc": "A 6-day expedition (plus 1 reserve day) climbing Mount Kazbek (5033 m) along the classic southern route via Georgia.",
+  "desc": "A 6-day mountaineering expedition along the classic southern route from Georgia, with one reserve day for weather.",
   "esora": "https://esora.app/en/events/verelk-kazbek-2027-september-8fe77adf"
  },
  {
@@ -3121,13 +2971,13 @@
   "diffText": null,
   "back": null,
   "meet": null,
-  "desc": "Ascent of Mount Toubkal (4,167 m), the highest peak in North Africa.",
+  "desc": "Ascent to the highest peak in North Africa and the Atlas Mountains, Mount Toubkal (4,167 m).",
   "esora": "https://esora.app/en/events/tubkal-ler-marokko-1e368f52"
  },
  {
   "slug": "nepal-2027-everesti-lusabatsy-3c6be86f",
   "name": {
-   "en": "Nepal: Pikey Peak Trek",
+   "en": "Everest Sunrise: Pikey Peak Trek",
    "hy": "Նեպալ 2027․ Էվերեստի լուսաբացը",
    "ru": "Непал 2027: Рассвет на Эвересте"
   },
@@ -3142,11 +2992,11 @@
   "book": "https://www.facebook.com/events/1446593193585378/",
   "km": null,
   "gain": null,
-  "summit": null,
+  "summit": 4065.0,
   "diffText": null,
   "back": null,
   "meet": null,
-  "desc": "A trek along the Pikey Peak route in Nepal. The route is known for its unique vantage point of Mount Everest, offering a view of the world's highest peak unlike any other, even from Everest Base Camp.",
+  "desc": "A trek to Nepal featuring views of Mount Everest along the Pikey Peak route.",
   "esora": "https://esora.app/en/events/nepal-2027-everesti-lusabatsy-3c6be86f"
  }
 ]
