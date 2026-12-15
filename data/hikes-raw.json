@@ -1,28 +1,53 @@
 [
  {
-  "slug": "khachardzan-gosh-plech-01c3cfc6",
+  "slug": "evening-run-cf60c5f6",
   "name": {
-   "en": "Khachardzan to Gosh Hike & Plech",
-   "hy": "Խաչարձան Գոշ քայլարշավ և պլեճ",
-   "ru": "Поход Хачардзан — Гош и плеч"
+   "en": "Evening Run",
+   "hy": "Երեկոյան վազք",
+   "ru": "Вечерняя пробежка"
   },
-  "start": "2026-12-15",
+  "start": "2026-12-16T18:30:00+04:00",
   "end": null,
-  "org": "110 Places Hiking Club",
-  "ig": "110_places",
-  "place": "Yerevan",
-  "lat": null,
-  "lng": null,
-  "price": 10000,
-  "book": "https://www.instagram.com/p/DfXnHTAkRCi/",
-  "km": 7.0,
-  "gain": 600.0,
+  "org": "TriClub Yerevan",
+  "ig": "triclubyerevan",
+  "place": "Karen Demirchyan Sports and Concerts Complex",
+  "lat": 40.188302,
+  "lng": 44.483193,
+  "price": 0,
+  "book": "https://www.instagram.com/p/Dg-TePBtFfC/",
+  "km": null,
+  "gain": null,
   "summit": null,
-  "diffText": "moderate",
+  "diffText": null,
   "back": null,
   "meet": null,
-  "desc": "Forest trails, scenic views, and plech.",
-  "esora": "https://esora.app/en/events/khachardzan-gosh-plech-01c3cfc6"
+  "desc": "Free group training open to all levels.",
+  "esora": "https://esora.app/en/events/evening-run-cf60c5f6"
+ },
+ {
+  "slug": "kruzhochki-run-f36a3a14",
+  "name": {
+   "en": "Kruzhochki Run",
+   "hy": "Kruzhochki Run",
+   "ru": "Kruzhochki Run"
+  },
+  "start": "2026-12-17T20:00:00+04:00",
+  "end": null,
+  "org": "Yerevan Run",
+  "ig": "yerevanrun",
+  "place": "Karen Demirchyan Sports and Concerts Complex",
+  "lat": 40.188302,
+  "lng": 44.483193,
+  "price": 0,
+  "book": "https://www.instagram.com/p/Dg8KYXtiKsw/",
+  "km": 5.0,
+  "gain": null,
+  "summit": null,
+  "diffText": null,
+  "back": null,
+  "meet": null,
+  "desc": "Distance: 5–7 km.",
+  "esora": "https://esora.app/en/events/kruzhochki-run-f36a3a14"
  },
  {
   "slug": "khayking-v-ushchele-angelov-73c0decd",
@@ -48,6 +73,31 @@
   "meet": null,
   "desc": "A trip to the corner of Armenia home to Khor Virap.",
   "esora": "https://esora.app/en/events/khayking-v-ushchele-angelov-73c0decd"
+ },
+ {
+  "slug": "wild-ice-skating-726e92e3",
+  "name": {
+   "en": "Wild Ice Skating",
+   "hy": "Սահք բնական սառույցի վրա",
+   "ru": "Катание на коньках по дикому льду"
+  },
+  "start": "2026-12-19",
+  "end": null,
+  "org": "Scream of Soul",
+  "ig": "scream_of_soul_team",
+  "place": "Yerevan",
+  "lat": null,
+  "lng": null,
+  "price": null,
+  "book": "https://www.facebook.com/events/735395135797060/",
+  "km": null,
+  "gain": null,
+  "summit": null,
+  "diffText": null,
+  "back": null,
+  "meet": null,
+  "desc": "Outdoor natural ice skating tour.",
+  "esora": "https://esora.app/en/events/wild-ice-skating-726e92e3"
  },
  {
   "slug": "tsaghkashat-haghpat-and-plech-8616ff42",
@@ -150,6 +200,56 @@
   "esora": "https://esora.app/en/events/climbing-mount-artanish-390d0f09"
  },
  {
+  "slug": "sharai-ac894bad",
+  "name": {
+   "en": "Snowshoe Hike to Mt. Sharayi",
+   "hy": "Ձնակոշիկներով արշավ դեպի Շարայի լեռ",
+   "ru": "Поход на снегоступах на гору Шараи"
+  },
+  "start": "2026-12-19T08:00:00+04:00",
+  "end": null,
+  "org": "We Hike Armenia",
+  "ig": "wehike.am",
+  "place": "Yerevan",
+  "lat": null,
+  "lng": null,
+  "price": 22000,
+  "book": "https://www.instagram.com/p/DUSmHt1CuHG/",
+  "km": 12.0,
+  "gain": null,
+  "summit": 2475.0,
+  "diffText": "light",
+  "back": null,
+  "meet": null,
+  "desc": "A snowshoe hike to Mt. Sharayi (2,475 m) with views of the northern face of Armenia's highest mountain. The route features a small chapel at the summit, cave exploration, and a rock formation resembling Pride Rock from The Lion King.",
+  "esora": "https://esora.app/en/events/sharai-ac894bad"
+ },
+ {
+  "slug": "winter-ascent-to-mt-kaptasar-f51969eb",
+  "name": {
+   "en": "Winter Ascent to Mt. Kaptasar",
+   "hy": "Ձմեռային վերելք Կապտասար",
+   "ru": "Зимнее восхождение на гору Каптасар"
+  },
+  "start": "2026-12-19T08:00:00+04:00",
+  "end": null,
+  "org": "Chill Trail",
+  "ig": "chilltrail_",
+  "place": null,
+  "lat": null,
+  "lng": null,
+  "price": 9900,
+  "book": "https://www.instagram.com/p/Dg9kxjlghIZ/",
+  "km": 10.0,
+  "gain": 700.0,
+  "summit": null,
+  "diffText": null,
+  "back": null,
+  "meet": "5 Byron St (opposite Poplavok Park). We wait a maximum of 10 minutes.",
+  "desc": "The final ascent of the year to sum up 2026.",
+  "esora": "https://esora.app/en/events/winter-ascent-to-mt-kaptasar-f51969eb"
+ },
+ {
   "slug": "hiking-mount-menaksar-lernanist-99ff4ae4",
   "name": {
    "en": "Hiking Mount Menaksar & Lernanist",
@@ -175,6 +275,31 @@
   "esora": "https://esora.app/en/events/hiking-mount-menaksar-lernanist-99ff4ae4"
  },
  {
+  "slug": "ski-tour-to-myler-5de2df16",
+  "name": {
+   "en": "Ski Tour to Myler Mountain Resort",
+   "hy": "Դահուկային տուր դեպի Մայլեր",
+   "ru": "Горнолыжный тур в Майлер"
+  },
+  "start": "2026-12-19T09:00:00+04:00",
+  "end": null,
+  "org": "Imagine Tour",
+  "ig": "tour_imagine",
+  "place": "Yerevan",
+  "lat": null,
+  "lng": null,
+  "price": 8000,
+  "book": "https://www.instagram.com/p/DghzA2xiHZ6/",
+  "km": null,
+  "gain": null,
+  "summit": null,
+  "diffText": null,
+  "back": null,
+  "meet": null,
+  "desc": "A ski and snowboard transfer tour to Myler Mountain Resort in the Aragatsotn region.",
+  "esora": "https://esora.app/en/events/ski-tour-to-myler-5de2df16"
+ },
+ {
   "slug": "hiking-to-havuts-tar-and-mashtots-hayrapet-d663503a",
   "name": {
    "en": "Hiking to Havuts Tar and Mashtots Hayrapet",
@@ -196,7 +321,7 @@
   "diffText": null,
   "back": "17:00",
   "meet": "8 Tumanyan St.",
-  "desc": "A hiking trip through Khosrov Forest State Reserve with panoramic views of the Azat River Gorge and Garni Temple.",
+  "desc": "A hiking trip through the Khosrov Forest State Reserve leading to the medieval monastery complex of Havuts Tar, paired with views of the Azat River Gorge and the Temple of Garni.",
   "esora": "https://esora.app/en/events/hiking-to-havuts-tar-and-mashtots-hayrapet-d663503a"
  },
  {
@@ -500,6 +625,31 @@
   "esora": "https://esora.app/en/events/hiking-mount-artanish-and-shshasar-5440cdea"
  },
  {
+  "slug": "long-run-bf49bb3f",
+  "name": {
+   "en": "Sunday Long Run",
+   "hy": "Կիրակնօրյա երկար վազք",
+   "ru": "Воскресный длительный забег"
+  },
+  "start": "2026-12-20T08:00:00+04:00",
+  "end": null,
+  "org": "TriClub Yerevan",
+  "ig": "triclubyerevan",
+  "place": "Florence Restaurant",
+  "lat": 40.194427399999995,
+  "lng": 44.481723699999996,
+  "price": 0,
+  "book": "https://www.instagram.com/p/Dg-TePBtFfC/",
+  "km": null,
+  "gain": null,
+  "summit": null,
+  "diffText": null,
+  "back": null,
+  "meet": null,
+  "desc": "A long run with TriClub Yerevan. Open to all fitness levels.",
+  "esora": "https://esora.app/en/events/long-run-bf49bb3f"
+ },
+ {
   "slug": "hiking-around-shreshtasar-68996f93",
   "name": {
    "en": "Hiking Around Mount Shreshtasar",
@@ -550,9 +700,34 @@
   "esora": "https://esora.app/en/events/hiking-mount-urts-and-two-peaks-c9613c07"
  },
  {
+  "slug": "hiking-to-mount-urts-47ef09d1",
+  "name": {
+   "en": "Hiking to Mount Urts",
+   "hy": "Արշավ դեպի Ուրծ լեռ",
+   "ru": "Поход на гору Урц"
+  },
+  "start": "2026-12-20T08:30:00+04:00",
+  "end": null,
+  "org": "Sari Anin",
+  "ig": "sarimardik.hikingclub",
+  "place": "Republic Square",
+  "lat": 40.178529,
+  "lng": 44.515632,
+  "price": 9500,
+  "book": "https://www.instagram.com/p/Dg-Wt_co5vv/",
+  "km": 8.0,
+  "gain": 2446.0,
+  "summit": null,
+  "diffText": "easy to moderate",
+  "back": null,
+  "meet": "near the Republic Square metro station.",
+  "desc": "A winter hike along snow-covered slopes with views of a sea of clouds and Mount Ararat.",
+  "esora": "https://esora.app/en/events/hiking-to-mount-urts-47ef09d1"
+ },
+ {
   "slug": "ascent-to-mount-artanish-8c831f21",
   "name": {
-   "en": "Ascent to Mt Artanish",
+   "en": "Ascent to Mount Artanish",
    "hy": "Վերելք Արտանիշ լեռ",
    "ru": "Восхождение на гору Артаниш"
   },
@@ -564,14 +739,14 @@
   "lat": 40.179468899999996,
   "lng": 44.521760199999996,
   "price": 8000,
-  "book": "https://hamshen.am/hy/tours/artanish-mountain-climbing?utm_source=esora.app&utm_medium=referral&utm_campaign=Ascent+to+Mt+Artanish",
+  "book": "https://hamshen.am/hy/tours/artanish-mountain-climbing?utm_source=esora.app&utm_medium=referral&utm_campaign=Ascent+to+Mount+Artanish",
   "km": 6.0,
   "gain": 530.0,
   "summit": 2461.0,
   "diffText": null,
   "back": "18:00",
-  "meet": "8 Tumanyan St",
-  "desc": "A winter hike to Mount Artanish (2,461 m), offering views of both Major and Minor Sevan from a single viewpoint. Suitable for both beginners and experienced hikers.",
+  "meet": "8 Tumanyan St, Yerevan.",
+  "desc": "A winter hike to Mount Artanish (2461 m), rising above Lake Sevan and offering views of both Major and Minor Sevan from a single summit. The route is suitable for both beginners and experienced hikers.",
   "esora": "https://esora.app/en/events/ascent-to-mount-artanish-8c831f21"
  },
  {
@@ -598,6 +773,31 @@
   "meet": "35 Isahakyan St",
   "desc": "An off-road trip exploring two sites in Ararat Province.",
   "esora": "https://esora.app/en/events/tapi-gevorg-marzpetunu-berd-cffd6732"
+ },
+ {
+  "slug": "sunset-at-mount-yerakh-bdcf96d1",
+  "name": {
+   "en": "Sunset at Mount Yerakh",
+   "hy": "Մայրամուտը Երախ լեռան գագաթին",
+   "ru": "Закат на вершине горы Ерах"
+  },
+  "start": "2026-12-20T13:00:00+04:00",
+  "end": null,
+  "org": "Lavash Tour",
+  "ig": "lavashtour",
+  "place": "Aram Manukyan Bust",
+  "lat": 40.1784375,
+  "lng": 44.5154844,
+  "price": 8000,
+  "book": "https://www.instagram.com/p/Dg8ESzfnx7B/",
+  "km": 12.0,
+  "gain": 1419.0,
+  "summit": 1419.0,
+  "diffText": "easy",
+  "back": null,
+  "meet": null,
+  "desc": "A sunset hike to Mount Yerakh (1419 m) in the Ararat Province, part of the Geghama mountain range. The summit offers views of Mount Ararat, Aragats, and the Geghama Mountains. The route is easy and suitable for beginners.",
+  "esora": "https://esora.app/en/events/sunset-at-mount-yerakh-bdcf96d1"
  },
  {
   "slug": "mets-parakhadem-563be866",
@@ -675,31 +875,6 @@
   "esora": "https://esora.app/en/events/angels-canyon-and-campfire-51e563bd"
  },
  {
-  "slug": "ski-tour-to-myler-5de2df16",
-  "name": {
-   "en": "Ski Tour to Myler",
-   "hy": "Դահուկային տուր դեպի Մայլեր",
-   "ru": "Горнолыжный тур в Майлер"
-  },
-  "start": "2026-12-26",
-  "end": null,
-  "org": "Imagine Tour",
-  "ig": "tour_imagine",
-  "place": "Myler",
-  "lat": 40.509936599999996,
-  "lng": 44.4620353,
-  "price": null,
-  "book": "https://www.instagram.com/p/DghzA2xiHZ6/",
-  "km": null,
-  "gain": null,
-  "summit": null,
-  "diffText": null,
-  "back": null,
-  "meet": null,
-  "desc": "Transfer tour to the ski resort.",
-  "esora": "https://esora.app/en/events/ski-tour-to-myler-5de2df16"
- },
- {
   "slug": "hike-to-meghradzor-waterfall-d5206923",
   "name": {
    "en": "Hiking to Meghradzor Waterfall",
@@ -745,8 +920,8 @@
   "summit": 2461.0,
   "diffText": null,
   "back": null,
-  "meet": "park near Yeritasardakan metro station, by the Hands statue.",
-  "desc": "Winter ascent of Mount Artanish (2461 m) on the eastern shore of Lake Sevan. The peak overlooks all of Sevan, where Greater and Lesser Sevan meet, with views of the Geghama, Sevan, and Areguni mountain ranges. After the hike, the group visits Armenian Camp for roasted potatoes (plech) and mulled win",
+  "meet": "Yerevan, Yeritasardakan metro park (near the Hands statue) at 08:00.",
+  "desc": "A winter hike to the summit of Mount Artanish (2461 m) on the Artanish Peninsula, offering panoramic views of Lake Sevan, the Geghama range, and Mount Aragats. Following the descent, the group will visit Armenian Camp for baked potatoes and mulled wine.",
   "esora": "https://esora.app/en/events/ascent-to-mount-artanish-4ca02b53"
  },
  {
@@ -977,7 +1152,7 @@
  {
   "slug": "arteni-mountain-ascent-and-dashtadem-fortress-4a2b6857",
   "name": {
-   "en": "Arteni Mountain Ascent and Dashtadem Fortress",
+   "en": "Mount Arteni Ascent and Dashtadem Fortress",
    "hy": "Արտենի լեռան վերելք և Դաշտադեմի ամրոց",
    "ru": "Восхождение на гору Артени и крепость Даштадем"
   },
@@ -985,18 +1160,18 @@
   "end": null,
   "org": "Hamshen Tour",
   "ig": "hamshen_tour",
-  "place": "Dashtadem Fortress",
-  "lat": 40.3383493,
-  "lng": 43.8571264,
+  "place": "Yerevan",
+  "lat": null,
+  "lng": null,
   "price": 8000,
-  "book": "https://www.instagram.com/p/DglARc-FSe0/",
+  "book": "https://hamshen.am/hy/tours/arteni-mounaint-ascend?utm_source=esora.app&utm_medium=referral&utm_campaign=Mount+Arteni+Ascent+and+Dashtadem+Fortress",
   "km": null,
   "gain": null,
   "summit": null,
   "diffText": null,
   "back": null,
   "meet": null,
-  "desc": "Ascent of Mount Arteni and a visit to Dashtadem Fortress.",
+  "desc": "Registration and inquiries: 093 55 14 85, 091 55 14 85, or 041 55 14 85.",
   "esora": "https://esora.app/en/events/arteni-mountain-ascent-and-dashtadem-fortress-4a2b6857"
  },
  {
@@ -1250,31 +1425,6 @@
   "esora": "https://esora.app/en/events/kilimanjaro-6be9680e"
  },
  {
-  "slug": "kilimanjaro-safari-8cbc6b58",
-  "name": {
-   "en": "Kilimanjaro and Safari",
-   "hy": "Կիլիմանջարո + Սաֆարի",
-   "ru": "Килиманджаро + Сафари"
-  },
-  "start": "2027-02-06",
-  "end": "2027-02-15",
-  "org": "North Peak Mountain Club",
-  "ig": "northpeakmc",
-  "place": "Yerevan",
-  "lat": null,
-  "lng": null,
-  "price": null,
-  "book": "https://www.instagram.com/p/Dg5Ok0NjWck/",
-  "km": null,
-  "gain": null,
-  "summit": 5895.0,
-  "diffText": null,
-  "back": null,
-  "meet": null,
-  "desc": "Ten-day expedition combining a six-day ascent of Mount Kilimanjaro (5,895 m) via the Machame route to Uhuru Peak with an African safari through Tarangire National Park and the Ngorongoro Conservation Area.",
-  "esora": "https://esora.app/en/events/kilimanjaro-safari-8cbc6b58"
- },
- {
   "slug": "kilimanjaro-trek-machame-route-1f703586",
   "name": {
    "en": "Kilimanjaro 5895 m: Machame Route",
@@ -1296,7 +1446,7 @@
   "diffText": null,
   "back": null,
   "meet": null,
-  "desc": "Expedition to Uhuru Peak (5895 m), the highest point in Africa, via the Machame Route. The group is led by Samvel Manukyan, founder and head of North Peak Mountain Club, along with certified local mountain guides (one guide per 2–3 hikers), porters, cooks, and camp staff. Technical mountaineering ex",
+  "desc": "An 8-day expedition to Uhuru Peak (5,895 m) via the scenic Machame Route, led by Samvel Manukyan, founder and head of North Peak Mountain Club. The climb requires no technical mountaineering skills, but good physical shape, endurance, and mountain hiking experience are needed. The group is limited t",
   "esora": "https://esora.app/en/events/kilimanjaro-trek-machame-route-1f703586"
  },
  {
@@ -1700,6 +1850,31 @@
   "esora": "https://esora.app/en/events/tezh-hunastan-tsragir-6655d188"
  },
  {
+  "slug": "ascent-of-mount-sipan-and-mount-nemrut-859354d5",
+  "name": {
+   "en": "Ascent of Mount Sipan and Mount Nemrut",
+   "hy": "Սիփան և Նեմրութ",
+   "ru": "Восхождение на Сипан и Немрут"
+  },
+  "start": "2027-06-24T06:00:00+04:00",
+  "end": null,
+  "org": "Armenian Geographic",
+  "ig": "armenian_geographic",
+  "place": "Yerevan",
+  "lat": null,
+  "lng": null,
+  "price": null,
+  "book": "https://www.facebook.com/events/1520587786891486/",
+  "km": null,
+  "gain": null,
+  "summit": null,
+  "diffText": null,
+  "back": null,
+  "meet": null,
+  "desc": "A 4-day, 3-night trip climbing Mount Nemrut and Mount Sipan as part of the \"7 Peaks of the Armenian Highland\" project.",
+  "esora": "https://esora.app/en/events/ascent-of-mount-sipan-and-mount-nemrut-859354d5"
+ },
+ {
   "slug": "sabalan-mountain-ascent-4811-m-74668d51",
   "name": {
    "en": "Ascent to Mount Sabalan",
@@ -2048,6 +2223,31 @@
   "meet": null,
   "desc": "Trekking expedition to Mount Ararat with Armenian Geographic.",
   "esora": "https://esora.app/en/events/mount-ararat-trekking-expedition-476be8da"
+ },
+ {
+  "slug": "chaukhi-2027-georgian-dolomites-258e07c9",
+  "name": {
+   "en": "Chaukhi 2027: Georgian Dolomites",
+   "hy": "Չաուխի 2027․ վրացական Դոլոմիտներ",
+   "ru": "Чаухи 2027: Грузинские Доломиты"
+  },
+  "start": "2027-07-26T05:00:00+04:00",
+  "end": null,
+  "org": "Armenian Geographic",
+  "ig": "armenian_geographic",
+  "place": "Yerevan",
+  "lat": null,
+  "lng": null,
+  "price": null,
+  "book": "https://www.facebook.com/events/1738635397718211/",
+  "km": null,
+  "gain": null,
+  "summit": null,
+  "diffText": null,
+  "back": null,
+  "meet": null,
+  "desc": "A multi-day trek through northern Georgia along the slopes of the Caucasus Mountains.",
+  "esora": "https://esora.app/en/events/chaukhi-2027-georgian-dolomites-258e07c9"
  },
  {
   "slug": "6-day-mount-ararat-ascent-ani-bayazet-kars-van-e3a387f3",
