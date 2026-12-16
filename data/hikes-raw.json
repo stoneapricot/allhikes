@@ -625,6 +625,31 @@
   "esora": "https://esora.app/en/events/hiking-mount-artanish-and-shshasar-5440cdea"
  },
  {
+  "slug": "climbing-mt-artanish-4e95903e",
+  "name": {
+   "en": "Climbing Mt. Artanish, Lake Sevan and Sauna",
+   "hy": "Վերելք Արտանիշ լեռ, Սևանա լիճ և շոգեբաղնիք",
+   "ru": "Восхождение на гору Артаниш, озеро Севан и сауна"
+  },
+  "start": "2026-12-20T08:00:00+04:00",
+  "end": null,
+  "org": "We Hike Armenia",
+  "ig": "wehike.am",
+  "place": "Mount Artanish",
+  "lat": 40.4813889,
+  "lng": 45.3080556,
+  "price": 25000,
+  "book": "https://www.instagram.com/p/Deup8INEmtC/",
+  "km": 16.0,
+  "gain": 550.0,
+  "summit": null,
+  "diffText": "light +",
+  "back": null,
+  "meet": null,
+  "desc": "• Distance: 16 km",
+  "esora": "https://esora.app/en/events/climbing-mt-artanish-4e95903e"
+ },
+ {
   "slug": "long-run-bf49bb3f",
   "name": {
    "en": "Sunday Long Run",
