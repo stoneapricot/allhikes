@@ -1,30 +1,5 @@
 [
  {
-  "slug": "evening-run-cf60c5f6",
-  "name": {
-   "en": "Evening Run",
-   "hy": "Երեկոյան վազք",
-   "ru": "Вечерняя пробежка"
-  },
-  "start": "2026-12-16T18:30:00+04:00",
-  "end": null,
-  "org": "TriClub Yerevan",
-  "ig": "triclubyerevan",
-  "place": "Karen Demirchyan Sports and Concerts Complex",
-  "lat": 40.188302,
-  "lng": 44.483193,
-  "price": 0,
-  "book": "https://www.instagram.com/p/Dg-TePBtFfC/",
-  "km": null,
-  "gain": null,
-  "summit": null,
-  "diffText": null,
-  "back": null,
-  "meet": null,
-  "desc": "Free group training open to all levels.",
-  "esora": "https://esora.app/en/events/evening-run-cf60c5f6"
- },
- {
   "slug": "kruzhochki-run-f36a3a14",
   "name": {
    "en": "Kruzhochki Run",
@@ -50,6 +25,31 @@
   "esora": "https://esora.app/en/events/kruzhochki-run-f36a3a14"
  },
  {
+  "slug": "wild-ice-skating-tour-a7904937",
+  "name": {
+   "en": "Wild Ice Skating",
+   "hy": "Չմուշկներով տուր",
+   "ru": "Катание на коньках по дикому льду"
+  },
+  "start": "2026-12-19",
+  "end": null,
+  "org": "Scream of Soul",
+  "ig": "scream_of_soul_team",
+  "place": "Lake Sevan",
+  "lat": 40.3449984,
+  "lng": 45.3351942,
+  "price": null,
+  "book": "https://www.facebook.com/events/652666970427124/",
+  "km": null,
+  "gain": null,
+  "summit": null,
+  "diffText": null,
+  "back": "16:00",
+  "meet": null,
+  "desc": "Skating on the natural ice of Armenia's frozen mountain lakes and reservoirs, surrounded by winter landscapes and ice mosaics.",
+  "esora": "https://esora.app/en/events/wild-ice-skating-tour-a7904937"
+ },
+ {
   "slug": "khayking-v-ushchele-angelov-73c0decd",
   "name": {
    "en": "Hiking in Angels' Canyon",
@@ -73,31 +73,6 @@
   "meet": null,
   "desc": "A trip to the corner of Armenia home to Khor Virap.",
   "esora": "https://esora.app/en/events/khayking-v-ushchele-angelov-73c0decd"
- },
- {
-  "slug": "wild-ice-skating-726e92e3",
-  "name": {
-   "en": "Wild Ice Skating",
-   "hy": "Սահք բնական սառույցի վրա",
-   "ru": "Катание на коньках по дикому льду"
-  },
-  "start": "2026-12-19",
-  "end": null,
-  "org": "Scream of Soul",
-  "ig": "scream_of_soul_team",
-  "place": "Yerevan",
-  "lat": null,
-  "lng": null,
-  "price": null,
-  "book": "https://www.facebook.com/events/735395135797060/",
-  "km": null,
-  "gain": null,
-  "summit": null,
-  "diffText": null,
-  "back": null,
-  "meet": null,
-  "desc": "Outdoor natural ice skating tour.",
-  "esora": "https://esora.app/en/events/wild-ice-skating-726e92e3"
  },
  {
   "slug": "tsaghkashat-haghpat-and-plech-8616ff42",
@@ -298,6 +273,31 @@
   "meet": null,
   "desc": "A ski and snowboard transfer tour to Myler Mountain Resort in the Aragatsotn region.",
   "esora": "https://esora.app/en/events/ski-tour-to-myler-5de2df16"
+ },
+ {
+  "slug": "wild-ice-skating-726e92e3",
+  "name": {
+   "en": "Wild Ice Skating",
+   "hy": "Սահք բնական սառույցի վրա",
+   "ru": "Катание на коньках по дикому льду"
+  },
+  "start": "2026-12-19T10:00:00+04:00",
+  "end": null,
+  "org": "Scream of Soul",
+  "ig": "scream_of_soul_team",
+  "place": "Azat Reservoir",
+  "lat": 40.068054,
+  "lng": 44.6096611,
+  "price": 20000,
+  "book": "https://ticketon.am/event/wild-ice-skating?utm_source=esora.app&utm_medium=referral&utm_campaign=Wild+Ice+Skating",
+  "km": null,
+  "gain": null,
+  "summit": null,
+  "diffText": null,
+  "back": null,
+  "meet": null,
+  "desc": "Ice skating tour across scenic winter spots in Armenia, such as Aparan, Sevan, Hrazdan, Azat Reservoir, and the Marmarik River area. The exact location is announced one day before the tour based on weather and ice conditions.",
+  "esora": "https://esora.app/en/events/wild-ice-skating-726e92e3"
  },
  {
   "slug": "hiking-to-havuts-tar-and-mashtots-hayrapet-d663503a",
@@ -702,7 +702,7 @@
  {
   "slug": "hiking-mount-urts-and-two-peaks-c9613c07",
   "name": {
-   "en": "Hiking Mount Urts and Two Peaks",
+   "en": "Hiking Mount Urts",
    "hy": "Ուրծ լեռ + 2 գագաթ",
    "ru": "Восхождение на гору Урц и две вершины"
   },
@@ -717,11 +717,11 @@
   "book": "https://www.instagram.com/p/Dg634CyCHto/",
   "km": 11.0,
   "gain": 700.0,
-  "summit": 2446.0,
+  "summit": null,
   "diffText": null,
   "back": null,
-  "meet": "near SAS supermarket by Yeritasardakan metro station.",
-  "desc": "Ascent to Mount Urts (2,446 m), the highest point of the Urts mountain range, offering views of Mount Ararat, plus two additional peaks. The hike starts from Lanjar village in the Ararat Province.",
+  "meet": null,
+  "desc": "Hike to Mount Urts, the highest point of the Urts mountain range at 2,446 m, offering panoramic views of Mount Ararat. The trek begins from the village of Lanjar in the Ararat region, with a stop on the way at a market in Yeraskh.",
   "esora": "https://esora.app/en/events/hiking-mount-urts-and-two-peaks-c9613c07"
  },
  {
@@ -923,6 +923,31 @@
   "meet": null,
   "desc": "A light hike suitable for beginners (super light category). The program includes viewing murals in the art village, visiting an ethno-museum, and ascending to the waterfall.",
   "esora": "https://esora.app/en/events/hike-to-meghradzor-waterfall-d5206923"
+ },
+ {
+  "slug": "year-end-climb-to-mount-hatis-576538ff",
+  "name": {
+   "en": "Year-End Climb to Mount Hatis",
+   "hy": "Տարվա ամփոփիչ վերելք Հատիս լեռ",
+   "ru": "Итоговое восхождение года на гору Атис"
+  },
+  "start": "2026-12-27",
+  "end": null,
+  "org": "Hatis Tour",
+  "ig": "hatistour",
+  "place": "Mount Hatis",
+  "lat": 40.3141907,
+  "lng": 44.7173778,
+  "price": null,
+  "book": "https://www.instagram.com/p/DhCqf3KRS32/",
+  "km": null,
+  "gain": null,
+  "summit": null,
+  "diffText": null,
+  "back": null,
+  "meet": null,
+  "desc": "A final festive climb of the year to Mount Hatis to send off the old year together.",
+  "esora": "https://esora.app/en/events/year-end-climb-to-mount-hatis-576538ff"
  },
  {
   "slug": "ascent-to-mount-artanish-4ca02b53",
@@ -1625,6 +1650,31 @@
   "esora": "https://esora.app/en/events/arshav-nepalum-everesti-bazayin-chanbar-529977cb"
  },
  {
+  "slug": "hiking-to-st-shushanik-church-in-bagaran-9f647212",
+  "name": {
+   "en": "Hiking to St. Shushanik Church in Bagaran",
+   "hy": "Քայլարշավ դեպի Բագարանի Սբ Շուշանիկ եկեղեցի",
+   "ru": "Поход к церкви Св. Шушаник в Багаране"
+  },
+  "start": "2027-04-18T09:00:00+04:00",
+  "end": null,
+  "org": "Hamshen Tour",
+  "ig": "hamshen_tour",
+  "place": "Hamshen Tour",
+  "lat": 40.179468899999996,
+  "lng": 44.521760199999996,
+  "price": 15000,
+  "book": "https://hamshen.am/hy/tours/shushanik-bagaran?utm_source=esora.app&utm_medium=referral&utm_campaign=Hiking+to+St.+Shushanik+Church+in+Bagaran",
+  "km": 12.0,
+  "gain": 300.0,
+  "summit": null,
+  "diffText": null,
+  "back": "18:00",
+  "meet": "8 Tumanyan St.",
+  "desc": "A hiking trip to St. Shushanik Church (Shushanavank), located near Bagaran along the bank of the Akhuryan River beyond the border wire, visited with special border permit access.",
+  "esora": "https://esora.app/en/events/hiking-to-st-shushanik-church-in-bagaran-9f647212"
+ },
+ {
   "slug": "everest-base-camp-gokyo-lakes-trekking-in-nepal-8a375c51",
   "name": {
    "en": "Everest Base Camp Trek",
@@ -1698,6 +1748,81 @@
   "meet": null,
   "desc": "An 8-day trek along the Mediterranean coast through the historical sites of ancient Lycia.",
   "esora": "https://esora.app/en/events/likiakan-arahet-2027-9fa45676"
+ },
+ {
+  "slug": "hiking-to-khuchap-monastery-0f31fd35",
+  "name": {
+   "en": "Hiking to Khuchap Monastery",
+   "hy": "Խուճապի վանք. թեթև քայլարշավ",
+   "ru": "Поход к монастырю Хучап"
+  },
+  "start": "2027-04-25T07:00:00+04:00",
+  "end": null,
+  "org": "Hamshen Tour",
+  "ig": "hamshen_tour",
+  "place": "Hamshen Tour",
+  "lat": 40.179468899999996,
+  "lng": 44.521760199999996,
+  "price": 15000,
+  "book": "https://hamshen.am/hy/tours/khuchap-lori-hiking?utm_source=esora.app&utm_medium=referral&utm_campaign=Hiking+to+Khuchap+Monastery",
+  "km": 6.0,
+  "gain": null,
+  "summit": null,
+  "diffText": null,
+  "back": "21:30",
+  "meet": null,
+  "desc": "An easy hike of about 6 km to the border monument of Khuchap Monastery through the forests, rivers, and mountains of northern Lori. The route goes first to the village of Privolnoye, then continues by truck to the hiking trail's starting point before walking along forest paths to the monastery.",
+  "esora": "https://esora.app/en/events/hiking-to-khuchap-monastery-0f31fd35"
+ },
+ {
+  "slug": "hiking-to-khorakert-monastery-04f3b27b",
+  "name": {
+   "en": "Hiking to Khorakert Monastery",
+   "hy": "Քայլարշավ դեպի Խորակերտի վանք",
+   "ru": "Поход к монастырю Хоракерт"
+  },
+  "start": "2027-05-02T07:00:00+04:00",
+  "end": null,
+  "org": "Hamshen Tour",
+  "ig": "hamshen_tour",
+  "place": "Hamshen Tour",
+  "lat": 40.179468899999996,
+  "lng": 44.521760199999996,
+  "price": 16000,
+  "book": "https://hamshen.am/hy/tours/khorakert-georgia-hiking?utm_source=esora.app&utm_medium=referral&utm_campaign=Hiking+to+Khorakert+Monastery",
+  "km": 8.0,
+  "gain": null,
+  "summit": null,
+  "diffText": null,
+  "back": "22:00",
+  "meet": null,
+  "desc": "A trip to the Khorakert Monastery, located right next to the Armenian-Georgian border on Georgian territory. Visiting requires a special permit arranged by the organizer.",
+  "esora": "https://esora.app/en/events/hiking-to-khorakert-monastery-04f3b27b"
+ },
+ {
+  "slug": "hiking-to-chakhalaberd-fortress-jiliza-and-madan-1ab1c38e",
+  "name": {
+   "en": "Hiking to Chakhalaberd Fortress, Jiliza, and Madan",
+   "hy": "Քայլարշավ դեպի Չախալաբերդ, Ջիլիզա և Մադան",
+   "ru": "Поход к крепости Чахалаберд, Джилиза и Мадан"
+  },
+  "start": "2027-05-09T08:00:00+04:00",
+  "end": null,
+  "org": "Hamshen Tour",
+  "ig": "hamshen_tour",
+  "place": "Hamshen Tour",
+  "lat": 40.179468899999996,
+  "lng": 44.521760199999996,
+  "price": 15000,
+  "book": "https://hamshen.am/hy/tours/chakhalaberd-jiliza-hiking?utm_source=esora.app&utm_medium=referral&utm_campaign=Hiking+to+Chakhalaberd+Fortress%2C+Jiliza%2C+and+Madan",
+  "km": 4.0,
+  "gain": null,
+  "summit": null,
+  "diffText": null,
+  "back": "21:00",
+  "meet": "8 Tumanyan St",
+  "desc": "Part of the \"Fortresses and Castles of Armenia\" project, this trip heads to northern Lori, right by the Armenian-Georgian border.",
+  "esora": "https://esora.app/en/events/hiking-to-chakhalaberd-fortress-jiliza-and-madan-1ab1c38e"
  },
  {
   "slug": "elbrus-2027-mayisyan-verelk-6fe97319",
@@ -1998,6 +2123,31 @@
   "meet": null,
   "desc": "An expedition for experienced mountaineers to the highest peak in the Alps via the classic Trois Monts route, led by Samvel Manukyan. The program includes glacier technique training, an acclimatization climb of Petite Fourche (3,512 m, or alternative Tête Blanche, 3,421 m), and the main ascent of Mo",
   "esora": "https://esora.app/en/events/mont-blanc-ascent-trois-monts-route-8c27981c"
+ },
+ {
+  "slug": "svaneti-hiking-and-off-road-tour-78beef62",
+  "name": {
+   "en": "Svaneti: Hiking and Off-Road Tour",
+   "hy": "Սվանեթ. քայլարշավներ և ջիպինգ",
+   "ru": "Сванетия: хайкинг и джип-тур"
+  },
+  "start": "2027-07-07T07:00:00+04:00",
+  "end": null,
+  "org": "Hamshen Tour",
+  "ig": "hamshen_tour",
+  "place": "Hamshen Tour",
+  "lat": 40.179468899999996,
+  "lng": 44.521760199999996,
+  "price": 179000,
+  "book": "https://hamshen.am/hy/tours/costandnupolis-stambul?utm_source=esora.app&utm_medium=referral&utm_campaign=Svaneti%3A+Hiking+and+Off-Road+Tour",
+  "km": 6.0,
+  "gain": null,
+  "summit": null,
+  "diffText": null,
+  "back": null,
+  "meet": null,
+  "desc": "A 5-day journey through Svaneti featuring hiking trails, mountain viewpoints, and historical villages.",
+  "esora": "https://esora.app/en/events/svaneti-hiking-and-off-road-tour-78beef62"
  },
  {
   "slug": "verelk-kajkar-1c3b38ff",
