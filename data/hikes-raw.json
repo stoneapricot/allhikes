@@ -1,30 +1,5 @@
 [
  {
-  "slug": "kruzhochki-run-f36a3a14",
-  "name": {
-   "en": "Kruzhochki Run",
-   "hy": "Kruzhochki Run",
-   "ru": "Kruzhochki Run"
-  },
-  "start": "2026-12-17T20:00:00+04:00",
-  "end": null,
-  "org": "Yerevan Run",
-  "ig": "yerevanrun",
-  "place": "Karen Demirchyan Sports and Concerts Complex",
-  "lat": 40.188302,
-  "lng": 44.483193,
-  "price": 0,
-  "book": "https://www.instagram.com/p/Dg8KYXtiKsw/",
-  "km": 5.0,
-  "gain": null,
-  "summit": null,
-  "diffText": null,
-  "back": null,
-  "meet": null,
-  "desc": "Distance: 5–7 km.",
-  "esora": "https://esora.app/en/events/kruzhochki-run-f36a3a14"
- },
- {
   "slug": "wild-ice-skating-tour-a7904937",
   "name": {
    "en": "Wild Ice Skating",
@@ -296,7 +271,7 @@
   "diffText": null,
   "back": null,
   "meet": null,
-  "desc": "Ice skating tour across scenic winter spots in Armenia, such as Aparan, Sevan, Hrazdan, Azat Reservoir, and the Marmarik River area. The exact location is announced one day before the tour based on weather and ice conditions.",
+  "desc": "Wild ice skating tours in scenic spots across Armenia.",
   "esora": "https://esora.app/en/events/wild-ice-skating-726e92e3"
  },
  {
@@ -900,6 +875,31 @@
   "esora": "https://esora.app/en/events/angels-canyon-and-campfire-51e563bd"
  },
  {
+  "slug": "ascent-to-mount-artanish-9bba1253",
+  "name": {
+   "en": "Ascent to Mount Artanish",
+   "hy": "Վերելք Արտանիշ լեռ",
+   "ru": "Восхождение на гору Артаниш"
+  },
+  "start": "2026-12-26T09:00:00+04:00",
+  "end": null,
+  "org": "Aktiv Up",
+  "ig": "aktivup_hiking_club",
+  "place": "Yerevan",
+  "lat": null,
+  "lng": null,
+  "price": 10000,
+  "book": "https://www.instagram.com/p/DhFFm5TJZ1p/",
+  "km": 8.0,
+  "gain": 600.0,
+  "summit": 2461.0,
+  "diffText": null,
+  "back": null,
+  "meet": "near SAS supermarket by Yeritasardakan",
+  "desc": "Year-end hike to Mount Artanish (2461 m) overlooking Lake Sevan, followed by an evening gathering at Armenian Camp with hot tea, mulled wine, and baked potatoes (plich).",
+  "esora": "https://esora.app/en/events/ascent-to-mount-artanish-9bba1253"
+ },
+ {
   "slug": "hike-to-meghradzor-waterfall-d5206923",
   "name": {
    "en": "Hiking to Meghradzor Waterfall",
@@ -925,31 +925,6 @@
   "esora": "https://esora.app/en/events/hike-to-meghradzor-waterfall-d5206923"
  },
  {
-  "slug": "year-end-climb-to-mount-hatis-576538ff",
-  "name": {
-   "en": "Year-End Climb to Mount Hatis",
-   "hy": "Տարվա ամփոփիչ վերելք Հատիս լեռ",
-   "ru": "Итоговое восхождение года на гору Атис"
-  },
-  "start": "2026-12-27",
-  "end": null,
-  "org": "Hatis Tour",
-  "ig": "hatistour",
-  "place": "Mount Hatis",
-  "lat": 40.3141907,
-  "lng": 44.7173778,
-  "price": null,
-  "book": "https://www.instagram.com/p/DhCqf3KRS32/",
-  "km": null,
-  "gain": null,
-  "summit": null,
-  "diffText": null,
-  "back": null,
-  "meet": null,
-  "desc": "A final festive climb of the year to Mount Hatis to send off the old year together.",
-  "esora": "https://esora.app/en/events/year-end-climb-to-mount-hatis-576538ff"
- },
- {
   "slug": "ascent-to-mount-artanish-4ca02b53",
   "name": {
    "en": "Ascent of Mount Artanish",
@@ -973,6 +948,31 @@
   "meet": "Yerevan, Yeritasardakan metro park (near the Hands statue) at 08:00.",
   "desc": "A winter hike to the summit of Mount Artanish (2461 m) on the Artanish Peninsula, offering panoramic views of Lake Sevan, the Geghama range, and Mount Aragats. Following the descent, the group will visit Armenian Camp for baked potatoes and mulled wine.",
   "esora": "https://esora.app/en/events/ascent-to-mount-artanish-4ca02b53"
+ },
+ {
+  "slug": "year-end-climb-to-mount-hatis-576538ff",
+  "name": {
+   "en": "Year-End Climb to Mount Hatis",
+   "hy": "Տարվա ամփոփիչ վերելք Հատիս լեռ",
+   "ru": "Итоговое восхождение года на гору Атис"
+  },
+  "start": "2026-12-27T08:20:00+04:00",
+  "end": null,
+  "org": "Hatis Tour",
+  "ig": "hatistour",
+  "place": "Hatis Tour",
+  "lat": 40.177009999999996,
+  "lng": 44.52676350000001,
+  "price": null,
+  "book": "https://www.hatis.am/climbing-mt-hatis-hatistour?utm_source=esora.app&utm_medium=referral&utm_campaign=Year-End+Climb+to+Mount+Hatis",
+  "km": null,
+  "gain": null,
+  "summit": null,
+  "diffText": null,
+  "back": null,
+  "meet": null,
+  "desc": "A final festive climb of the year to Mount Hatis to send off the old year together.",
+  "esora": "https://esora.app/en/events/year-end-climb-to-mount-hatis-576538ff"
  },
  {
   "slug": "hiking-to-mount-gutansar-a0c3754f",
