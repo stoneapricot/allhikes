@@ -50,6 +50,56 @@
   "esora": "https://esora.app/en/events/day-tour-to-the-herouni-telescope-ff22f46e"
  },
  {
+  "slug": "evening-run-cf60c5f6",
+  "name": {
+   "en": "Evening Run",
+   "hy": "Երեկոյան վազք",
+   "ru": "Вечерняя пробежка"
+  },
+  "start": "2026-12-23T18:30:00+04:00",
+  "end": null,
+  "org": "TriClub Yerevan",
+  "ig": "triclubyerevan",
+  "place": "Karen Demirchyan Sports and Concerts Complex",
+  "lat": 40.188302,
+  "lng": 44.483193,
+  "price": 0,
+  "book": "https://www.instagram.com/p/DhNquKgo-xN/",
+  "km": null,
+  "gain": null,
+  "summit": null,
+  "diffText": null,
+  "back": null,
+  "meet": null,
+  "desc": "Community evening runs open to participants of all fitness levels. No prior registration required.",
+  "esora": "https://esora.app/en/events/evening-run-cf60c5f6"
+ },
+ {
+  "slug": "kruzhochki-run-f36a3a14",
+  "name": {
+   "en": "Kruzhochki Run",
+   "hy": "Kruzhochki Run",
+   "ru": "Kruzhochki Run"
+  },
+  "start": "2026-12-24T20:00:00+04:00",
+  "end": null,
+  "org": "Yerevan Run",
+  "ig": "yerevanrun",
+  "place": "Karen Demirchyan Sports and Concerts Complex",
+  "lat": 40.188302,
+  "lng": 44.483193,
+  "price": 0,
+  "book": "https://www.instagram.com/p/DhNqORQElqp/",
+  "km": 5.0,
+  "gain": null,
+  "summit": null,
+  "diffText": null,
+  "back": null,
+  "meet": null,
+  "desc": "Distance: 5–7 km.",
+  "esora": "https://esora.app/en/events/kruzhochki-run-f36a3a14"
+ },
+ {
   "slug": "wild-ice-skating-tour-a7904937",
   "name": {
    "en": "Wild Ice Skating",
@@ -125,6 +175,31 @@
   "esora": "https://esora.app/en/events/angels-canyon-and-campfire-51e563bd"
  },
  {
+  "slug": "hike-to-tklorsar-and-haghartsin-38f6f536",
+  "name": {
+   "en": "Hike to Tklorsar and Haghartsin",
+   "hy": "Արշավ դեպի Տկլորսար և Հաղարծին",
+   "ru": "Поход на Тклорсар и Агарцин"
+  },
+  "start": "2026-12-26T07:30:00+04:00",
+  "end": null,
+  "org": "Trichq Hiking Club",
+  "ig": "trichq_hiking_club_",
+  "place": "Haghartsin Monastery",
+  "lat": 40.8020038,
+  "lng": 44.8905975,
+  "price": 10000,
+  "book": "https://www.instagram.com/p/DhNlK35CEMR/",
+  "km": 12.0,
+  "gain": 700.0,
+  "summit": null,
+  "diffText": null,
+  "back": null,
+  "meet": null,
+  "desc": "The last hike of the year: an ascent to Mount Tklorsar and Haghartsin, followed by an evening at the \"We Are Our Mountains\" campsite with guitar music and baked potatoes.",
+  "esora": "https://esora.app/en/events/hike-to-tklorsar-and-haghartsin-38f6f536"
+ },
+ {
   "slug": "ski-tour-to-myler-5de2df16",
   "name": {
    "en": "Ski Tour to Myler Mountain Resort",
@@ -152,7 +227,7 @@
  {
   "slug": "ascent-to-mount-artanish-9bba1253",
   "name": {
-   "en": "Ascent to Mount Artanish",
+   "en": "Ascent of Mount Artanish",
    "hy": "Վերելք Արտանիշ լեռ",
    "ru": "Восхождение на гору Артаниш"
   },
@@ -170,8 +245,8 @@
   "summit": 2461.0,
   "diffText": null,
   "back": null,
-  "meet": "near SAS supermarket by Yeritasardakan",
-  "desc": "Year-end hike to Mount Artanish (2461 m) overlooking Lake Sevan, followed by an evening gathering at Armenian Camp with hot tea, mulled wine, and baked potatoes (plich).",
+  "meet": "near the SAS supermarket at Yeritasardakan metro station at 08:30.",
+  "desc": "A winter hike to Mount Artanish (2461 m) overlooking Lake Sevan, followed by an evening gathering at the Armenian Camp with hot tea, mulled wine, and baked potatoes (plich).",
   "esora": "https://esora.app/en/events/ascent-to-mount-artanish-9bba1253"
  },
  {
@@ -198,6 +273,31 @@
   "meet": null,
   "desc": "Wild ice skating tours in scenic spots across Armenia.",
   "esora": "https://esora.app/en/events/wild-ice-skating-726e92e3"
+ },
+ {
+  "slug": "winter-adventures-at-north-adventures-armenia-cbacc640",
+  "name": {
+   "en": "Winter Adventures at North Adventures Armenia",
+   "hy": "Ձմեռային արկածներ North Adventures Armenia-ում",
+   "ru": "Зимние приключения в North Adventures Armenia"
+  },
+  "start": "2026-12-26T10:00:00+04:00",
+  "end": "2026-12-27",
+  "org": "4 Peaks Alpine Club",
+  "ig": "4_peaks_alpine_club",
+  "place": null,
+  "lat": null,
+  "lng": null,
+  "price": 27000,
+  "book": "https://www.instagram.com/p/DhNVevsyKXZ/",
+  "km": null,
+  "gain": null,
+  "summit": null,
+  "diffText": null,
+  "back": "13:00",
+  "meet": "Below the Matenadaran on Mashtots Avenue.",
+  "desc": "A two-day winter trip with an overnight stay at the North Adventures Armenia center in Karmravan, Shirak, followed by a visit to Yererouk Basilica.",
+  "esora": "https://esora.app/en/events/winter-adventures-at-north-adventures-armenia-cbacc640"
  },
  {
   "slug": "hike-to-meghradzor-waterfall-d5206923",
@@ -250,6 +350,56 @@
   "esora": "https://esora.app/en/events/ascent-to-mount-artanish-4ca02b53"
  },
  {
+  "slug": "long-run-bf49bb3f",
+  "name": {
+   "en": "Long Run",
+   "hy": "Երկար վազք",
+   "ru": "Длительная пробежка"
+  },
+  "start": "2026-12-27T08:00:00+04:00",
+  "end": null,
+  "org": "TriClub Yerevan",
+  "ig": "triclubyerevan",
+  "place": "Florence Restaurant",
+  "lat": 40.194427399999995,
+  "lng": 44.481723699999996,
+  "price": 0,
+  "book": "https://www.instagram.com/p/DhNquKgo-xN/",
+  "km": null,
+  "gain": null,
+  "summit": null,
+  "diffText": null,
+  "back": null,
+  "meet": null,
+  "desc": "Sunday long run for all fitness levels.",
+  "esora": "https://esora.app/en/events/long-run-bf49bb3f"
+ },
+ {
+  "slug": "ascent-to-potskhasar-59dfa8d9",
+  "name": {
+   "en": "Ascent to Potskhasar",
+   "hy": "Վերելք Փոցխասար",
+   "ru": "Восхождение на Поцхасар"
+  },
+  "start": "2026-12-27T08:00:00+04:00",
+  "end": null,
+  "org": "Chanaparhord Hiking",
+  "ig": "chanaparhord_hiking",
+  "place": "Yerevan",
+  "lat": null,
+  "lng": null,
+  "price": 9500,
+  "book": "https://www.instagram.com/p/DhPeN66iO8E/",
+  "km": 11.0,
+  "gain": 500.0,
+  "summit": 1873.0,
+  "diffText": null,
+  "back": null,
+  "meet": null,
+  "desc": "A hike along the Vahagni mountain range, concluding with a charity initiative for children in Kurtan village.",
+  "esora": "https://esora.app/en/events/ascent-to-potskhasar-59dfa8d9"
+ },
+ {
   "slug": "year-end-climb-to-mount-hatis-576538ff",
   "name": {
    "en": "Year-End Climb to Mount Hatis",
@@ -273,6 +423,31 @@
   "meet": null,
   "desc": "A final festive climb of the year to Mount Hatis to send off the old year together.",
   "esora": "https://esora.app/en/events/year-end-climb-to-mount-hatis-576538ff"
+ },
+ {
+  "slug": "angels-canyon-trail-run-00b2f03d",
+  "name": {
+   "en": "Angels' Canyon Trail Run",
+   "hy": "Angels' Canyon թրեյլային վազք",
+   "ru": "Трейловый забег в Angels' Canyon"
+  },
+  "start": "2026-12-27T09:00:00+04:00",
+  "end": null,
+  "org": "Yerevan Run",
+  "ig": "yerevanrun",
+  "place": "Yerevan",
+  "lat": null,
+  "lng": null,
+  "price": 0,
+  "book": "https://www.instagram.com/p/DhNqORQElqp/",
+  "km": 13.0,
+  "gain": null,
+  "summit": null,
+  "diffText": null,
+  "back": null,
+  "meet": "Sakharov Square.",
+  "desc": "Meeting point: Sakharov Square.",
+  "esora": "https://esora.app/en/events/angels-canyon-trail-run-00b2f03d"
  },
  {
   "slug": "sunset-from-mount-yerakh-f8e82f07",
