@@ -1,30 +1,5 @@
 [
  {
-  "slug": "mets-parakhadem-563be866",
-  "name": {
-   "en": "Mets Parakhadem",
-   "hy": "Մեծ Փարախադեմ",
-   "ru": "Мец Парахадем"
-  },
-  "start": "2026-12-22",
-  "end": null,
-  "org": "110 Places Hiking Club",
-  "ig": "110_places",
-  "place": "Mount Mets Parakhadem",
-  "lat": 39.824806699999996,
-  "lng": 44.8620721,
-  "price": 11000,
-  "book": "https://www.instagram.com/p/DWjiD47CDtf/",
-  "km": 14.0,
-  "gain": 900.0,
-  "summit": null,
-  "diffText": "moderate to challenging",
-  "back": null,
-  "meet": null,
-  "desc": "A demanding mountain hike with a long ascent and expansive views, including Mount Ararat.",
-  "esora": "https://esora.app/en/events/mets-parakhadem-563be866"
- },
- {
   "slug": "day-tour-to-the-herouni-telescope-ff22f46e",
   "name": {
    "en": "Daytime Herouni Tour",
@@ -325,6 +300,31 @@
   "esora": "https://esora.app/en/events/hike-to-meghradzor-waterfall-d5206923"
  },
  {
+  "slug": "ascent-to-mount-makaqakar-and-mer-lernery-camp-c0273b15",
+  "name": {
+   "en": "Ascent to Mount Makaqakar and Mer Lernery Camp",
+   "hy": "Վերելք Մակաղաքար և «Մեր Լեռները» ճամբար",
+   "ru": "Восхождение на Макакакар и лагерь «Мер Лернеры»"
+  },
+  "start": "2026-12-27T07:30:00+04:00",
+  "end": null,
+  "org": "North Peak Mountain Club",
+  "ig": "northpeakmc",
+  "place": "Yerevan",
+  "lat": null,
+  "lng": null,
+  "price": null,
+  "book": "https://www.facebook.com/events/1110348938688994/",
+  "km": 10.0,
+  "gain": 900.0,
+  "summit": 2170.0,
+  "diffText": null,
+  "back": null,
+  "meet": "near SAS on 35 Isahakyan St at 07:30 (arrive 10 minutes early).",
+  "desc": "A winter hike to Mount Makaqakar (2170 m), located on the border of Tavush and Gegharkunik provinces. The ascent begins in Dprabak village. The route spans about 10 km with a relative elevation gain of roughly 900 m. The ascent is relatively easy and suitable as a first winter climb for beginners, p",
+  "esora": "https://esora.app/en/events/ascent-to-mount-makaqakar-and-mer-lernery-camp-c0273b15"
+ },
+ {
   "slug": "ascent-to-mount-artanish-4ca02b53",
   "name": {
    "en": "Ascent of Mount Artanish",
@@ -423,6 +423,31 @@
   "meet": null,
   "desc": "A final festive climb of the year to Mount Hatis to send off the old year together.",
   "esora": "https://esora.app/en/events/year-end-climb-to-mount-hatis-576538ff"
+ },
+ {
+  "slug": "hike-mt-tasanord-0f89dbbc",
+  "name": {
+   "en": "Hike to Mount Tasanord and Spitak Khach",
+   "hy": "Արշավ Տասանորդ լեռ և Սպիտակ խաչ",
+   "ru": "Поход на гору Тасанорд и Спитак Хач"
+  },
+  "start": "2026-12-27T09:00:00+04:00",
+  "end": null,
+  "org": "ARI Hiking Club",
+  "ig": "ari_hiking_club",
+  "place": "Yerevan",
+  "lat": null,
+  "lng": null,
+  "price": 10500,
+  "book": "https://www.instagram.com/p/DhP6SNxCiZq/",
+  "km": 12.0,
+  "gain": 780.0,
+  "summit": 2535.0,
+  "diffText": null,
+  "back": "18:00",
+  "meet": "Sakharov Square (Nalbandyan–Pushkin corner; arrive 10 minutes early)",
+  "desc": "Climb Mount Tasanord (2,535 m), the highest peak of the Tasanord mountain range and one of the southwestern branches of the Geghama mountain range.",
+  "esora": "https://esora.app/en/events/hike-mt-tasanord-0f89dbbc"
  },
  {
   "slug": "angels-canyon-trail-run-00b2f03d",
@@ -1007,7 +1032,7 @@
    "ru": "Килиманджаро 5895 м: Machame Route"
   },
   "start": "2027-02-06T09:00:00+04:00",
-  "end": "2027-02-13",
+  "end": "2027-02-17",
   "org": "North Peak Mountain Club",
   "ig": "northpeakmc",
   "place": "Mount Kilimanjaro",
