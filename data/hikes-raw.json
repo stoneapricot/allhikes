@@ -1,43 +1,18 @@
 [
  {
-  "slug": "day-tour-to-the-herouni-telescope-ff22f46e",
-  "name": {
-   "en": "Daytime Herouni Tour",
-   "hy": "Ցերեկային Հերունի",
-   "ru": "Дневной Геруни"
-  },
-  "start": "2026-12-23",
-  "end": null,
-  "org": "Imagine Tour",
-  "ig": "tour_imagine",
-  "place": "Radio Optical Observatory ROT-54",
-  "lat": 40.3508569,
-  "lng": 44.241792,
-  "price": null,
-  "book": "https://www.instagram.com/p/DgPlc7Sot7I/",
-  "km": null,
-  "gain": null,
-  "summit": null,
-  "diffText": null,
-  "back": null,
-  "meet": null,
-  "desc": "The world's first giant radio-optical telescope, the atmosphere of a research institute among mountain landscapes, and a picnic in great company.",
-  "esora": "https://esora.app/en/events/day-tour-to-the-herouni-telescope-ff22f46e"
- },
- {
   "slug": "evening-run-cf60c5f6",
   "name": {
    "en": "Evening Run",
    "hy": "Երեկոյան վազք",
    "ru": "Вечерняя пробежка"
   },
-  "start": "2026-12-23T18:30:00+04:00",
+  "start": "2026-12-24T19:00:00+04:00",
   "end": null,
   "org": "TriClub Yerevan",
   "ig": "triclubyerevan",
-  "place": "Karen Demirchyan Sports and Concerts Complex",
-  "lat": 40.188302,
-  "lng": 44.483193,
+  "place": "Vardavar Lake",
+  "lat": 40.1536352,
+  "lng": 44.5274223,
   "price": 0,
   "book": "https://www.instagram.com/p/DhNquKgo-xN/",
   "km": null,
@@ -148,6 +123,31 @@
   "meet": null,
   "desc": "A short and easy winter hike through the canyon with a campfire.",
   "esora": "https://esora.app/en/events/angels-canyon-and-campfire-51e563bd"
+ },
+ {
+  "slug": "hiking-mount-artanish-and-shshasar-5440cdea",
+  "name": {
+   "en": "Hiking Mount Artanish and Shshasar",
+   "hy": "Արշավ Արտանիշ և Շշասար լեռներ",
+   "ru": "Поход на горы Артаниш и Шшасар"
+  },
+  "start": "2026-12-26T07:30:00+04:00",
+  "end": null,
+  "org": "Lavash Tour",
+  "ig": "lavashtour",
+  "place": "Aram Manukyan Bust",
+  "lat": 40.1784375,
+  "lng": 44.5154844,
+  "price": 9000,
+  "book": "https://www.instagram.com/p/DhSonyPjBle/",
+  "km": 9.0,
+  "gain": 2461.0,
+  "summit": 2461.0,
+  "diffText": "easy (suitable for beginners)",
+  "back": null,
+  "meet": "near the Aram Manukyan statue by Republic Square metro station. Please arrive 10 minutes early.",
+  "desc": "A hike to Mount Artanish (2,461 m) and Shshasar (2,304 m), offering views of Lake Sevan, the junction of Major and Minor Sevan, and the Gegham mountains. The route is suitable for beginners.",
+  "esora": "https://esora.app/en/events/hiking-mount-artanish-and-shshasar-5440cdea"
  },
  {
   "slug": "hike-to-tklorsar-and-haghartsin-38f6f536",
@@ -323,6 +323,31 @@
   "meet": "near SAS on 35 Isahakyan St at 07:30 (arrive 10 minutes early).",
   "desc": "A winter hike to Mount Makaqakar (2170 m), located on the border of Tavush and Gegharkunik provinces. The ascent begins in Dprabak village. The route spans about 10 km with a relative elevation gain of roughly 900 m. The ascent is relatively easy and suitable as a first winter climb for beginners, p",
   "esora": "https://esora.app/en/events/ascent-to-mount-makaqakar-and-mer-lernery-camp-c0273b15"
+ },
+ {
+  "slug": "year-end-hike-khachardzan-to-lake-gosh-fcaafd48",
+  "name": {
+   "en": "Year-End Hike: Khachardzan to Lake Gosh",
+   "hy": "Տարվա ամփոփիչ արշավ. Խաչարձանից Գոշի լիճ",
+   "ru": "Итоговый поход года: из Хачардзана к озеру Гош"
+  },
+  "start": "2026-12-27T07:30:00+04:00",
+  "end": null,
+  "org": "Lavash Tour",
+  "ig": "lavashtour",
+  "place": "Aram Manukyan Bust",
+  "lat": 40.1784375,
+  "lng": 44.5154844,
+  "price": 10000,
+  "book": "https://www.instagram.com/p/DhSmIW2jKW5/",
+  "km": 16.0,
+  "gain": 600.0,
+  "summit": null,
+  "diffText": null,
+  "back": null,
+  "meet": null,
+  "desc": "A winter hike in Tavush Province starting from Khachardzan village through forest trails to Lake Gosh and Goshavank, visiting Jermakavank along the way. The day concludes at the Mer Lerner camp with roasted potatoes, wine, coffee, tea, and games.",
+  "esora": "https://esora.app/en/events/year-end-hike-khachardzan-to-lake-gosh-fcaafd48"
  },
  {
   "slug": "ascent-to-mount-artanish-4ca02b53",
