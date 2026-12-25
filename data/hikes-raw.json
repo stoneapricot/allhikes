@@ -1,55 +1,5 @@
 [
  {
-  "slug": "evening-run-cf60c5f6",
-  "name": {
-   "en": "Evening Run",
-   "hy": "Երեկոյան վազք",
-   "ru": "Вечерняя пробежка"
-  },
-  "start": "2026-12-24T19:00:00+04:00",
-  "end": null,
-  "org": "TriClub Yerevan",
-  "ig": "triclubyerevan",
-  "place": "Vardavar Lake",
-  "lat": 40.1536352,
-  "lng": 44.5274223,
-  "price": 0,
-  "book": "https://www.instagram.com/p/DhNquKgo-xN/",
-  "km": null,
-  "gain": null,
-  "summit": null,
-  "diffText": null,
-  "back": null,
-  "meet": null,
-  "desc": "Community evening runs open to participants of all fitness levels. No prior registration required.",
-  "esora": "https://esora.app/en/events/evening-run-cf60c5f6"
- },
- {
-  "slug": "kruzhochki-run-f36a3a14",
-  "name": {
-   "en": "Kruzhochki Run",
-   "hy": "Kruzhochki Run",
-   "ru": "Kruzhochki Run"
-  },
-  "start": "2026-12-24T20:00:00+04:00",
-  "end": null,
-  "org": "Yerevan Run",
-  "ig": "yerevanrun",
-  "place": "Karen Demirchyan Sports and Concerts Complex",
-  "lat": 40.188302,
-  "lng": 44.483193,
-  "price": 0,
-  "book": "https://www.instagram.com/p/DhNqORQElqp/",
-  "km": 5.0,
-  "gain": null,
-  "summit": null,
-  "diffText": null,
-  "back": null,
-  "meet": null,
-  "desc": "Distance: 5–7 km.",
-  "esora": "https://esora.app/en/events/kruzhochki-run-f36a3a14"
- },
- {
   "slug": "wild-ice-skating-tour-a7904937",
   "name": {
    "en": "Wild Ice Skating",
@@ -550,6 +500,56 @@
   "esora": "https://esora.app/en/events/hiking-to-mount-gutansar-a0c3754f"
  },
  {
+  "slug": "mountain-friendship-trail-and-achk-mirror-cube-398be623",
+  "name": {
+   "en": "Mountain Friendship Trail & ACHK Mirror Cube",
+   "hy": "«Լեռնային բարեկամություն» արահետն ու «ԱՉՔ» խորանարդը",
+   "ru": "Маршрут «Горная дружба» и зеркальный куб «АЧК»"
+  },
+  "start": "2026-12-29T09:00:00+04:00",
+  "end": null,
+  "org": "ARI Hiking Club",
+  "ig": "ari_hiking_club",
+  "place": "Yerevan",
+  "lat": null,
+  "lng": null,
+  "price": 8000,
+  "book": "https://www.instagram.com/p/Dgr5P4LCrli/",
+  "km": 4.0,
+  "gain": null,
+  "summit": null,
+  "diffText": null,
+  "back": "16:30",
+  "meet": "Sakharov Square",
+  "desc": "A festive kids' hike in Dilijan along the Mountain Friendship Trail to the “ACHK” mirror cube.",
+  "esora": "https://esora.app/en/events/mountain-friendship-trail-and-achk-mirror-cube-398be623"
+ },
+ {
+  "slug": "kids-hike-mountain-friendship-trail-5c4511ac",
+  "name": {
+   "en": "Mountain Friendship Trail and ACHK Mirror Cube",
+   "hy": "«Լեռնային բարեկամություն» արահետ և «ԱՉՔ» խորանարդ",
+   "ru": "Маршрут «Горная дружба» и зеркальный куб «АЧК»"
+  },
+  "start": "2026-12-29T09:00:00+04:00",
+  "end": null,
+  "org": "ARI khokha hiking club",
+  "ig": "ari.khokha",
+  "place": "Yerevan",
+  "lat": null,
+  "lng": null,
+  "price": 8000,
+  "book": "https://www.instagram.com/p/Dgr5gn9qkme/",
+  "km": 4.0,
+  "gain": null,
+  "summit": null,
+  "diffText": null,
+  "back": "16:30",
+  "meet": null,
+  "desc": "A festive kids' hike exploring the Mountain Friendship Trail and the \"ACHK\" mirror cube in Dilijan.",
+  "esora": "https://esora.app/en/events/kids-hike-mountain-friendship-trail-5c4511ac"
+ },
+ {
   "slug": "gutanasar-snowshoeing-and-hot-springs-ec5f7931",
   "name": {
    "en": "Gutanasar: Snowshoeing and Hot Springs",
@@ -598,6 +598,56 @@
   "meet": null,
   "desc": "An expedition to Ojos del Salado (6,893 m), the world's highest volcano, located in the Andes on the border of Chile and Argentina.",
   "esora": "https://esora.app/en/events/voskhozhdenie-na-okhos-del-salado-d147d0d1"
+ },
+ {
+  "slug": "hiking-to-sur-sar-and-the-abandoned-plane-f050ce7d",
+  "name": {
+   "en": "Hiking to Sur Sar and the Abandoned Plane",
+   "hy": "Արշավ դեպի Սուր Սար և լքված ինքնաթիռ",
+   "ru": "Поход на Сур Сар и к заброшенному самолету"
+  },
+  "start": "2027-01-03T08:00:00+04:00",
+  "end": null,
+  "org": "ArmWay Hiking Club",
+  "ig": "armway_hiking_club",
+  "place": "Republic Square",
+  "lat": 40.1776945,
+  "lng": 44.5126511,
+  "price": 8500,
+  "book": "https://www.instagram.com/p/DhV4bO0PXeT/",
+  "km": 10.0,
+  "gain": 400.0,
+  "summit": null,
+  "diffText": null,
+  "back": null,
+  "meet": "Republic Square, in front of the former Ministry of Foreign Affairs building.",
+  "desc": "A winter hike in Kotayk Province: ascending Mount Sur Sar, descending to Lake Hrazdan, and walking to the abandoned airplane to hear its history.",
+  "esora": "https://esora.app/en/events/hiking-to-sur-sar-and-the-abandoned-plane-f050ce7d"
+ },
+ {
+  "slug": "hiking-to-mount-artanish-f69674b7",
+  "name": {
+   "en": "Hiking to Mount Artanish",
+   "hy": "Վերելք Արտանիշ լեռ",
+   "ru": "Восхождение на гору Артаниш"
+  },
+  "start": "2027-01-03T08:00:00+04:00",
+  "end": null,
+  "org": "ArmLand Adventure & Travel",
+  "ig": "armland_adventure",
+  "place": "Yerevan",
+  "lat": null,
+  "lng": null,
+  "price": 9500,
+  "book": "https://www.facebook.com/events/2921041314949453/",
+  "km": 12.0,
+  "gain": 560.0,
+  "summit": 2461.0,
+  "diffText": "easy",
+  "back": null,
+  "meet": "Republic Square, at the beginning of Vazgen Sargsyan Street near Marriott Hotel.",
+  "desc": "A hike to Mount Artanish (2461 m) on the northeastern shore of Lake Sevan. The summit is the only point offering an all-round, close-up panoramic view of Lake Sevan.",
+  "esora": "https://esora.app/en/events/hiking-to-mount-artanish-f69674b7"
  },
  {
   "slug": "ascent-to-mt-artanish-ff214cf8",
@@ -752,7 +802,7 @@
  {
   "slug": "arteni-mountain-ascent-and-dashtadem-fortress-4a2b6857",
   "name": {
-   "en": "Mount Arteni Ascent and Dashtadem Fortress",
+   "en": "Ascent of Mount Arteni and Dashtadem Fortress",
    "hy": "Արտենի լեռան վերելք և Դաշտադեմի ամրոց",
    "ru": "Восхождение на гору Артени и крепость Даштадем"
   },
@@ -760,18 +810,18 @@
   "end": null,
   "org": "Hamshen Tour",
   "ig": "hamshen_tour",
-  "place": "Yerevan",
-  "lat": null,
-  "lng": null,
+  "place": "Mount Arteni",
+  "lat": 40.376,
+  "lng": 43.7855,
   "price": 8000,
-  "book": "https://hamshen.am/hy/tours/arteni-mounaint-ascend?utm_source=esora.app&utm_medium=referral&utm_campaign=Mount+Arteni+Ascent+and+Dashtadem+Fortress",
+  "book": "https://hamshen.am/hy/tours/arteni-mounaint-ascend?utm_source=esora.app&utm_medium=referral&utm_campaign=Ascent+of+Mount+Arteni+and+Dashtadem+Fortress",
   "km": null,
   "gain": null,
   "summit": null,
   "diffText": null,
   "back": null,
   "meet": null,
-  "desc": "Registration and inquiries: 093 55 14 85, 091 55 14 85, or 041 55 14 85.",
+  "desc": "Ascent of Mount Arteni and a visit to Dashtadem Fortress.",
   "esora": "https://esora.app/en/events/arteni-mountain-ascent-and-dashtadem-fortress-4a2b6857"
  },
  {
@@ -798,6 +848,31 @@
   "meet": "park near Yeritasardakan metro station, by the Hands statue.",
   "desc": "A winter hike to Mount Qarkatar (2961 m), one of the highest and most scenic peaks of Vayots Dzor. The route begins near the village of Yelpin and ends in Hors, passing through snow-covered slopes, crest sections, reddish rocks, and stone towers. The summit offers views of Tsulasar, Mknasar, the Vay",
   "esora": "https://esora.app/en/events/verelk-karkatar-ler-b2009ee7"
+ },
+ {
+  "slug": "hike-to-frozen-trchkan-waterfall-2bf8a921",
+  "name": {
+   "en": "Hike to Frozen Trchkan Waterfall",
+   "hy": "Արշավ դեպի սառցե Թռչկան",
+   "ru": "Поход к замерзшему водопаду Трчкан"
+  },
+  "start": "2027-01-10T08:00:00+04:00",
+  "end": null,
+  "org": "ArmWay Hiking Club",
+  "ig": "armway_hiking_club",
+  "place": "Republic Square",
+  "lat": 40.1776945,
+  "lng": 44.5126511,
+  "price": 9500,
+  "book": "https://www.instagram.com/p/DhUxqtfihcG/",
+  "km": 20.0,
+  "gain": 200.0,
+  "summit": null,
+  "diffText": null,
+  "back": null,
+  "meet": "Republic Square, in front of the former Ministry of Foreign Affairs building.",
+  "desc": "A winter hike to Trchkan Waterfall, located on the border of Shirak and Lori provinces on the Chichkhan River, a left tributary of the Pambak River.",
+  "esora": "https://esora.app/en/events/hike-to-frozen-trchkan-waterfall-2bf8a921"
  },
  {
   "slug": "chimborazo-volcano-expedition-33ca3b17",
