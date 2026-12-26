@@ -75,56 +75,6 @@
   "esora": "https://esora.app/en/events/angels-canyon-and-campfire-51e563bd"
  },
  {
-  "slug": "hiking-mount-artanish-and-shshasar-5440cdea",
-  "name": {
-   "en": "Hiking Mount Artanish and Shshasar",
-   "hy": "Արշավ Արտանիշ և Շշասար լեռներ",
-   "ru": "Поход на горы Артаниш и Шшасар"
-  },
-  "start": "2026-12-26T07:30:00+04:00",
-  "end": null,
-  "org": "Lavash Tour",
-  "ig": "lavashtour",
-  "place": "Aram Manukyan Bust",
-  "lat": 40.1784375,
-  "lng": 44.5154844,
-  "price": 9000,
-  "book": "https://www.instagram.com/p/DhSonyPjBle/",
-  "km": 9.0,
-  "gain": 2461.0,
-  "summit": 2461.0,
-  "diffText": "easy (suitable for beginners)",
-  "back": null,
-  "meet": "near the Aram Manukyan statue by Republic Square metro station. Please arrive 10 minutes early.",
-  "desc": "A hike to Mount Artanish (2,461 m) and Shshasar (2,304 m), offering views of Lake Sevan, the junction of Major and Minor Sevan, and the Gegham mountains. The route is suitable for beginners.",
-  "esora": "https://esora.app/en/events/hiking-mount-artanish-and-shshasar-5440cdea"
- },
- {
-  "slug": "hike-to-tklorsar-and-haghartsin-38f6f536",
-  "name": {
-   "en": "Hike to Tklorsar and Haghartsin",
-   "hy": "Արշավ դեպի Տկլորսար և Հաղարծին",
-   "ru": "Поход на Тклорсар и Агарцин"
-  },
-  "start": "2026-12-26T07:30:00+04:00",
-  "end": null,
-  "org": "Trichq Hiking Club",
-  "ig": "trichq_hiking_club_",
-  "place": "Haghartsin Monastery",
-  "lat": 40.8020038,
-  "lng": 44.8905975,
-  "price": 10000,
-  "book": "https://www.instagram.com/p/DhNlK35CEMR/",
-  "km": 12.0,
-  "gain": 700.0,
-  "summit": null,
-  "diffText": null,
-  "back": null,
-  "meet": null,
-  "desc": "The last hike of the year: an ascent to Mount Tklorsar and Haghartsin, followed by an evening at the \"We Are Our Mountains\" campsite with guitar music and baked potatoes.",
-  "esora": "https://esora.app/en/events/hike-to-tklorsar-and-haghartsin-38f6f536"
- },
- {
   "slug": "ski-tour-to-myler-5de2df16",
   "name": {
    "en": "Ski Tour to Myler Mountain Resort",
@@ -150,31 +100,6 @@
   "esora": "https://esora.app/en/events/ski-tour-to-myler-5de2df16"
  },
  {
-  "slug": "ascent-to-mount-artanish-9bba1253",
-  "name": {
-   "en": "Ascent of Mount Artanish",
-   "hy": "Վերելք Արտանիշ լեռ",
-   "ru": "Восхождение на гору Артаниш"
-  },
-  "start": "2026-12-26T09:00:00+04:00",
-  "end": null,
-  "org": "Aktiv Up",
-  "ig": "aktivup_hiking_club",
-  "place": "Yerevan",
-  "lat": null,
-  "lng": null,
-  "price": 10000,
-  "book": "https://www.instagram.com/p/DhFFm5TJZ1p/",
-  "km": 8.0,
-  "gain": 600.0,
-  "summit": 2461.0,
-  "diffText": null,
-  "back": null,
-  "meet": "near the SAS supermarket at Yeritasardakan metro station at 08:30.",
-  "desc": "A winter hike to Mount Artanish (2461 m) overlooking Lake Sevan, followed by an evening gathering at the Armenian Camp with hot tea, mulled wine, and baked potatoes (plich).",
-  "esora": "https://esora.app/en/events/ascent-to-mount-artanish-9bba1253"
- },
- {
   "slug": "wild-ice-skating-726e92e3",
   "name": {
    "en": "Wild Ice Skating",
@@ -198,31 +123,6 @@
   "meet": null,
   "desc": "Wild ice skating tours in scenic spots across Armenia.",
   "esora": "https://esora.app/en/events/wild-ice-skating-726e92e3"
- },
- {
-  "slug": "winter-adventures-at-north-adventures-armenia-cbacc640",
-  "name": {
-   "en": "Winter Adventures at North Adventures Armenia",
-   "hy": "Ձմեռային արկածներ North Adventures Armenia-ում",
-   "ru": "Зимние приключения в North Adventures Armenia"
-  },
-  "start": "2026-12-26T10:00:00+04:00",
-  "end": "2026-12-27",
-  "org": "4 Peaks Alpine Club",
-  "ig": "4_peaks_alpine_club",
-  "place": null,
-  "lat": null,
-  "lng": null,
-  "price": 27000,
-  "book": "https://www.instagram.com/p/DhNVevsyKXZ/",
-  "km": null,
-  "gain": null,
-  "summit": null,
-  "diffText": null,
-  "back": "13:00",
-  "meet": "Below the Matenadaran on Mashtots Avenue.",
-  "desc": "A two-day winter trip with an overnight stay at the North Adventures Armenia center in Karmravan, Shirak, followed by a visit to Yererouk Basilica.",
-  "esora": "https://esora.app/en/events/winter-adventures-at-north-adventures-armenia-cbacc640"
  },
  {
   "slug": "hike-to-meghradzor-waterfall-d5206923",
@@ -875,6 +775,31 @@
   "esora": "https://esora.app/en/events/hike-to-frozen-trchkan-waterfall-2bf8a921"
  },
  {
+  "slug": "frozen-trchkan-waterfall-hike-e73cf01a",
+  "name": {
+   "en": "Frozen Trchkan Waterfall Hike",
+   "hy": "Սառցե Թռչկան արշավ",
+   "ru": "Поход к замерзшему водопаду Трчкан"
+  },
+  "start": "2027-01-10T08:00:00+04:00",
+  "end": null,
+  "org": "Armenian Geographic",
+  "ig": "armenian_geographic",
+  "place": "Martiros Saryan Park",
+  "lat": 40.1873122,
+  "lng": 44.514339899999996,
+  "price": 10000,
+  "book": "https://www.facebook.com/events/2341548789754245/",
+  "km": 11.0,
+  "gain": null,
+  "summit": null,
+  "diffText": null,
+  "back": null,
+  "meet": null,
+  "desc": "A winter hike through the Chichkhan gorge to see the frozen Trchkan waterfall, starting from the Shirak region.",
+  "esora": "https://esora.app/en/events/frozen-trchkan-waterfall-hike-e73cf01a"
+ },
+ {
   "slug": "chimborazo-volcano-expedition-33ca3b17",
   "name": {
    "en": "Ecuador and Chimborazo Expedition",
@@ -950,6 +875,31 @@
   "esora": "https://esora.app/en/events/azhdahak-3597-m-hike-c23f074b"
  },
  {
+  "slug": "winter-ascent-of-mount-tsitsik-and-two-adjacent-peaks-e90730ea",
+  "name": {
+   "en": "Winter Ascent of Mount Tsitsik and Two Adjacent Peaks",
+   "hy": "Ձմեռային վերելք դեպի Ծիծիկ լեռ և հարակից երկու գագաթները",
+   "ru": "Зимнее восхождение на гору Цицик и две соседние вершины"
+  },
+  "start": "2027-01-17T08:00:00+04:00",
+  "end": null,
+  "org": "ArmWay Hiking Club",
+  "ig": "armway_hiking_club",
+  "place": "Republic Square",
+  "lat": 40.1776945,
+  "lng": 44.5126511,
+  "price": 11000,
+  "book": "https://www.instagram.com/p/DhXkOT6qJvH/",
+  "km": 40.0,
+  "gain": 500.0,
+  "summit": null,
+  "diffText": null,
+  "back": null,
+  "meet": "Republic Square, in front of the former Ministry of Foreign Affairs building.",
+  "desc": "A winter hike in the Shirak Province to Mount Tsitsik, located about 40 km from Gyumri, and two adjacent peaks.",
+  "esora": "https://esora.app/en/events/winter-ascent-of-mount-tsitsik-and-two-adjacent-peaks-e90730ea"
+ },
+ {
   "slug": "winter-ascent-of-mount-ararat-e7bb10db",
   "name": {
    "en": "Winter Ascent of Mount Ararat",
@@ -973,6 +923,31 @@
   "meet": null,
   "desc": "A winter mountaineering expedition along the classic southern route of Mount Ararat (5137 m), led by Samvel Manukyan. The ascent is autonomous: participants set up tent camps, prepare food, and carry their own gear, food, and fuel.",
   "esora": "https://esora.app/en/events/winter-ascent-of-mount-ararat-e7bb10db"
+ },
+ {
+  "slug": "lermontovo-to-fioletovo-3-peaks-80f5fd21",
+  "name": {
+   "en": "Lermontovo to Fioletovo + 3 Peaks",
+   "hy": "Լերմոնտովոյից Ֆիոլետովո + 3 գագաթ",
+   "ru": "Из Лермонтово в Фиолетово + 3 вершины"
+  },
+  "start": "2027-01-23T07:30:00+04:00",
+  "end": null,
+  "org": "ArmWay Hiking Club",
+  "ig": "armway_hiking_club",
+  "place": "Republic Square",
+  "lat": 40.1776945,
+  "lng": 44.5126511,
+  "price": 12000,
+  "book": "https://www.instagram.com/p/DhYYCzTvxaF/",
+  "km": 11.0,
+  "gain": 550.0,
+  "summit": null,
+  "diffText": null,
+  "back": null,
+  "meet": "Republic Square, opposite the former Ministry of Foreign Affairs building.",
+  "desc": "A hike starting in the village of Lermontovo, following mountain paths to Fioletovo, and ending with hospitality at a Molokan house to learn about their history, lifestyle, and traditions.",
+  "esora": "https://esora.app/en/events/lermontovo-to-fioletovo-3-peaks-80f5fd21"
  },
  {
   "slug": "verelk-mets-yev-pokr-artavaz-4856440f",
