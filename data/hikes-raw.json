@@ -1,55 +1,5 @@
 [
  {
-  "slug": "wild-ice-skating-tour-a7904937",
-  "name": {
-   "en": "Wild Ice Skating",
-   "hy": "Չմուշկներով տուր",
-   "ru": "Катание на коньках по дикому льду"
-  },
-  "start": "2026-12-27",
-  "end": null,
-  "org": "Scream of Soul",
-  "ig": "scream_of_soul_team",
-  "place": "Lake Sevan",
-  "lat": 40.3449984,
-  "lng": 45.3351942,
-  "price": null,
-  "book": "https://www.facebook.com/events/652666970427124/",
-  "km": null,
-  "gain": null,
-  "summit": null,
-  "diffText": null,
-  "back": "16:00",
-  "meet": null,
-  "desc": "Skating on the natural ice of Armenia's frozen mountain lakes and reservoirs, surrounded by winter landscapes and ice mosaics.",
-  "esora": "https://esora.app/en/events/wild-ice-skating-tour-a7904937"
- },
- {
-  "slug": "hike-to-meghradzor-waterfall-d5206923",
-  "name": {
-   "en": "Hiking to Meghradzor Waterfall",
-   "hy": "Արշավ դեպի Մեղրաձորի ջրվեժ",
-   "ru": "Хайкинг к водопаду Меградзор"
-  },
-  "start": "2026-12-27",
-  "end": null,
-  "org": "Imagine Tour",
-  "ig": "tour_imagine",
-  "place": "Meghradzor Waterfalls",
-  "lat": 40.636312499999995,
-  "lng": 44.649562499999995,
-  "price": null,
-  "book": "https://www.instagram.com/p/DbA4soTMMF-/",
-  "km": null,
-  "gain": null,
-  "summit": null,
-  "diffText": null,
-  "back": null,
-  "meet": null,
-  "desc": "A light hike suitable for beginners (super light category). The program includes viewing murals in the art village, visiting an ethno-museum, and ascending to the waterfall.",
-  "esora": "https://esora.app/en/events/hike-to-meghradzor-waterfall-d5206923"
- },
- {
   "slug": "hiking-to-mount-gutansar-a0c3754f",
   "name": {
    "en": "Hiking to Mount Gutansar",
@@ -300,6 +250,31 @@
   "esora": "https://esora.app/en/events/hiking-to-the-armenian-pyramid-2e5a8c0b"
  },
  {
+  "slug": "snow-tubing-in-lernanist-a3ded5cc",
+  "name": {
+   "en": "Snow Tubing in Lernanist",
+   "hy": "Ձնեփուչիկներով սահք Լեռնանիստում",
+   "ru": "Катание на ватрушках в Лернанисте"
+  },
+  "start": "2027-01-04T10:00:00+04:00",
+  "end": null,
+  "org": "Imagine Tour",
+  "ig": "tour_imagine",
+  "place": "Yerevan",
+  "lat": null,
+  "lng": null,
+  "price": 25000,
+  "book": "https://www.instagram.com/p/DhdCb4DoU0K/",
+  "km": null,
+  "gain": null,
+  "summit": null,
+  "diffText": null,
+  "back": null,
+  "meet": null,
+  "desc": "Active winter day in Lernanist with snow tubing down mountain slopes suitable for friends and the whole family. After tubing, warm up with hot drinks and sweet treats.",
+  "esora": "https://esora.app/en/events/snow-tubing-in-lernanist-a3ded5cc"
+ },
+ {
   "slug": "hiking-to-the-sevajayr-rock-formation-b3a817f6",
   "name": {
    "en": "Winter Ascent of Mount Sevazhayr",
@@ -477,7 +452,7 @@
  {
   "slug": "hike-to-frozen-trchkan-waterfall-2bf8a921",
   "name": {
-   "en": "Hike to Frozen Trchkan Waterfall",
+   "en": "Hiking to Frozen Trchkan Waterfall",
    "hy": "Արշավ դեպի սառցե Թռչկան",
    "ru": "Поход к замерзшему водопаду Трчкан"
   },
@@ -485,9 +460,9 @@
   "end": null,
   "org": "ArmWay Hiking Club",
   "ig": "armway_hiking_club",
-  "place": "Republic Square",
-  "lat": 40.1776945,
-  "lng": 44.5126511,
+  "place": "Trchkan Waterfall",
+  "lat": 40.9159195,
+  "lng": 44.1162141,
   "price": 9500,
   "book": "https://www.instagram.com/p/DhUxqtfihcG/",
   "km": 20.0,
@@ -496,7 +471,7 @@
   "diffText": null,
   "back": null,
   "meet": "Republic Square, in front of the former Ministry of Foreign Affairs building.",
-  "desc": "A winter hike to Trchkan Waterfall, located on the border of Shirak and Lori provinces on the Chichkhan River, a left tributary of the Pambak River.",
+  "desc": "A winter hike to Trchkan Waterfall, located on the border of Shirak and Lori provinces along the Chichkhan River.",
   "esora": "https://esora.app/en/events/hike-to-frozen-trchkan-waterfall-2bf8a921"
  },
  {
@@ -752,7 +727,7 @@
  {
   "slug": "ascent-of-mets-parakhadem-429ba9aa",
   "name": {
-   "en": "Ascent of Mets Parakhadem",
+   "en": "Ascent to Mets Parakhadem",
    "hy": "Վերելք Մեծ Փարախադեմ",
    "ru": "Восхождение на Мец Парахадем"
   },
@@ -768,10 +743,10 @@
   "km": 14.0,
   "gain": 650.0,
   "summit": 1955.0,
-  "diffText": "medium",
+  "diffText": "moderate",
   "back": null,
   "meet": "Republic Square, in front of the former Ministry of Foreign Affairs building.",
-  "desc": "A hike to Mets Parakhadem (1955 m), one of the rocky peaks of the Urts Mountains, offering views of the mountain range and Mount Ararat.",
+  "desc": "Hike to Mets Parakhadem (1955 m), one of the rocky peaks of the Urts Mountains. The route begins near Tigranashen, climbs along scenic slopes to the rocky summit, and offers views of the Urts ridge and Greater and Lesser Ararat.",
   "esora": "https://esora.app/en/events/ascent-of-mets-parakhadem-429ba9aa"
  },
  {
@@ -835,9 +810,9 @@
   "end": null,
   "org": "ArmWay Hiking Club",
   "ig": "armway_hiking_club",
-  "place": "Republic Square",
-  "lat": 40.1776945,
-  "lng": 44.5126511,
+  "place": "Urts",
+  "lat": 39.8166667,
+  "lng": 44.9133333,
   "price": 8500,
   "book": "https://www.instagram.com/p/DhbBiCOvF6k/",
   "km": 10.0,
@@ -977,7 +952,7 @@
  {
   "slug": "likiakan-arahet-kentronakan-7-or-lycian-way-7-days-c398c690",
   "name": {
-   "en": "Lycian Way: Central Section 7 Days",
+   "en": "Lycian Way: Central Section",
    "hy": "Լիկիական արահետ․ կենտրոնական հատված",
    "ru": "Ликийская тропа: центральная часть"
   },
@@ -989,14 +964,14 @@
   "lat": 40.179468899999996,
   "lng": 44.521760199999996,
   "price": 780,
-  "book": "https://hamshen.am/hy/tours/costandnupolis-stambul?utm_source=esora.app&utm_medium=referral&utm_campaign=Lycian+Way%3A+Central+Section+7+Days",
+  "book": "https://hamshen.am/hy/tours/costandnupolis-stambul?utm_source=esora.app&utm_medium=referral&utm_campaign=Lycian+Way%3A+Central+Section",
   "km": 100.0,
   "gain": null,
   "summit": null,
   "diffText": null,
   "back": null,
   "meet": null,
-  "desc": "A seven-day trekking journey along the central section of the Lycian Way, covering over 100 km from Kalkan to Demre across five hiking days. Designed for participants with good physical fitness and experience in long hikes.",
+  "desc": "A 7-day trekking tour through the central section of the Lycian Way, covering over 100 km across five hiking days from Kalkan to Demre. The route requires good physical endurance and hiking experience.",
   "esora": "https://esora.app/en/events/likiakan-arahet-kentronakan-7-or-lycian-way-7-days-c398c690"
  },
  {
