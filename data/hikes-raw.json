@@ -25,56 +25,6 @@
   "esora": "https://esora.app/en/events/hiking-to-mount-gutansar-a0c3754f"
  },
  {
-  "slug": "mountain-friendship-trail-and-achk-mirror-cube-398be623",
-  "name": {
-   "en": "Mountain Friendship Trail & ACHK Mirror Cube",
-   "hy": "«Լեռնային բարեկամություն» արահետն ու «ԱՉՔ» խորանարդը",
-   "ru": "Маршрут «Горная дружба» и зеркальный куб «АЧК»"
-  },
-  "start": "2026-12-29T09:00:00+04:00",
-  "end": null,
-  "org": "ARI Hiking Club",
-  "ig": "ari_hiking_club",
-  "place": "Yerevan",
-  "lat": null,
-  "lng": null,
-  "price": 8000,
-  "book": "https://www.instagram.com/p/Dgr5P4LCrli/",
-  "km": 4.0,
-  "gain": null,
-  "summit": null,
-  "diffText": null,
-  "back": "16:30",
-  "meet": "Sakharov Square",
-  "desc": "A festive kids' hike in Dilijan along the Mountain Friendship Trail to the “ACHK” mirror cube.",
-  "esora": "https://esora.app/en/events/mountain-friendship-trail-and-achk-mirror-cube-398be623"
- },
- {
-  "slug": "kids-hike-mountain-friendship-trail-5c4511ac",
-  "name": {
-   "en": "Mountain Friendship Trail and ACHK Mirror Cube",
-   "hy": "«Լեռնային բարեկամություն» արահետ և «ԱՉՔ» խորանարդ",
-   "ru": "Маршрут «Горная дружба» и зеркальный куб «АЧК»"
-  },
-  "start": "2026-12-29T09:00:00+04:00",
-  "end": null,
-  "org": "ARI khokha hiking club",
-  "ig": "ari.khokha",
-  "place": "Yerevan",
-  "lat": null,
-  "lng": null,
-  "price": 8000,
-  "book": "https://www.instagram.com/p/Dgr5gn9qkme/",
-  "km": 4.0,
-  "gain": null,
-  "summit": null,
-  "diffText": null,
-  "back": "16:30",
-  "meet": null,
-  "desc": "A festive kids' hike exploring the Mountain Friendship Trail and the \"ACHK\" mirror cube in Dilijan.",
-  "esora": "https://esora.app/en/events/kids-hike-mountain-friendship-trail-5c4511ac"
- },
- {
   "slug": "gutanasar-snowshoeing-and-hot-springs-ec5f7931",
   "name": {
    "en": "Gutanasar: Snowshoeing and Hot Springs",
@@ -173,6 +123,31 @@
   "meet": "Republic Square, at the beginning of Vazgen Sargsyan Street near Marriott Hotel.",
   "desc": "A hike to Mount Artanish (2461 m) on the northeastern shore of Lake Sevan. The summit is the only point offering an all-round, close-up panoramic view of Lake Sevan.",
   "esora": "https://esora.app/en/events/hiking-to-mount-artanish-f69674b7"
+ },
+ {
+  "slug": "long-run-bf49bb3f",
+  "name": {
+   "en": "Long Run",
+   "hy": "Երկար վազք",
+   "ru": "Длительная пробежка"
+  },
+  "start": "2027-01-03T08:30:00+04:00",
+  "end": null,
+  "org": "TriClub Yerevan",
+  "ig": "triclubyerevan",
+  "place": "Florence Restaurant",
+  "lat": 40.194427399999995,
+  "lng": 44.481723699999996,
+  "price": 0,
+  "book": "https://www.instagram.com/p/DhfmHxnvqUK/",
+  "km": null,
+  "gain": null,
+  "summit": null,
+  "diffText": null,
+  "back": null,
+  "meet": null,
+  "desc": "Free long Sunday run. Open to participants of all fitness levels.",
+  "esora": "https://esora.app/en/events/long-run-bf49bb3f"
  },
  {
   "slug": "ascent-to-mt-artanish-ff214cf8",
@@ -298,6 +273,31 @@
   "meet": "park near Yeritasardakan metro station (by the Hands monument).",
   "desc": "A winter hike to Mount Sevazhayr (2,727 m) in Vayots Dzor. Starting from the village of Sevazhayr, the route ascends snow-covered slopes to the rocky summit, offering panoramic views of the snowy mountain range.",
   "esora": "https://esora.app/en/events/hiking-to-the-sevajayr-rock-formation-b3a817f6"
+ },
+ {
+  "slug": "transfer-to-myler-8cd6adc0",
+  "name": {
+   "en": "Transfer to Myler",
+   "hy": "Տրանսֆեր դեպի Մայլեռ",
+   "ru": "Трансфер в Майлер"
+  },
+  "start": "2027-01-06T08:00:00+04:00",
+  "end": null,
+  "org": "Chill Trail",
+  "ig": "chilltrail_",
+  "place": null,
+  "lat": null,
+  "lng": null,
+  "price": 6900,
+  "book": "https://www.instagram.com/p/DhfVMY9qViV/",
+  "km": null,
+  "gain": null,
+  "summit": null,
+  "diffText": null,
+  "back": "17:30",
+  "meet": "Byron 5 (near Poplavok Park)",
+  "desc": "Round-trip transfer from Yerevan to Myler designed for skiers and snowboarders, leaving early and returning after the cable car closes.",
+  "esora": "https://esora.app/en/events/transfer-to-myler-8cd6adc0"
  },
  {
   "slug": "hiking-to-the-pink-canyon-26df9834",
@@ -1050,9 +1050,34 @@
   "esora": "https://esora.app/en/events/arshav-nepalum-everesti-bazayin-chanbar-529977cb"
  },
  {
+  "slug": "tavush-hike-a940f97c",
+  "name": {
+   "en": "Tavush Hike",
+   "hy": "Տավուշի քայլարշավ",
+   "ru": "Поход по Тавушу"
+  },
+  "start": "2027-04-17",
+  "end": "2027-04-18",
+  "org": "Yell Extreme Park",
+  "ig": "yellextremepark",
+  "place": "Yerevan",
+  "lat": null,
+  "lng": null,
+  "price": null,
+  "book": "https://www.instagram.com/p/DhhmLLpjga-/",
+  "km": null,
+  "gain": null,
+  "summit": null,
+  "diffText": null,
+  "back": null,
+  "meet": null,
+  "desc": "Yell's 2027 sports season.",
+  "esora": "https://esora.app/en/events/tavush-hike-a940f97c"
+ },
+ {
   "slug": "hiking-to-st-shushanik-church-in-bagaran-9f647212",
   "name": {
-   "en": "Hiking to St. Shushanik Church in Bagaran",
+   "en": "Hiking to St Shushanik Church",
    "hy": "Քայլարշավ դեպի Բագարանի Սբ Շուշանիկ եկեղեցի",
    "ru": "Поход к церкви Св. Шушаник в Багаране"
   },
@@ -1064,14 +1089,14 @@
   "lat": 40.179468899999996,
   "lng": 44.521760199999996,
   "price": 15000,
-  "book": "https://hamshen.am/hy/tours/shushanik-bagaran?utm_source=esora.app&utm_medium=referral&utm_campaign=Hiking+to+St.+Shushanik+Church+in+Bagaran",
+  "book": "https://hamshen.am/hy/tours/shushanik-bagaran?utm_source=esora.app&utm_medium=referral&utm_campaign=Hiking+to+St+Shushanik+Church",
   "km": 12.0,
   "gain": 300.0,
   "summit": null,
   "diffText": null,
   "back": "18:00",
   "meet": "8 Tumanyan St.",
-  "desc": "A hiking trip to St. Shushanik Church (Shushanavank), located near Bagaran along the bank of the Akhuryan River beyond the border wire, visited with special border permit access.",
+  "desc": "A trip to St Shushanik Church (Shushanavank), situated by the Akhuryan River near Bagaran in the Armavir Province—on the territory of Armenia, but beyond the border barbed wire, visited with special permission. The route passes through the Akhuryan gorge. Across the river lies historical Bagaran, wi",
   "esora": "https://esora.app/en/events/hiking-to-st-shushanik-church-in-bagaran-9f647212"
  },
  {
@@ -1171,7 +1196,7 @@
   "diffText": null,
   "back": "21:30",
   "meet": null,
-  "desc": "An easy hike of about 6 km to the border monument of Khuchap Monastery through the forests, rivers, and mountains of northern Lori. The route goes first to the village of Privolnoye, then continues by truck to the hiking trail's starting point before walking along forest paths to the monastery.",
+  "desc": "A light hike to the border landmark of Khuchap Monastery in northern Lori.",
   "esora": "https://esora.app/en/events/hiking-to-khuchap-monastery-0f31fd35"
  },
  {
@@ -1194,15 +1219,15 @@
   "gain": null,
   "summit": null,
   "diffText": null,
-  "back": "22:00",
+  "back": "23:00",
   "meet": null,
-  "desc": "A trip to the Khorakert Monastery, located right next to the Armenian-Georgian border on Georgian territory. Visiting requires a special permit arranged by the organizer.",
+  "desc": "A trip to the historical Khorakert Monastery, located directly near the Armenian-Georgian border on the territory of Georgia. The monastery requires a special entry permit, which the organizer provides.",
   "esora": "https://esora.app/en/events/hiking-to-khorakert-monastery-04f3b27b"
  },
  {
   "slug": "hiking-to-chakhalaberd-fortress-jiliza-and-madan-1ab1c38e",
   "name": {
-   "en": "Hiking to Chakhalaberd Fortress, Jiliza, and Madan",
+   "en": "Hiking to Chakhalaberd, Madan, and Jiliza",
    "hy": "Քայլարշավ դեպի Չախալաբերդ, Ջիլիզա և Մադան",
    "ru": "Поход к крепости Чахалаберд, Джилиза и Мадан"
   },
@@ -1214,14 +1239,14 @@
   "lat": 40.179468899999996,
   "lng": 44.521760199999996,
   "price": 15000,
-  "book": "https://hamshen.am/hy/tours/chakhalaberd-jiliza-hiking?utm_source=esora.app&utm_medium=referral&utm_campaign=Hiking+to+Chakhalaberd+Fortress%2C+Jiliza%2C+and+Madan",
+  "book": "https://hamshen.am/hy/tours/chakhalaberd-jiliza-hiking?utm_source=esora.app&utm_medium=referral&utm_campaign=Hiking+to+Chakhalaberd%2C+Madan%2C+and+Jiliza",
   "km": 4.0,
   "gain": null,
   "summit": null,
   "diffText": null,
-  "back": "21:00",
+  "back": "21:30",
   "meet": "8 Tumanyan St",
-  "desc": "Part of the \"Fortresses and Castles of Armenia\" project, this trip heads to northern Lori, right by the Armenian-Georgian border.",
+  "desc": "Part of the Armenian Fortresses and Castles project, this hike visits northern Lori: the once-Greek-populated village of Madan, the border village of Jiliza with the ruins of its ancient church, and the medieval forest fortress of Bazaberd (Chakhalaberd).",
   "esora": "https://esora.app/en/events/hiking-to-chakhalaberd-fortress-jiliza-and-madan-1ab1c38e"
  },
  {
@@ -1575,6 +1600,31 @@
   "esora": "https://esora.app/en/events/verelk-kajkar-1c3b38ff"
  },
  {
+  "slug": "ascent-of-ararat-ani-bayazet-kars-897f21ff",
+  "name": {
+   "en": "Ascent of Ararat: Ani, Bayazet, Kars",
+   "hy": "Վերելք Արարատ․ Անի, Բայազետ, Կարս",
+   "ru": "Восхождение на Арарат: Ани, Баязет, Карс"
+  },
+  "start": "2027-07-16",
+  "end": "2027-07-20",
+  "org": "HORIZONS",
+  "ig": "horizons_hiking_club",
+  "place": "Yerevan",
+  "lat": null,
+  "lng": null,
+  "price": null,
+  "book": "https://www.instagram.com/p/DhfaMZ4ngwb/",
+  "km": null,
+  "gain": null,
+  "summit": 3200.0,
+  "diffText": null,
+  "back": null,
+  "meet": null,
+  "desc": "A 5-day mountaineering expedition combining the ascent of Mount Ararat with historic visits to Ani, Bayazet, and Kars.",
+  "esora": "https://esora.app/en/events/ascent-of-ararat-ani-bayazet-kars-897f21ff"
+ },
+ {
   "slug": "ararati-verelk-2027-5165-m-06970b78",
   "name": {
    "en": "Ascent of Mount Ararat and Sis",
@@ -1848,6 +1898,31 @@
   "meet": null,
   "desc": "A 6-day expedition ascending Mount Ararat (5,165 m) combined with visits to historical and cultural sites across Western Armenia: Ani, Bayazet, Lake Van, and Kars.",
   "esora": "https://esora.app/en/events/6-day-mount-ararat-ascent-ani-bayazet-kars-van-e3a387f3"
+ },
+ {
+  "slug": "ascent-of-mount-ararat-6f3ca5c9",
+  "name": {
+   "en": "Ascent of Mount Ararat",
+   "hy": "Վերելք Արարատ",
+   "ru": "Восхождение на Арарат"
+  },
+  "start": "2027-07-30",
+  "end": "2027-08-05",
+  "org": "HORIZONS",
+  "ig": "horizons_hiking_club",
+  "place": "Yerevan",
+  "lat": null,
+  "lng": null,
+  "price": null,
+  "book": "https://www.instagram.com/p/DhfYyuuHkN-/",
+  "km": null,
+  "gain": null,
+  "summit": 3200.0,
+  "diffText": null,
+  "back": null,
+  "meet": null,
+  "desc": "• Day 1: Yerevan – Ani – Bayazet",
+  "esora": "https://esora.app/en/events/ascent-of-mount-ararat-6f3ca5c9"
  },
  {
   "slug": "ararat-6-orum-van-ani-kars-bayazet-2ecb516b",
@@ -2173,6 +2248,31 @@
   "meet": null,
   "desc": "Ascent to the highest peak in Europe (5642 m), part of the Seven Summits program.",
   "esora": "https://esora.app/en/events/verelk-elbrus-5642-m-depi-yevropayi-amenabardzr-gagat-65292407"
+ },
+ {
+  "slug": "ascent-of-mount-ararat-sis-and-masis-b080b4df",
+  "name": {
+   "en": "Ascent of Mount Ararat: Sis and Masis",
+   "hy": "Վերելք Արարատ․ Սիս և Մասիս",
+   "ru": "Восхождение на Арарат: Сис и Масис"
+  },
+  "start": "2027-08-23T16:00:00+04:00",
+  "end": "2027-08-28",
+  "org": "HORIZONS",
+  "ig": "horizons_hiking_club",
+  "place": "Yerevan",
+  "lat": null,
+  "lng": null,
+  "price": null,
+  "book": "https://www.facebook.com/events/1184800271115592/",
+  "km": null,
+  "gain": null,
+  "summit": 3925.0,
+  "diffText": null,
+  "back": null,
+  "meet": null,
+  "desc": "A six-day mountain expedition to Sis and Ararat (Masis).",
+  "esora": "https://esora.app/en/events/ascent-of-mount-ararat-sis-and-masis-b080b4df"
  },
  {
   "slug": "verelk-kajkar-ler-d985b66c",
