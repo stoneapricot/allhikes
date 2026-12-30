@@ -1,30 +1,5 @@
 [
  {
-  "slug": "hiking-to-mount-gutansar-a0c3754f",
-  "name": {
-   "en": "Hiking to Mount Gutansar",
-   "hy": "Արշավ դեպի Գութանասար",
-   "ru": "Поход на гору Гутанасар"
-  },
-  "start": "2026-12-29",
-  "end": null,
-  "org": "110 Places Hiking Club",
-  "ig": "110_places",
-  "place": "Gutanasar",
-  "lat": 40.3683433,
-  "lng": 44.6855884,
-  "price": 10000,
-  "book": "https://www.instagram.com/p/Dgem_CWgIDz/",
-  "km": 9.0,
-  "gain": 600.0,
-  "summit": null,
-  "diffText": "moderate",
-  "back": null,
-  "meet": null,
-  "desc": "A winter hike to the slopes and views of Mount Gutansar.",
-  "esora": "https://esora.app/en/events/hiking-to-mount-gutansar-a0c3754f"
- },
- {
   "slug": "gutanasar-snowshoeing-and-hot-springs-ec5f7931",
   "name": {
    "en": "Gutanasar: Snowshoeing and Hot Springs",
@@ -952,7 +927,7 @@
  {
   "slug": "likiakan-arahet-kentronakan-7-or-lycian-way-7-days-c398c690",
   "name": {
-   "en": "Lycian Way: Central Section",
+   "en": "Lycian Way: Central Section 7 Days",
    "hy": "Լիկիական արահետ․ կենտրոնական հատված",
    "ru": "Ликийская тропа: центральная часть"
   },
@@ -960,18 +935,18 @@
   "end": null,
   "org": "Hamshen Tour",
   "ig": "hamshen_tour",
-  "place": "Hamshen Tour",
-  "lat": 40.179468899999996,
-  "lng": 44.521760199999996,
+  "place": "Zvartnots International Airport",
+  "lat": 40.1519629,
+  "lng": 44.399279,
   "price": 780,
-  "book": "https://hamshen.am/hy/tours/costandnupolis-stambul?utm_source=esora.app&utm_medium=referral&utm_campaign=Lycian+Way%3A+Central+Section",
+  "book": "https://hamshen.am/hy/tours/costandnupolis-stambul?utm_source=esora.app&utm_medium=referral&utm_campaign=Lycian+Way%3A+Central+Section+7+Days",
   "km": 100.0,
   "gain": null,
   "summit": null,
   "diffText": null,
   "back": null,
   "meet": null,
-  "desc": "A 7-day trekking tour through the central section of the Lycian Way, covering over 100 km across five hiking days from Kalkan to Demre. The route requires good physical endurance and hiking experience.",
+  "desc": "A seven-day hiking tour along the central section of the Lycian Way from Kalkan to Demre, covering more than 100 km across six hiking days. The route requires good physical preparation and endurance for long hikes.",
   "esora": "https://esora.app/en/events/likiakan-arahet-kentronakan-7-or-lycian-way-7-days-c398c690"
  },
  {
@@ -1552,7 +1527,7 @@
  {
   "slug": "svaneti-hiking-and-off-road-tour-78beef62",
   "name": {
-   "en": "Svaneti: Hiking and Off-Road Tour",
+   "en": "Svaneti 5 Days: Hiking and Off-Road Tour",
    "hy": "Սվանեթ. քայլարշավներ և ջիպինգ",
    "ru": "Сванетия: хайкинг и джип-тур"
   },
@@ -1564,14 +1539,14 @@
   "lat": 40.179468899999996,
   "lng": 44.521760199999996,
   "price": 179000,
-  "book": "https://hamshen.am/hy/tours/costandnupolis-stambul?utm_source=esora.app&utm_medium=referral&utm_campaign=Svaneti%3A+Hiking+and+Off-Road+Tour",
+  "book": "https://hamshen.am/hy/tours/costandnupolis-stambul?utm_source=esora.app&utm_medium=referral&utm_campaign=Svaneti+5+Days%3A+Hiking+and+Off-Road+Tour",
   "km": 6.0,
   "gain": null,
   "summit": null,
   "diffText": null,
   "back": null,
   "meet": null,
-  "desc": "A 5-day journey through Svaneti featuring hiking trails, mountain viewpoints, and historical villages.",
+  "desc": "A five-day journey through Svaneti and Kutaisi with mountain trails, off-road driving, and medieval architecture.",
   "esora": "https://esora.app/en/events/svaneti-hiking-and-off-road-tour-78beef62"
  },
  {
