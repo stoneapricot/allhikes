@@ -1,5 +1,30 @@
 [
  {
+  "slug": "hiking-mt-gutansar-185221af",
+  "name": {
+   "en": "Hiking Mt. Gutansar",
+   "hy": "Արշավ դեպի Գութանասար",
+   "ru": "Поход на гору Гутанасар"
+  },
+  "start": "2026-12-31",
+  "end": null,
+  "org": "We Hike Armenia",
+  "ig": "wehike.am",
+  "place": "Gutanasar",
+  "lat": 40.3683433,
+  "lng": 44.6855884,
+  "price": null,
+  "book": "https://www.instagram.com/p/Dhkcpm6Jf9d/",
+  "km": null,
+  "gain": null,
+  "summit": null,
+  "diffText": null,
+  "back": null,
+  "meet": null,
+  "desc": "Climb Mt. Gutansar, explore the frozen black lava walls, and celebrate the end of the year together after the hike with champagne, borscht, tangerines, Olivier salad, and a New Year's surprise from the team.",
+  "esora": "https://esora.app/en/events/hiking-mt-gutansar-185221af"
+ },
+ {
   "slug": "gutanasar-snowshoeing-and-hot-springs-ec5f7931",
   "name": {
    "en": "Gutanasar: Snowshoeing and Hot Springs",
@@ -1573,6 +1598,31 @@
   "meet": null,
   "desc": "A four-day trek to the highest peak of the Pontic Mountains, Mount Kaçkar (3,937 m).",
   "esora": "https://esora.app/en/events/verelk-kajkar-1c3b38ff"
+ },
+ {
+  "slug": "ascent-of-mount-sabalan-in-iran-5ce608d8",
+  "name": {
+   "en": "Ascent of Mount Sabalan in Iran",
+   "hy": "Վերելք Սաբալան լեռ Իրանում",
+   "ru": "Восхождение на гору Сабалан в Иране"
+  },
+  "start": "2027-07-15T06:00:00+04:00",
+  "end": null,
+  "org": "Armenian Geographic",
+  "ig": "armenian_geographic",
+  "place": "Yerevan",
+  "lat": null,
+  "lng": null,
+  "price": null,
+  "book": "https://www.facebook.com/events/2433848977379754/",
+  "km": null,
+  "gain": null,
+  "summit": 4811.0,
+  "diffText": null,
+  "back": null,
+  "meet": null,
+  "desc": "Ascent of Mount Sabalan (4811 m), considered the second-highest peak of the Armenian Highland after Mount Ararat. A crater lake is located near the summit.",
+  "esora": "https://esora.app/en/events/ascent-of-mount-sabalan-in-iran-5ce608d8"
  },
  {
   "slug": "ascent-of-ararat-ani-bayazet-kars-897f21ff",
