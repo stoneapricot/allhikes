@@ -1,30 +1,5 @@
 [
  {
-  "slug": "hiking-mt-gutansar-185221af",
-  "name": {
-   "en": "Hiking Mt. Gutansar",
-   "hy": "Արշավ դեպի Գութանասար",
-   "ru": "Поход на гору Гутанасар"
-  },
-  "start": "2026-12-31",
-  "end": null,
-  "org": "We Hike Armenia",
-  "ig": "wehike.am",
-  "place": "Gutanasar",
-  "lat": 40.3683433,
-  "lng": 44.6855884,
-  "price": null,
-  "book": "https://www.instagram.com/p/Dhkcpm6Jf9d/",
-  "km": null,
-  "gain": null,
-  "summit": null,
-  "diffText": null,
-  "back": null,
-  "meet": null,
-  "desc": "Climb Mt. Gutansar, explore the frozen black lava walls, and celebrate the end of the year together after the hike with champagne, borscht, tangerines, Olivier salad, and a New Year's surprise from the team.",
-  "esora": "https://esora.app/en/events/hiking-mt-gutansar-185221af"
- },
- {
   "slug": "gutanasar-snowshoeing-and-hot-springs-ec5f7931",
   "name": {
    "en": "Gutanasar: Snowshoeing and Hot Springs",
@@ -200,6 +175,31 @@
   "esora": "https://esora.app/en/events/ski-tour-to-myler-5de2df16"
  },
  {
+  "slug": "mount-hatis-hike-69233feb",
+  "name": {
+   "en": "Mount Hatis Hike",
+   "hy": "Վերելք Հատիս",
+   "ru": "Восхождение на гору Атис"
+  },
+  "start": "2027-01-03T09:00:00+04:00",
+  "end": null,
+  "org": "North Peak Mountain Club",
+  "ig": "northpeakmc",
+  "place": "Mount Hatis",
+  "lat": 40.3141907,
+  "lng": 44.7173778,
+  "price": null,
+  "book": "https://www.facebook.com/events/1719459856503053/",
+  "km": 11.0,
+  "gain": 1000.0,
+  "summit": 2528.0,
+  "diffText": null,
+  "back": null,
+  "meet": "near the SAS supermarket at the circular park at 9:00 (please arrive 10 minutes earlier).",
+  "desc": "A hike to Mount Hatis (2528 m). The trek begins from Kotayk village in the Kotayk region. Trail length is about 11 km with a relative elevation gain of approximately 1000 m. The hike is of easy-to-moderate difficulty; participants need good physical fitness and proper gear.",
+  "esora": "https://esora.app/en/events/mount-hatis-hike-69233feb"
+ },
+ {
   "slug": "hiking-to-the-armenian-pyramid-2e5a8c0b",
   "name": {
    "en": "Hiking to the Armenian Pyramid",
@@ -248,6 +248,56 @@
   "meet": null,
   "desc": "Active winter day in Lernanist with snow tubing down mountain slopes suitable for friends and the whole family. After tubing, warm up with hot drinks and sweet treats.",
   "esora": "https://esora.app/en/events/snow-tubing-in-lernanist-a3ded5cc"
+ },
+ {
+  "slug": "winter-armenia-ice-skating-on-a-mountain-lake-fb47a966",
+  "name": {
+   "en": "Winter Armenia: Ice Skating on a Mountain Lake",
+   "hy": "Ձմեռային Հայաստան. չմուշկներ լեռնային լճում",
+   "ru": "Зимняя Армения: коньки на горном озере"
+  },
+  "start": "2027-01-04T10:00:00+04:00",
+  "end": null,
+  "org": "We Hike Armenia",
+  "ig": "wehike.am",
+  "place": "Lake Sevan",
+  "lat": 40.3449984,
+  "lng": 45.3351942,
+  "price": 25000,
+  "book": "https://www.instagram.com/p/Dhm6PLUJf3t/",
+  "km": null,
+  "gain": null,
+  "summit": null,
+  "diffText": null,
+  "back": null,
+  "meet": null,
+  "desc": "A winter day trip to Lake Sevan with ice skating and an outdoor lunch.",
+  "esora": "https://esora.app/en/events/winter-armenia-ice-skating-on-a-mountain-lake-fb47a966"
+ },
+ {
+  "slug": "ski-trip-to-gudauri-b1f8509d",
+  "name": {
+   "en": "Ski Trip to Gudauri",
+   "hy": "Դահուկային տուր Գուդաուրի",
+   "ru": "Горнолыжный тур в Гудаури"
+  },
+  "start": "2027-01-05",
+  "end": "2027-01-09",
+  "org": "GID Armenia Yerevan",
+  "ig": "bagtour_armenia",
+  "place": "Yerevan",
+  "lat": null,
+  "lng": null,
+  "price": null,
+  "book": "https://www.instagram.com/p/DhlBv_tBjbV/",
+  "km": null,
+  "gain": null,
+  "summit": null,
+  "diffText": null,
+  "back": null,
+  "meet": null,
+  "desc": "A ski and snowboarding trip to Gudauri.",
+  "esora": "https://esora.app/en/events/ski-trip-to-gudauri-b1f8509d"
  },
  {
   "slug": "hiking-to-the-sevajayr-rock-formation-b3a817f6",
